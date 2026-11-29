@@ -1514,35 +1514,36 @@
   ]
  },
  "find": {
-  "at": "2026-11-28T03:43:46.023Z",
+  "at": "2026-11-29T03:43:50.417Z",
   "ok": true,
   "keywords": [
-   "gaming monitor 165hz",
-   "dj stage light sound activated",
-   "dj headphone stand",
-   "dj turntable",
-   "camera bag photography",
-   "vlog camera 4k",
-   "capture card 4k60 passthrough",
-   "audio interface 48v phantom power",
-   "video editing keyboard controller",
-   "portable ssd 1tb usb c",
-   "dj headphones over ear",
-   "projector auto focus",
-   "laptop stand adjustable aluminum",
-   "webcam autofocus microphone",
-   "microphone arm desk mount",
-   "pocket camera gimbal 4k",
-   "portable monitor touch",
-   "anamorphic lens phone",
-   "vinyl record player turntable",
-   "pa speaker portable dj"
+   "portable monitor 15.6 inch",
+   "turntable bluetooth belt drive",
+   "par light rgbw stage",
+   "mini projector portable 1080p",
+   "digital camera vlogging",
+   "laptop stand dj",
+   "phone camera lens kit wide angle",
+   "projector stand tripod",
+   "stream controller macro keypad lcd",
+   "dj controller serato rekordbox",
+   "dj controller",
+   "voice changer sound card",
+   "usb audio interface xlr",
+   "selfie stick tripod",
+   "wireless lavalier microphone",
+   "monitoring headphones podcast",
+   "midi pad controller",
+   "studio monitor speakers active",
+   "desktop studio monitors bluetooth",
+   "bookshelf speakers studio monitor"
   ],
-  "rawMatches": 101,
+  "rawMatches": 72,
   "added": [
-   299
+   300,
+   301
   ],
-  "pending": 58
+  "pending": 57
  },
  "publish": {
   "at": "2026-11-28T03:43:53.526Z",
