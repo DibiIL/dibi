@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T03:43:58.087Z",
+ "updated": "2026-11-29T04:17:20.282Z",
  "niches": [
   {
    "id": "music",
@@ -369,7 +369,7 @@
    "desc": "מיקסר שמע מקצועי עם תאורת RGB, שלושה מצבי EQ, Preamp XLR מובנה ומשנה קול דיגיטלי. Plug & Play — מושלם לגיימינג, סטרימינג ופודקאסט.",
    "rating": 4.8,
    "sold": "600+ מכירות",
-   "price": 200,
+   "price": 215,
    "freeShip": true,
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sb9c86177ffd64cd9968800192ed6299du.jpg",
    "link": "https://s.click.aliexpress.com/e/_c45rBg2t",
@@ -473,7 +473,7 @@
    "added": "2026-10-06",
    "listPrice": 126,
    "commission": 7,
-   "missing": 159,
+   "missing": 160,
    "autoHidden": true
   },
   {
@@ -513,7 +513,7 @@
    "desc": "מצלמת רשת 4K עם שתי עדשות וחיישן Sony, שמסתובבת לבד ועוקבת אחריך בעזרת AI. שליטה בתנועות יד ופוקוס אוטומטי — לסטרימינג, שיעורים ושיחות וידאו.",
    "positive": 97,
    "sold": "750+ מכירות",
-   "price": 293,
+   "price": 306,
    "commission": 8,
    "freeShip": true,
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S2c17b2fa3c3045b1a45b98a2a874aff8Q.jpg",
@@ -651,7 +651,7 @@
    "desc": "מיקרופון דינמי בגוף מתכת עם חיבור USB וגם XLR. השתקה במגע, יציאת אוזניות ושליטה בעוצמה — לפודקאסט רציני ולסטרימינג.",
    "positive": 96,
    "sold": "410+ מכירות",
-   "price": 436,
+   "price": 447,
    "commission": 10,
    "freeShip": true,
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S938f462bd58144dc9775c590eb603532z.jpg",
@@ -682,7 +682,7 @@
    "active": false,
    "added": "2026-11-04",
    "listPrice": 97,
-   "missing": 4,
+   "missing": 5,
    "autoHidden": true
   },
   {
@@ -871,7 +871,7 @@
    "active": false,
    "auto": true,
    "added": "2026-11-06",
-   "missing": 3,
+   "missing": 4,
    "autoHidden": true
   },
   {
@@ -945,7 +945,7 @@
    "active": false,
    "auto": true,
    "added": "2026-11-07",
-   "missing": 24,
+   "missing": 25,
    "autoHidden": true
   },
   {
@@ -1379,7 +1379,7 @@
    "active": false,
    "auto": true,
    "added": "2026-11-13",
-   "missing": 7,
+   "missing": 8,
    "autoHidden": true
   },
   {
@@ -1516,7 +1516,7 @@
    "desc": "מצלמת רשת לשידורים, לשיחות וידאו ולהקלטה מול המחשב. כולל: רזולוציית 4K, פוקוס אוטומטי.",
    "positive": 98,
    "sold": "370+ מכירות",
-   "price": 157,
+   "price": 163,
    "listPrice": 627,
    "commission": 8,
    "freeShip": true,
@@ -1621,7 +1621,7 @@
    "active": false,
    "auto": true,
    "added": "2026-11-16",
-   "missing": 24,
+   "missing": 25,
    "autoHidden": true
   },
   {
@@ -1815,7 +1815,7 @@
    "active": false,
    "auto": true,
    "added": "2026-11-19",
-   "missing": 24,
+   "missing": 25,
    "autoHidden": true
   },
   {
@@ -1865,7 +1865,7 @@
    "active": true,
    "auto": true,
    "added": "2026-11-19",
-   "missing": 1
+   "missing": 2
   },
   {
    "id": "1005007475545125",
@@ -2025,7 +2025,7 @@
    "desc": "מקרן לסרטים, גיימינג ומצגות — מסך ענק על כל קיר. כולל: תומך בתוכן 4K, בהירות 46000 לומן.",
    "positive": 99,
    "sold": "260+ מכירות",
-   "price": 786,
+   "price": 800,
    "listPrice": 3246,
    "commission": 8,
    "freeShip": true,
@@ -2241,16 +2241,15 @@
    "desc": "אוזניות גיימינג עם מיקרופון — שומעים כל צעד ומדברים עם הקבוצה בבירור. כולל: חיבור אלחוטי 2.4GHz, Bluetooth, תואם קונסולות.",
    "positive": 98,
    "sold": "2,300+ מכירות",
-   "price": 84,
-   "listPrice": 192,
+   "price": 81,
+   "listPrice": 174,
    "commission": 7,
    "freeShip": true,
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sd12e61527d76485d8253c324fbc22f48F.jpg",
    "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3Cnax0Z2inOKFSBI7E03XVO36s7qdd76u24Bq1dmEJBdgO1EmIajMkK0ZeglysWnGvCHiXEiJxY4HMxVrIXarewBkFtT76GRGLw5zKnOHqwvzD6Dmt4PeYAYvnM3hmOeL5cQ7Br8XZJlZpT0a9ToQmqsGsq0qU3ccIv3M7OnX5v95YPuWbZc2khfUOxUCdczO7wiQYstoZJgE5QJGrE7mWOqv3UowjS1wgvMdMM3HZUkobK4u21paRWrT30jRJnoN22X983tyFZLQUxTFPNKaB1dem3vlPul5pUd1LdyeCLYFEWIFluOKeLaImlvNuYFASWdMOg6ZBJRMUuXil3fkoKlt53giQU3QoQA4XdsuwW6opvZ7KYAjKIDRZwW5ld5Kq0uJHODTpEHx7M7vrpaoUg9U1ndFruPzFkqLv9H4hGHoTj3XpvZSpG0NoFvy4XONzgc4xJpy9G96vGcZauzzSXm7FJfz7IOX07QmCBJdXhBOdsNleVEHwMv1GNanf6zo2IhJUmqqv5UG0sdQ3DmDxrppZ0kAMbMha0ALrVUSbCky6QE9QBK1i24Tf23H64fSvBCAC8fS4IATWBVMu3WpM7cMNPOxbYHq5z3NJbIJ7eG1cHwwdRjhEU2JZcF7wejw8GBR0yWhSgYsWxHBHq6p0OvMb7rUHH8WCIObDeviYsl7CxMuPSR3R9oG3UKzYjHCWhHgW4e2Mf1ztu",
    "active": true,
    "auto": true,
-   "added": "2026-11-25",
-   "missing": 1
+   "added": "2026-11-25"
   },
   {
    "id": "1005006994683790",
