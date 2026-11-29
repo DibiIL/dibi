@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T22:17:16.914Z",
+ "updated": "2026-11-29T03:43:58.087Z",
  "niches": [
   {
    "id": "music",
@@ -2515,6 +2515,78 @@
    "active": true,
    "auto": true,
    "added": "2026-11-28"
+  },
+  {
+   "id": "1005009074428306",
+   "name": "AIYIMA S400 Upgrade Active Speakers Wooden Studio",
+   "short": "AIYIMA S400 Upgrade",
+   "cat": "monitor",
+   "niches": [
+    "music"
+   ],
+   "tag": "מוניטור סטודיו",
+   "icon": "🔊",
+   "badge": "✨ חדש באתר",
+   "desc": "רמקולים למוזיקה ולהפקה — סאונד מדויק לעבודה על שירים ולהאזנה יומיומית. כולל: Bluetooth.",
+   "positive": 97,
+   "sold": "200+ מכירות",
+   "price": 381,
+   "listPrice": 577,
+   "commission": 7,
+   "freeShip": true,
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S75f7171917a142c8b17680a3aeb1577fD.jpg",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3CoUKJlvvK85Z0X1EJ5WhBQDcmtGs90lCCsebBaRN8lqyKZQM5ww4FtzP58Zn36jb3nAAPlrEhHEbTm1Y50e5vBSndGDtAP2Xh9Khm1z67LeyMHqFutG2Wa8n6ZyJBcCYcH9ec2QpYEE1n8IZhBQp8cH6B1ShSx9HTZvRDSPqyjTGupxL7kOgqGgdr93O7CYS4GE6Jy8sZ2K52AdP2MGnUTKjyRoRAJoY9bMwsT7tO4oDIioQyUCkeMCzEQRs1vG3lXpebIX62n4CERu2iWoZEuDy6SKY1GYmGIbP2RLymgiQ5nhPFP5nmy2fRYg3UiQLeNEgpra6JFopyYxPXH7wHour9ZLejt1mxVHMdNacAXvMjKOEwZI34eQ6RukVchL6LZ5tNmPWulTi4VCCYo4vRDkYcr6J7U5zxxYjst9ghJkykrtiOY3yCFIr6xjdsuyz6y6Xdyi5z77ZxXEKIHdvBvRSTdnSBlhpZnFDyHat9VLHPb0du1sLEwJNb3PHBljtPhGjgq7BcVx4ZvGzTv7N3UvAkcBTCJLzurP6T3KSV9oCJkbK2df628yxPDovgQy8OxOl4iC4tyakb54EVJVJgXXEkGUL98jYE0OqxlnQAaaMopNOqKO7zAXwG7ZVpMMyFcVCOK8vD3JZPanpYGMK4jQHQp8sQ8jK2AzTh91OuxhKmKMIETPpGbdsElWIrPm7BImueCaqQEJlIi",
+   "active": true,
+   "auto": true,
+   "added": "2026-11-29"
+  },
+  {
+   "id": "1005010418148332",
+   "name": "Cute Anime Girl K-Kasane Teto Mousepad Large",
+   "short": "Cute Anime Girl",
+   "cat": "desk",
+   "niches": [
+    "gaming"
+   ],
+   "tag": "סטאפ ושולחן",
+   "icon": "🖱️",
+   "badge": "✨ חדש באתר",
+   "desc": "אביזר לעמדת גיימינג ועבודה — שולחן מסודר שנראה טוב.",
+   "positive": 98,
+   "sold": "280+ מכירות",
+   "price": 29,
+   "listPrice": 31,
+   "commission": 8,
+   "freeShip": true,
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sbc3d1596ec7d4f9e9e19ac898216270bC.jpg",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3C3ROT7W8H9xyzirz8ClTLriJmLuXVugHxkmsRpPzg7yFtf183GXprXT2N1REiYrAEJ5PkCbsBL9QzWXQfBvN5gEZGpGxjMZiLkxSDaTQ8QLQ7cvU1o3o7UaGxk5SYQTn0ahUdzUjzw2xJm3nCTseT93gWGWnN7G48lZyZ2hHMDvbqblf1DJU49hmaY6zm2GSaaZBkkoqrg6G4xSTvxkkBSQRMfI9hYoqMknPVpvmmWD6njH48o2mSuzk9OH7E4i5Pd1O9SzLWutoSUUGOQ72TXVBU3ANBaTEFQyb1nBsYU5otZG9j6UPIrktlv8K7G36uJmcVBLsZsW9iYWSbvulk4ueuXcyE1lS9lbbJrlimhElx30wVPTJRNKmbunOTHMsSLi9YGVCqVfCBeKcgBmR8SuY5ovxY4MJUaJ52VsOuRX16Del34eoVNzNdbbnxm9cOuRS4aOEfIyd17pr9uc9m9U6dE2BkV6JIK504kPOKHCEV8K71R9UGuDYEbPsYWNhE2c4jLVSnK3qeOM0nlxzPnOleAi09pUoZnwxN46maN3gfUKWUvg0gGDIQSfzRq59qv6S5qO2hgBuoQJ8XKpTaWDkqjindgkTNlX3Jx5X1iL3fg4LMB7NzJbXLJaWY0a05FPYcXlyCti1PdvOZJEqhafq2Qo6UkQldZdgPUt8tpO53ly0XOh8UX9tMojI86XxqJfdBjGZ2mTzOJ",
+   "active": true,
+   "auto": true,
+   "added": "2026-11-29"
+  },
+  {
+   "id": "1005012221694884",
+   "name": "Cardioid Dynamic Microphone SM7B Sm7b 7B Studio",
+   "short": "Cardioid Dynamic Microphone",
+   "cat": "mic",
+   "niches": [
+    "podcast"
+   ],
+   "tag": "מיקרופון פודקאסט",
+   "icon": "🎙️",
+   "badge": "🔥 1,200+ מכירות",
+   "desc": "מיקרופון לפודקאסט ולסטרימינג — קול חם ונקי, בלי רעשי חדר. כולל: קליטה כיוונית, מיקרופון דינמי.",
+   "positive": 98,
+   "sold": "1,200+ מכירות",
+   "price": 187,
+   "listPrice": 404,
+   "commission": 7,
+   "freeShip": true,
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S9c1c94d68f0248d69c437b6b4d8c46d0Z.png",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3C21B35mKx4IW4rml1mLP6NcVthwEel7NgfWqKHwCJFnfa5gDYjvrA2nhkb52RUphuMtPNY1GV46x1eSQxOjKv7YD4mPk65jZNCVpnwFFNJm5OlAB156dQGsG5hSR7s3bSaJ0MF23ORa5CIdpyfXzG9vcOrw9BZLpHielnXN5M6neUI5QrSvJf49oKRSsUUJTQzZFgCdgIsImBzU1jDuJhVk2pP4TwUptKKYgwvVzuKX2nY5zAzQ3DWGPtVYdb8srNXlWgBgFmQHd6xBgtD7kjbf6BoGAvRa7rpcWOS2Pw2b25Zdq8u6r108NUnFyb7cspO8wnVZEshs8MpyJMBrNr6qDJVW3KiIJOqxWFrvhpfgvQNkFNDUhDTTQINwc50KbL8OFRn8xOvU8njzEeQbuo78JCYnlhM9d0LNcFEzCFa5XQbuc5V9gv1jkV15M1ASDrs6wenmqgmXe0Thvv99wEZOhDvUVsHlzGZwn500ezXFqrjO5BVJqVtmamcC3v8wWYCCWpo5tkKzgmeeIIdZlpqRZqlg1Jl9IXGGqtRjSPVrvCuzasxfIoDWfQzMNQMb9v4pGxpZ6DKvST0PUHc5dwaC28ijaWj7L3qk2Mm0GKh9YXD0wNirqYuQztfDldzho6D5NNYnITkwNCt1QVzt3wmImVCYB9jtGovvTXc3fcxMGkTAObmcreeWsli3YMeBNj3MgoicpBUPhri",
+   "active": true,
+   "auto": true,
+   "added": "2026-11-29"
   }
  ]
 }

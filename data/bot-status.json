@@ -1546,31 +1546,31 @@
   "pending": 57
  },
  "publish": {
-  "at": "2026-11-28T03:43:53.526Z",
+  "at": "2026-11-29T03:43:58.092Z",
   "ok": true,
   "added": [
    {
-    "id": "1005010804345103",
-    "name": "COMAN MT61 1.96M Portable Light Stand Tripod",
-    "niche": "screens",
-    "cat": "screen-acc",
-    "price": 113,
-    "commission": 7
-   },
-   {
-    "id": "1005006860959251",
-    "name": "FIFINE RGB Gaming Headset",
-    "niche": "gaming",
-    "cat": "gaming-headset",
-    "price": 121,
-    "commission": 7
-   },
-   {
-    "id": "1005007170202184",
-    "name": "M-VAVE Cube BABY Guitar Multi-Effects Pedal",
+    "id": "1005009074428306",
+    "name": "AIYIMA S400 Upgrade Active Speakers Wooden Studio",
     "niche": "music",
-    "cat": "guitar",
-    "price": 120,
+    "cat": "monitor",
+    "price": 381,
+    "commission": 7
+   },
+   {
+    "id": "1005010418148332",
+    "name": "Cute Anime Girl K-Kasane Teto Mousepad Large",
+    "niche": "gaming",
+    "cat": "desk",
+    "price": 29,
+    "commission": 8
+   },
+   {
+    "id": "1005012221694884",
+    "name": "Cardioid Dynamic Microphone SM7B Sm7b 7B Studio",
+    "niche": "podcast",
+    "cat": "mic",
+    "price": 187,
     "commission": 7
    }
   ]
