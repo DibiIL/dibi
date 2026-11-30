@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T10:17:21.308Z",
+ "updated": "2026-11-30T22:17:21.481Z",
  "niches": [
   {
    "id": "music",
@@ -473,7 +473,7 @@
    "added": "2026-10-06",
    "listPrice": 126,
    "commission": 7,
-   "missing": 166,
+   "missing": 167,
    "autoHidden": true
   },
   {
@@ -582,7 +582,7 @@
    "desc": "אוזניות גיימינג אלחוטיות עם מיקרופון, בחיבור 2.4GHz או Bluetooth. תואמות PS5, PS4, PC ו-Mac — קלות ונוחות לשעות ארוכות של משחק.",
    "positive": 98,
    "sold": "4,600+ מכירות",
-   "price": 88,
+   "price": 94,
    "commission": 7,
    "freeShip": true,
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S069d23bc65fa4375a875c38be27f1af09.jpg",
@@ -682,7 +682,7 @@
    "active": false,
    "added": "2026-11-04",
    "listPrice": 97,
-   "missing": 11,
+   "missing": 12,
    "autoHidden": true
   },
   {
@@ -744,14 +744,14 @@
    "desc": "מיקרופון דינמי לגיימינג ולסטרימינג, עם חיבור USB וגם XLR, סינון רעשים, יציאת אוזניות ותאורת RGB.",
    "positive": 98,
    "sold": "430+ מכירות",
-   "price": 157,
+   "price": 168,
    "commission": 7,
    "freeShip": true,
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sbddfe2820721454fa46fadcd42a7d2396.jpg",
    "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4opTXvIVqxhCFp2kGEFuCUeQvfseHXDnPfhIBJd8D7FL7gkyBteDADxiWxEbSu66XQHpQ0JrT0ZpJlQs9ULiisT1SE7Z7Q17ltDggUsqeScDecbAUa4xD8sDFoe80TyeGXfrkzr1Zv2YeTtwQLOanNGCrSE6ogdP4nHTdRwtZSsB4WvVlHkDzNKM70FTRrcCXVowz6vSu8o4utygC8Wdz5hK6281quWvmTiLsloFtqbMfQUWvWWWHwfeBA9nxFZBxYTgiAtrSqtCDwSrazv9UGeDK8gCmoAm4btOdycp3llDQZccxou1Xbz2uyzOKUNZPnim7BUNOkEPOSR3bUcpCVUbMLyJOHNtRGGzOu7guHYkeGTUdusYdo2WI0z35tXQCWxmlEoUhNLCeKWW9mnhi8MWK2IuXjD2Kcv3HUXK8KVN5WkebGXRafpSo4Au5hnvMjZyui8cndR4cRlcM4xT8tyu6On7SDyDzaGV8tvrMktvSuBbYEMWkAXk9EVHZNnoE5j530zPz85Tif1ZyzFyD2p1eu4gb47wCoKlonfUr27DQO2Mj27EL2u6qPzgzw9jFOx3qTzodBwSlp2jyx6SMubi8bAytWJsztzoZe4JpqmVojbb8HotAD4e90ebw2Z7BRnX9TahxICkrDm4dwohVzdhlgyVRoLOcOKhLRUVhVborV7yuNedeMkIkkvgbW5gBsgVl5t6RJbI3u",
    "active": true,
    "added": "2026-11-04",
-   "listPrice": 360
+   "listPrice": 361
   },
   {
    "id": "1005005709908265",
@@ -871,7 +871,7 @@
    "active": false,
    "auto": true,
    "added": "2026-11-06",
-   "missing": 10,
+   "missing": 11,
    "autoHidden": true
   },
   {
@@ -1377,7 +1377,7 @@
    "active": false,
    "auto": true,
    "added": "2026-11-13",
-   "missing": 14,
+   "missing": 15,
    "autoHidden": true
   },
   {
@@ -1787,7 +1787,7 @@
    "active": false,
    "auto": true,
    "added": "2026-11-18",
-   "missing": 4,
+   "missing": 5,
    "autoHidden": true
   },
   {
@@ -1861,7 +1861,7 @@
    "active": false,
    "auto": true,
    "added": "2026-11-19",
-   "missing": 8,
+   "missing": 9,
    "autoHidden": true
   },
   {
@@ -2358,7 +2358,7 @@
    "desc": "אביזר לדיג'יי — לנשיאה, לסידור העמדה ולהופעות.",
    "positive": 96,
    "sold": "420+ מכירות",
-   "price": 199,
+   "price": 203,
    "listPrice": 490,
    "commission": 7,
    "freeShip": true,
