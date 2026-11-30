@@ -1602,31 +1602,31 @@
   "pending": 60
  },
  "publish": {
-  "at": "2026-11-29T03:43:58.092Z",
+  "at": "2026-11-30T03:43:51.415Z",
   "ok": true,
   "added": [
    {
-    "id": "1005009074428306",
-    "name": "AIYIMA S400 Upgrade Active Speakers Wooden Studio",
-    "niche": "music",
-    "cat": "monitor",
-    "price": 381,
+    "id": "1005010271862772",
+    "name": "60 Inch/152cm Camera Tripod",
+    "niche": "screens",
+    "cat": "screen-acc",
+    "price": 92,
     "commission": 7
    },
    {
-    "id": "1005010418148332",
-    "name": "Cute Anime Girl K-Kasane Teto Mousepad Large",
-    "niche": "gaming",
-    "cat": "desk",
-    "price": 29,
-    "commission": 8
+    "id": "1005013423838504",
+    "name": "Carrying Case Backpack",
+    "niche": "dj",
+    "cat": "dj-acc",
+    "price": 124,
+    "commission": 7
    },
    {
-    "id": "1005012221694884",
-    "name": "Cardioid Dynamic Microphone SM7B Sm7b 7B Studio",
-    "niche": "podcast",
-    "cat": "mic",
-    "price": 187,
+    "id": "1005007170671964",
+    "name": "Rowin LT-910 Guitar Tuner Mini Chromatic Tuner",
+    "niche": "music",
+    "cat": "guitar",
+    "price": 56,
     "commission": 7
    }
   ]

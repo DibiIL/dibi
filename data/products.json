@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T22:17:21.093Z",
+ "updated": "2026-11-30T03:43:51.409Z",
  "niches": [
   {
    "id": "music",
@@ -2588,6 +2588,78 @@
    "active": true,
    "auto": true,
    "added": "2026-11-29"
+  },
+  {
+   "id": "1005010271862772",
+   "name": "60 Inch/152cm Camera Tripod",
+   "short": "60 Inch/152cm Camera",
+   "cat": "screen-acc",
+   "niches": [
+    "screens"
+   ],
+   "tag": "אביזר למסך",
+   "icon": "🗜️",
+   "badge": "✨ חדש באתר",
+   "desc": "אביזר למסך ולמקרן — העמדה נוחה, מסודרת ובגובה הנכון. כולל: 60 אינץ', שלט רחוק, גוף מתכת.",
+   "positive": 95,
+   "sold": "490+ מכירות",
+   "price": 92,
+   "listPrice": 188,
+   "commission": 7,
+   "freeShip": true,
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sbc6f800520c5447b9641fbcd8ffccd2br.jpg",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3CoW1kSmcUwaE9nO57WlTcULzbFdCJVHCLv28bQzmmbJBzq4zVBx0XDfugH1lJrhLCUfgpWE8V9hqnOkqNLl3ufR7678SNcJbFkuvJDQQlILGTGCroiKCxJOVQx7f9BIhHfCcdKmPo9iHXNrjjhpyEcwsbtNGOy2yvDSK3EXdGwIrrP3eDjsDnnMW0wiLynn1KkxFh3IZTmnpi72IwJ5v73ygQYSiSePy2WmJGf6xwgpdlVr9kp0XA85IO4qy8IA1tpSTljSFxPA15NAuWR3oJUASUNkhszx4EEd2lBJeaOwdqMygM6IB2oGmKtfJ1xs5ea6A62HAg85mq1criPBHQX6sL3wb9V813pE3sWMzlFd7seKVC6JNMbjFbm3z7mnuzGrX8BWgIE1qyakU1OYcH9fIFEgGck1gP8VRFefzPRdsLIm9ay6lV4x1dtfrsQy0533Ae4uQJ3Dxn7hyckPpdQSiWERsr6Wf6ZbhXr6Dlyrj3dasgsRENFm1AWhRlHQQWlQkNgLf48QTmUD0mas0EGuOZRE4xn14XGz5YXEokZG3wH4A8g52IgTGUxFiMyN4RtO614d5h7HIryYMPMIFLmhIgPMyTdB3ARpo3GHClnGsTuaPimEevMLIBoW1dZxT7tzYM77VKfFRO7n5EzJdb7TsQlizUuWPw0ViRLfHLeXP7n8vQLpkxDtBzffX4kvBHzmhOqItc61Jv0",
+   "active": true,
+   "auto": true,
+   "added": "2026-11-30"
+  },
+  {
+   "id": "1005013423838504",
+   "name": "Carrying Case Backpack",
+   "short": "Carrying Case Backpack",
+   "cat": "dj-acc",
+   "niches": [
+    "dj"
+   ],
+   "tag": "אביזר DJ",
+   "icon": "🧳",
+   "badge": "✨ חדש באתר",
+   "desc": "אביזר לדיג'יי — לנשיאה, לסידור העמדה ולהופעות.",
+   "positive": 98,
+   "sold": "220+ מכירות",
+   "price": 124,
+   "listPrice": 250,
+   "commission": 7,
+   "freeShip": true,
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S191d702df21e46b0b1da31b7ff93d17fP.jpg",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3CoASdFRXxuRnUP9nXpJzv4VNpa85Xma96kEWSqTyxvzYfHvc5NYyD2eGCXB689PwKmJZ1GjJzsJnGsAI1aDZsjhBJCKsejBoyGp6O1wfEImnXHGz1nv5Vhr6PBk5QwsJPqVP3YVFQTIGRpcdpeLgUvJu3dGclIH2FatoQ3JIGw8RxlsfjF8pb7vMYChlcd9aQf8cz1oKa3UmLQEcI7Hlswa7d616PCp9NZdZ65jVvHdychyJYTJ0mJBukwlDSRIB6BDT8xHMIYZQdJTp9pFUtzmZ2Nu9N2xT6NOYnHDe1ZVORodtTBUqkArsPP05Yt21hAzQtDITRPBy31AybOwhW2fI0xJ3LunjS1IJFo4pDeXauuVvtWPoFPa3qs6R8NagaDgI3IPZyzHPVXlOcjOnbmEJvXYNTe042aGcFSib76VYCKexRPmAwyek0Pk6txhfBE0wNeUpA9qzIYWD2KuRH4ba2GTFu45TIkPzUR0TIB65ipV6VNcnE0YOTAPGpe0KUdpm8sokeCDX9chimqEgngbk231pofE7dSAYYXEOQaiL1PktSqR9EUZ21D5bmCkrcXwbm5KS6jnFZ0ve7ONIX6QezzS0CzL7B9Ub03KZajDA24wFbMotStk97YbleuOrVFtRJtMG2enzhAiEZoD9thNpe8vPLMiulyjxcZp2ljdzYvOHvOwwG4FfoImbeKVX0x2ksHb8aXAkrA",
+   "active": true,
+   "auto": true,
+   "added": "2026-11-30"
+  },
+  {
+   "id": "1005007170671964",
+   "name": "Rowin LT-910 Guitar Tuner Mini Chromatic Tuner",
+   "short": "Rowin LT-910 Guitar",
+   "cat": "guitar",
+   "niches": [
+    "music"
+   ],
+   "tag": "אביזר גיטרה",
+   "icon": "🎸",
+   "badge": "✨ חדש באתר",
+   "desc": "אביזר לגיטריסטים — לתרגול, להופעות ולהקלטה בבית.",
+   "positive": 98,
+   "sold": "850+ מכירות",
+   "price": 56,
+   "listPrice": 113,
+   "commission": 7,
+   "freeShip": true,
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S49080372be764685b1eb1989ca4c4734x.jpg",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3Cn3iKMRSjv25B2zqxw1ipIhZz8DYahaEIQ4fkn3RBOBXlJM8dXH3orUNDHHW1aSbYfSWchzUvgehF8edSBrqcXxwl9YC2soqIaLxpB2si35ovfOzfFMQxpGf9LXnPhDqlcu2LEEsbBMuRXmSazMgfIIlCh61cxz2rJqhwq1zBVhiHJfA3QrhWChlGJnwH8GzNdgj0pC38xR14xjnmFaMDYbsRG1MfO5uw2Ye9G8HqvGkMS0si5Tj7Ocm4NhsN8BvMnbIeeXeZvqBzPtlE7wqDEuVjlVrEcy87zXz9efnoaxJ2dJl59RzvmuLjWPTxw1rQy4445QIHwnjdYcuzR3GnWhh5iEUpFMKxyXSkq7PQP4DRkxOUDERGAX9HE2HPiheaQ5QCshfDgImSz5ZvEt8Zc8CNORFCLi1IawGij6w5lH3qxYHbULdW6ataM5kDhr9INCn2vjAGzZ2amxyFBmQ5k5UygrQyok7XDTSICkqs5uKSlHIHaesl5xPYQ1rcAHjqs7ZzRvSB34fJ49qoE08gkOMg4hlzKUrbaUkujyEl8Rtjf4mJeYVgww9PswW10415hTFkUirvBLCsOWcrN7gdS6u42lGiWt3OjSvf9KDe7ss8DkIoPbuSsL4znila9K1i7efutRmVgUwAGEIjmnHLquzMsvuB3Ar9LyWcnmHongI8GDbSsSuxx1q4xqXsRiUkVfYob3QvNArfU",
+   "active": true,
+   "auto": true,
+   "added": "2026-11-30"
   }
  ]
 }
