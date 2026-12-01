@@ -563,6 +563,58 @@ async function publishProducts(kwTree) {
   ready.forEach(r => log(`  [${r.niches[0]}/${r.cat}] ₪${r.price} · ${r.commission}% · ${r.name}`));
 }
 
+// ---------- diagnose: בדיקת מצב השרת והאתר (קריאה בלבד) ----------
+// נכתב ל-data/bot-status.json תחת "server". בלי מפתחות, בלי מזהי קבוצות ובלי מספרי טלפון.
+const DIAG_VERSION = 1;
+function sh(cmd) {
+  try { return execFileSync('bash', ['-c', cmd], { encoding: 'utf8', timeout: 20000, stdio: ['ignore', 'pipe', 'ignore'] }).trim(); }
+  catch (e) { return String(e.stdout || '').trim(); }
+}
+const mask = t => String(t || '')
+  .replace(/\d{8,}(@[gc]\.us)?/g, '<id>')
+  .replace(/((key|secret|token|password|pass)\W{0,3}[:=]\s*['"]?)[^'"\s,;]+/gi, '$1***')
+  .replace(/[A-Za-z0-9_\-]{28,}/g, '<long>');
+async function diagnose() {
+  const state = readJson(STATE_FILE, { kw: {} });
+  const today = todayIL();
+  if (state.diag && state.diag.v === DIAG_VERSION && state.diag.day === today) return;
+  const out = { at: nowIso() };
+  // האתר החי: האם זו הגרסה החדשה (Cloudflare) או הישנה (Netlify)
+  try {
+    const r = await fetch('https://dibi.co.il/', { signal: AbortSignal.timeout(15000) });
+    const html = await r.text();
+    out.site = { status: r.status, newVersion: html.includes('loadData'), server: r.headers.get('server'), cf: !!r.headers.get('cf-ray') };
+  } catch (e) { out.site = { error: e.message }; }
+  out.ns = sh('getent hosts dibi.co.il | head -2; (command -v dig >/dev/null && dig +short NS dibi.co.il) || (command -v host >/dev/null && host -t NS dibi.co.il)').split('\n').filter(Boolean).slice(0, 6);
+  // בוט הוואטסאפ
+  out.node = sh('node -v');
+  out.processes = sh(`ps -eo etime,cmd | grep -E "[n]ode " | grep -v finder.js | cut -c1-160`).split('\n').filter(Boolean).map(mask).slice(0, 10);
+  out.pm2 = sh(`command -v pm2 >/dev/null && pm2 jlist 2>/dev/null | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>{try{JSON.parse(s).forEach(p=>console.log(p.name+" | "+p.pm2_env.status+" | "+p.pm2_env.pm_exec_path+" | restarts "+p.pm2_env.restart_time))}catch(e){}})'`).split('\n').filter(Boolean).slice(0, 10);
+  out.services = sh(`systemctl list-units --type=service --no-legend 2>/dev/null | grep -iE "dibi|bot|whats|node" | cut -c1-120`).split('\n').filter(Boolean).slice(0, 10);
+  out.cron = sh('crontab -l 2>/dev/null | grep -v "^#"').split('\n').filter(Boolean).map(mask).slice(0, 12);
+  const dirs = sh(`find /root /home /opt -maxdepth 4 -type d \\( -name .wwebjs_auth -o -name "auth_info*" -o -name "baileys_auth*" \\) 2>/dev/null | xargs -r -n1 dirname | sort -u`).split('\n').filter(Boolean).slice(0, 5);
+  out.whatsapp = dirs.map(d => {
+    const files = sh(`ls -1p "${d}" | grep -v node_modules | head -40`).split('\n').filter(Boolean);
+    const pkg = readJson(path.join(d, 'package.json'), {});
+    const js = files.filter(f => /\.(c|m)?js$/.test(f));
+    return {
+      dir: d, files,
+      deps: Object.keys({ ...(pkg.dependencies || {}) }), scripts: pkg.scripts || {}, main: pkg.main || null,
+      code: js.slice(0, 6).map(f => ({
+        file: f, lines: +sh(`wc -l < "${d}/${f}"`) || 0,
+        hits: sh(`grep -nE "setInterval|setTimeout\\(|cron|schedule|INTERVAL|MINUTES|HOURS?\\b|GROUP|g\\.us|getChats|products|tracking|link\\.generate|require\\(|sendMessage|MessageMedia|headless|LocalAuth|RemoteAuth" "${d}/${f}" | head -40`).split('\n').filter(Boolean).map(l => mask(l).slice(0, 170)),
+      })),
+      productsSample: files.includes('products.js') || files.includes('products.json') ? mask(sh(`head -c 600 "${d}/${files.includes('products.js') ? 'products.js' : 'products.json'}"`)) : null,
+    };
+  });
+  try {
+    await commitChange(['data/bot-status.json'], 'דוח שרת (בדיקה בלבד)', () => { writeStatus('server', out); return true; });
+    state.diag = { v: DIAG_VERSION, day: today };
+    if (!CFG.dryRun) writeJson(STATE_FILE, state);
+    log('🩺 דוח שרת נשמר');
+  } catch (e) { log('לא הצלחתי לשמור דוח שרת:', e.message); }
+}
+
 // ---------- test ----------
 async function selfTest() {
   let ok = true;
@@ -615,13 +667,14 @@ async function selfTest() {
     if (cmd === 'test') process.exitCode = (await selfTest()) ? 0 : 1;
     else {
       if (!CFG.key || !CFG.secret || !CFG.tracking) throw new Error(`חסרים מפתחות בקובץ ${ENV_FILE} — הריצו שוב את install.sh`);
+      if (cmd === 'diagnose' || cmd === 'prices' || cmd === 'all') { try { await diagnose(); } catch (e) { log('דוח שרת נכשל:', e.message); } }
       if (cmd === 'prices' || cmd === 'all') { try { await updatePrices(); } catch (e) { log('❌ מחירים:', e.message); await reportFailure('prices', e.message); process.exitCode = 1; } }
       if (cmd === 'find' || cmd === 'all') { try { await findProducts(); } catch (e) { log('❌ חיפוש:', e.message); await reportFailure('find', e.message); process.exitCode = 1; } }
       if (cmd === 'find' || cmd === 'all' || cmd === 'publish') {
         try { await publishProducts(readJson(path.join(REPO, 'finder', 'keywords.json'), {})); }
         catch (e) { log('❌ הוספה לאתר:', e.message); await reportFailure('publish', e.message); process.exitCode = 1; }
       }
-      if (!['prices', 'find', 'all', 'publish'].includes(cmd)) log('פקודות: prices | find | publish | all | test');
+      if (!['prices', 'find', 'all', 'publish', 'diagnose'].includes(cmd)) log('פקודות: prices | find | publish | all | test');
     }
   } catch (e) {
     log('❌', e.message);
