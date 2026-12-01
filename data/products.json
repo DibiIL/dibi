@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T22:17:21.481Z",
+ "updated": "2026-12-01T03:43:58.792Z",
  "niches": [
   {
    "id": "music",
@@ -2655,6 +2655,78 @@
    "active": true,
    "auto": true,
    "added": "2026-11-30"
+  },
+  {
+   "id": "1005009243074430",
+   "name": "Red and Black Art Landscapes Large Mouse Pad",
+   "short": "Red and Black",
+   "cat": "desk",
+   "niches": [
+    "gaming"
+   ],
+   "tag": "סטאפ ושולחן",
+   "icon": "🖱️",
+   "badge": "✨ חדש באתר",
+   "desc": "אביזר לעמדת גיימינג ועבודה — שולחן מסודר שנראה טוב.",
+   "positive": 97,
+   "sold": "290+ מכירות",
+   "price": 24,
+   "listPrice": 29,
+   "commission": 8,
+   "freeShip": true,
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S95875c11db6e4020857bfdb947aa5c93t.jpg",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3CmjTLNzhYzgtHPTkAHP4YyY7dLcXMLm3z8d8FDJ8ULpEBJq7dZE8n2pICJq9XUYMpHJjQn0ToguriouUCTAJfi1VRJ25c0NcFXCF7N94flbjJZlfS1fsPLCYbdyFBCYCStAvl1iE1SDHJT7D8Agjk4ekXoPBLQhioxwPusD42imp122ouLgWRXjpugLmbqCSVzetsoq7hNVSuO3VltzdXDDo0IvlrcVAhN0TkTYgxXDfpsLKkEZCMRpLkgb4NzNE3cWOVkFV4vHE8Ew22ysloaT5mSDHiYjo9AUSKyCrpWrrWRfqcYhcID8fZVkM3wdYY69TnWttSxgndR4E9AqDIcFdEmYow6fEYfgcpXFDcRnwXAS2rHRWTF7I9RuEVTOvIjvYD3g9dj0LHRzmAlRlont74gGgPHt2nF8pnivjgXqZ4hLy666uGhXNis1LCUBszW2pTY9MvBd8dHqHHAlc5411GlJIQCKqDbuKgJOhXVfRUifbfrqsofL55pzKHdXEWvMDuTTXZYrwENwKEEjb6kr03BUc9A5HBDoBNEHNuOxgUzx8PDwRbzJTUECiN1aBiUWEuJ4K1CJHK1gwZhXsZfHEmxwjjhYG1liXTp6aBsXJ59xm99CTmCYXjNK75x8CGujnJz1gREa4tjKZrro78WHlA5c8Nhzb6NIyCyHCRbucDAiIuPKi90Vb8aRLzX98MNrzWSie4aNXlz",
+   "active": true,
+   "auto": true,
+   "added": "2026-12-01"
+  },
+  {
+   "id": "1005008144765816",
+   "name": "Long Arm Stand",
+   "short": "Long Arm Stand",
+   "cat": "screen-acc",
+   "niches": [
+    "screens"
+   ],
+   "tag": "אביזר למסך",
+   "icon": "🗜️",
+   "badge": "✨ חדש באתר",
+   "desc": "אביזר למסך ולמקרן — העמדה נוחה, מסודרת ובגובה הנכון. כולל: הצמדה מגנטית.",
+   "positive": 98,
+   "sold": "250+ מכירות",
+   "price": 131,
+   "listPrice": 269,
+   "commission": 7,
+   "freeShip": true,
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S04349f1cd96a4e8fad20febc14253aa3V.jpg",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3C3R1Kg41kdIUujwWkeyOAeyMYt0JVD9v9aSJeEDQhhatuoszq0YqvQDHALdmXNRAmPDbP7B93i2nWUtj2tSNfTVgPEX41IT07xbBn85YEySfkCSJi2slD2u1JZmrmBywGiohBRbpBdlPIkhse1hvDjMpwrFErB7Lx9QnnlUp1KB9XqqGFBBw12vqfLfhrfKuwBb1U431pRF7L6ot4waqkwboAWs1mHIRts5Q5KAIk4XvJTg6rbU1o5CYAW7mKYixeO1XjxELEPrhJtNDEJhCS8QbD66TTSSdirLwQVLHiojrxIvtwOIriyLrdYDqyT02llXb5gwRrUkJDDWmKqLRozf20aXk0a9UfjDOWUPgcIcglLQ2ejiF3XBtUtYAbij6zInFavhsndIfkMJoyKAqK0Awkx3iIIENrVWX5NkqiMRQMuqxLZLPOEVPKkSYpmLiAlxapwfZOupQmM34ia53ViDKhzDl3a3AlX31O2Ywm1GLHZj5eXr0SHKnhTl4oYV008hv12EFtRL3cHHLouGYMMEDvvNdf3neV5Fz85yG5zwGjF1aLhBtUcbV6Za77pHZUyFrsHVmmCnMpttmSWn8rnz2Pc2fXv1q7UzF8Sx83iUvgeoQJi4WvsnDzcJs0xRRvvKstc1ibPZSu0XOrQD8lJEyPC2Vyvrj6Fht9Vp1IKosSwvZuDHWTDDIm8vJgDZC1xhyESztI7cXoU",
+   "active": true,
+   "auto": true,
+   "added": "2026-12-01"
+  },
+  {
+   "id": "1005010248459259",
+   "name": "MAONO PD200W Hybrid Wireless Podcast Mic",
+   "short": "MAONO PD200W Hybrid",
+   "cat": "mic",
+   "niches": [
+    "podcast"
+   ],
+   "tag": "מיקרופון פודקאסט",
+   "icon": "🎙️",
+   "badge": "✨ חדש באתר",
+   "desc": "מיקרופון לפודקאסט ולסטרימינג — קול חם ונקי, בלי רעשי חדר. כולל: חיבור XLR, מיקרופון דינמי.",
+   "positive": 99,
+   "sold": "220+ מכירות",
+   "price": 309,
+   "listPrice": 371,
+   "commission": 10,
+   "freeShip": true,
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/A645744db7c6741adac9e6113d15864a0y.jpg",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3CoZw0kwiJBIKShPc0AYWo2l28OU75nzfbPScMgPOhcLb5HMlpabYFC4fq6zciXAWyzKJtZvWKeocYZOmUtW9fKn11CZrbXdKHoXWIA9GYznsDnLRTvFBHke5aAMB1UYn4IQIKxmlWmm0duVgqd157lX3GDaj6aa9kLOnGrhDz9J6bsjDu0lMZwS5QK7l85WqeLqdoiUlcmbYrw9ITXu61q5L0otlCjklfFQQ2nbvsGkWR9kSn4103xrXGQvwitSHKfDNUgW67wdJsRJ0Eb8IUAlWKYaz1cws1ME6knP1iAnSHqp0jwBmNe2lq5CY6FX4DVb0OErzBacau7EtEiVBxKZ1QTbouFY4M1Uog0nEiKP5cbVuZTgQyX2ntC3m4rtE1UjflgBYjdOK29NXQtjoETVvRwur1RNIcREHEAwGvTBlxp66yIgQS0pl4manDXigDS2qWYZImislzFahftFI2RKIvZlbg7f2Wr9BcdVxNRykcINP0fJtidmK6PxIeU9xdzOZBqETJ70Fm4i19YVb1sGuTP3a9T4VCNoF2olgBzMYY5M2N47nfVV5Ii6KZ6gjKqy8rLBn4GXnsl9N0uLfweDOoREFvizpslPAidwF7bvlOEr1uD6ZNOwmJncp3BLyKWJcWhqBUtbWaybMGn0a7bPIN9l9iJLMNVMnzlQJZNyAawmcgcaiPffjVtmvtq6d0uUOg6RudlR9Ft",
+   "active": true,
+   "auto": true,
+   "added": "2026-12-01"
   }
  ]
 }

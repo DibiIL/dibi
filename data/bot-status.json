@@ -1643,32 +1643,32 @@
   "pending": 60
  },
  "publish": {
-  "at": "2026-11-30T03:43:51.415Z",
+  "at": "2026-12-01T03:43:58.797Z",
   "ok": true,
   "added": [
    {
-    "id": "1005010271862772",
-    "name": "60 Inch/152cm Camera Tripod",
+    "id": "1005009243074430",
+    "name": "Red and Black Art Landscapes Large Mouse Pad",
+    "niche": "gaming",
+    "cat": "desk",
+    "price": 24,
+    "commission": 8
+   },
+   {
+    "id": "1005008144765816",
+    "name": "Long Arm Stand",
     "niche": "screens",
     "cat": "screen-acc",
-    "price": 92,
+    "price": 131,
     "commission": 7
    },
    {
-    "id": "1005013423838504",
-    "name": "Carrying Case Backpack",
-    "niche": "dj",
-    "cat": "dj-acc",
-    "price": 124,
-    "commission": 7
-   },
-   {
-    "id": "1005007170671964",
-    "name": "Rowin LT-910 Guitar Tuner Mini Chromatic Tuner",
-    "niche": "music",
-    "cat": "guitar",
-    "price": 56,
-    "commission": 7
+    "id": "1005010248459259",
+    "name": "MAONO PD200W Hybrid Wireless Podcast Mic",
+    "niche": "podcast",
+    "cat": "mic",
+    "price": 309,
+    "commission": 10
    }
   ]
  }
