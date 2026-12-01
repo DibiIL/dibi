@@ -756,6 +756,19 @@ async function selfTest() {
     if (alive) { log('ריצה אחרת עדיין פעילה — יוצא.'); return; }
     fs.writeFileSync(lock, String(process.pid));
   }
+  // עדכון עצמי: מושכים את הקוד העדכני מ-GitHub, ואם הבוט עצמו השתנה — מריצים מיד את הגרסה החדשה
+  if (!process.env.DIBI_REEXEC && !CFG.gitRemote) {
+    try {
+      const before = fs.readFileSync(__filename, 'utf8');
+      syncRepo();
+      if (fs.readFileSync(__filename, 'utf8') !== before) {
+        log('נמשך קוד חדש של הבוט מ-GitHub — מריץ את הגרסה החדשה');
+        fs.unlinkSync(lock);
+        const r = require('child_process').spawnSync(process.execPath, [__filename, ...process.argv.slice(2)], { stdio: 'inherit', env: { ...process.env, DIBI_REEXEC: '1' } });
+        process.exit(r.status ?? 1);
+      }
+    } catch (e) { log('עדכון הקוד נכשל, ממשיך עם הגרסה הקיימת:', e.message); }
+  }
   try {
     if (cmd === 'test') process.exitCode = (await selfTest()) ? 0 : 1;
     else {
