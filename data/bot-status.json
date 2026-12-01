@@ -1738,5 +1738,174 @@
     "commission": 10
    }
   ]
+ },
+ "server": {
+  "at": "2026-12-01T16:17:01.617Z",
+  "site": {
+   "status": 200,
+   "newVersion": true,
+   "server": "cloudflare",
+   "cf": true
+  },
+  "ns": [
+   "2606:4700:3031::ac43:8a04 dibi.co.il",
+   "2606:4700:3036::6815:3eb7 dibi.co.il",
+   "cortney.ns.cloudflare.com.",
+   "donald.ns.cloudflare.com."
+  ],
+  "node": "v22.23.3",
+  "processes": [
+   "26-23:35:57 node /root/dibi-bot/bot.js"
+  ],
+  "pm2": [
+   "dibi | online | /root/dibi-bot/bot.js | restarts 304"
+  ],
+  "services": [
+   "kmod-static-nodes.service                             loaded active exited  Create List of Static Device Nodes",
+   "  systemd-tmpfiles-setup-dev-early.service              loaded active exited  Create Static Device Nodes in /dev gracefu",
+   "  systemd-tmpfiles-setup-dev.service                    loaded active exited  Create Static Device Nodes in /dev"
+  ],
+  "cron": [
+   "17 */6 * * * cd /root/dibi-finder && /usr/bin/node /root/dibi-finder/repo/finder/finder.js prices >> /root/dibi-finder/finder.log 2>&1 # dibi-finder",
+   "43 5 * * * cd /root/dibi-finder && /usr/bin/node /root/dibi-finder/repo/finder/finder.js find >> /root/dibi-finder/finder.log 2>&1 # dibi-finder",
+   "0 4 * * 0 tail -n 3000 /root/dibi-finder/finder.log > /root/dibi-finder/finder.log.tmp && mv /root/dibi-finder/finder.log.tmp /root/dibi-finder/finder.log # dibi-finder"
+  ],
+  "whatsapp": [
+   {
+    "dir": "/root/dibi-bot",
+    "files": [
+     "afflinks.js",
+     "bot.js",
+     "holidays.js",
+     "images-cache.json",
+     "links-cache.json",
+     "media.js",
+     "messages.js",
+     "package.json",
+     "package-lock.json",
+     "products.js",
+     "server-setup.sh",
+     "state.json",
+     "voice.js"
+    ],
+    "deps": [
+     "qrcode",
+     "whatsapp-web.js"
+    ],
+    "scripts": {
+     "start": "node bot.js"
+    },
+    "main": "bot.js",
+    "code": [
+     {
+      "file": "afflinks.js",
+      "lines": 122,
+      "hits": [
+       "6:const fs = require('fs');",
+       "7:const path = require('path');",
+       "8:const crypto = require('crypto');",
+       "54:// ── קריאה ל-API: aliexpress.affiliate.link.generate ──",
+       "55:async function generate(source, trackingId, creds) {",
+       "57:    method: 'aliexpress.affiliate.link.generate',",
+       "63:    tracking_id: trackingId,",
+       "76:async function convert(link, trackingId, creds) {",
+       "79:    try { return await generate(itemUrl, trackingId, creds); } catch (e) { /* ננסה עם הלינק המקורי */ }",
+       "81:  return generate(link, trackingId, creds);",
+       "86:async function withTracking(text, trackingId) {",
+       "88:  if (!trackingId || !links.length) return { text, ok: true, errors: [] };",
+       "93:    const cacheKey = *** + '|' + link;",
+       "98:        cache[cacheKey] = *** convert(link, trackingId, creds);",
+       "108:async function prepareLinks(products, trackingId) {",
+       "109:  if (!trackingId) return;",
+       "112:  for (const p of products) {",
+       "113:    const r = await withTracking(p.message, trackingId);",
+       "117:  console.log(`🔗 Tracking ID \"${trackingId}\": ${good}/${products.length} מוצרים עם לינק מעודכן`);"
+      ]
+     },
+     {
+      "file": "bot.js",
+      "lines": 448,
+      "hits": [
+       "1:const { Client, LocalAuth, MessageMedia } = require('whatsapp-web.js');",
+       "2:const { productImage, prepareImages } = require('./media');",
+       "3:const { compose } = require('./voice');",
+       "4:const qrcode = require('qrcode');",
+       "5:const fs = require('fs');",
+       "6:const { exec } = require('child_process');",
+       "7:const path = require('path');",
+       "8:const { canSend, todayInfo, TZ } = require('./holidays');",
+       "9:const products = require('./products');",
+       "10:const { withTracking, prepareLinks } = require('./afflinks');",
+       "11:const { opener, vary, shuffle } = require('./messages');",
+       "16:const GROUP_NAME   = '';   // שם הקבוצה בדיוק כמו בוואטסאפ — אם ממלאים, הבוט מתחיל לבד בלי פקודה",
+       "23:const GROUP_INVITE = '';   // קישור הצטרפות לקבוצה (https://chat.whatsapp.com/...). אם ריק — הבוט מנסה לקחת אותו לבד מהקבוצה (צריך להיות מנהל בקבוצה)",
+       "58:  queue = queue.filter(i => Number.isInteger(i) && i >= 0 && i < products.length);",
+       "59:  if (!queue.length) queue = shuffle(products.length, lastProduct);",
+       "68:  authStrategy: new LocalAuth(),",
+       "71:    headless: IS_SERVER,",
+       "97:  if (!ticker) ticker = setInterval(tick, 30 * 1000);",
+       "111:  // התחלה אוטומטית לפי GROUP_NAME, אחרת מחכים לבחירת קבוצה בצ׳אט הפרטי",
+       "114:    if (GROUP_NAME) {",
+       "115:      const g = groups.find(g => g.name.trim() === GROUP_NAME.trim());",
+       "121:      console.log(`⚠️ לא נמצאה קבוצה בשם \"${GROUP_NAME}\".`);",
+       "134:    client.getChats(),",
+       "135:    new Promise((_, rej) => setTimeout(() => rej(new Error('timeout')), 60000)),",
+       "199:  '📦 !products — רשימת המוצרים, ואז !send 3 לשליחת מוצר מסוים',",
+       "208:  if (chatId.endsWith('@g.us')) return false;",
+       "243:  const say = async text => { console.log(`[${time()}] ↩️ ${text.split('\\n')[0]}`); try { await client.sendMessage(chatId, text); } catch (e) {} };",
+       "247:    if (chatId.endsWith('@g.us')) {",
+       "290:      const p = products[nextIndex()];",
+       "300:    if (cmd === '!products') return say('📦 *המוצרים:*\\n' + products.map((p, i) => `${i + 1}. ${p.name}`).join('\\n') + '\\n\\nלשליחה שלח למשל: !send 3');",
+       "305:      if (isNaN(num) || num < 1 || num > products.length) return say(`⚠️ שלח מספר בין 1 ל-${products.length}. לרשימה: !products`);",
+       "339:  if (GROUP_INVITE) return GROUP_INVITE;",
+       "346:    console.log(`[${time()}] ⚠️ לא הצלחתי לקבל קישור הצטרפות לקבוצה (צריך להיות מנהל, או למלא GROUP_INVITE): ${e.message}`);",
+       "370:        const media = await MessageMedia.fromUrl(url, { unsafeMime: true });",
+       "371:        await client.sendMessage(to, media, { caption: text });",
+       "378:  await client.sendMessage(to, text);",
+       "387:    const p = products[idx];",
+       "413:      new Promise((_, rej) => setTimeout(() => rej(new Error('המחיקה נתקעה (timeout)')), 10000)),",
+       "421:function wait(ms) { return new Promise(r => setTimeout(r, ms)); }",
+       "424:prepareLinks(products, TRACKING_ID)"
+      ]
+     },
+     {
+      "file": "holidays.js",
+      "lines": 158,
+      "hits": []
+     },
+     {
+      "file": "media.js",
+      "lines": 80,
+      "hits": [
+       "4:// אפשר גם לקבוע תמונה ידנית: במוצר ב-products.js מוסיפים  image: 'https://...'",
+       "6:const fs = require('fs');",
+       "7:const path = require('path');",
+       "8:const crypto = require('crypto');",
+       "9:const { resolveItemUrl, loadCreds } = require('./afflinks');",
+       "35:  const p = data?.<long>?.resp_result?.result?.products?.product?.[0];",
+       "69:async function prepareImages(products) {",
+       "72:  for (const p of products) {",
+       "76:  console.log(`🖼️  תמונות: ${good}/${products.length} מוצרים עם תמונה`);"
+      ]
+     },
+     {
+      "file": "messages.js",
+      "lines": 140,
+      "hits": [
+       "5:const { israelParts, dayDate } = require('./holidays');"
+      ]
+     },
+     {
+      "file": "products.js",
+      "lines": 191,
+      "hits": [
+       "1:const products = [",
+       "191:module.exports = products;"
+      ]
+     }
+    ],
+    "productsSample": "const products = [\n  {\n    name: 'MAONO PS22 Lite USB Audio Interface',\n    message: `🎛️ *דיל מ-Dibi | ממשק אודיו*\n\n*MAONO PS22 Lite* — ממשק אודיו USB עם כניסת XLR 🎙️\n\n✅ Plug & Play — אין צורך בהתקנה\n✅ תואם לכל DAW\n✅ XLR מקצועי במחיר ביתי\n✈️ משלוח חינם לישראל\n\n💰 *רק ₪154*\n\n👉 https://s.click.aliexpress.com/e/_c3Lvs4dJ\n\n📲 _Dibi.co.il — ציוד מוזיקה מקצועי_`\n  },\n  {\n    name: 'FIFINE AmpliGame A2 RGB USB Microphone',\n    message: `🎙️ *דיל מ-Dibi | מיקר"
+   }
+  ]
  }
 }
