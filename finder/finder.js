@@ -298,7 +298,26 @@ function fitsCategory(title, price, conf) {
   return true;
 }
 
-function pickKeywords(kwTree, state) {
+// כמה מוצרים פעילים יש באתר בכל תחום/קטגוריה
+function siteCounts(site) {
+  const count = {};
+  (site.products || []).filter(p => p.active !== false).forEach(p => (p.niches || []).forEach(n => { const k = n + '/' + p.cat; count[k] = (count[k] || 0) + 1; }));
+  return count;
+}
+// ספים לכל קטגוריה: ברירת המחדל מ-.env, וקטגוריות של ציוד יקר (קונטרולרים, מסכים) יכולות להגדיר ספים משלהן ב-keywords.json
+function thresholds(conf, siteCount) {
+  conf = conf || {};
+  const empty = !siteCount;
+  return {
+    minCommission: conf.minCommission ?? CFG.minCommission,
+    minOrders: conf.minOrders ?? CFG.minOrders,
+    minRating: conf.minRating ?? CFG.minRating,
+    pubOrders: conf.publishMinOrders ?? (empty ? Math.min(CFG.publishMinOrders, 50) : CFG.publishMinOrders),
+    pubRating: conf.publishMinRating ?? (empty ? Math.min(CFG.publishMinRating, 92) : CFG.publishMinRating),
+  };
+}
+
+function pickKeywords(kwTree, state, count = {}) {
   const all = [];
   for (const [niche, cats] of Object.entries(kwTree)) {
     if (niche.startsWith('_')) continue;
@@ -306,11 +325,13 @@ function pickKeywords(kwTree, state) {
   }
   const used = state.kw || {};
   // הכי פחות בשימוש לאחרונה קודם; גיוון — לא יותר משתי מילים מאותה קטגוריה בריצה
-  all.sort((a, b) => ((used[a.kw] || {}).at || 0) - ((used[b.kw] || {}).at || 0) || Math.random() - 0.5);
+  // איזון: קודם הקטגוריות עם הכי מעט מוצרים באתר, ובתוכן — מילת החיפוש שהכי מזמן לא נוסתה
+  const c = k => count[k.niche + '/' + k.cat] || 0;
+  all.sort((a, b) => c(a) - c(b) || ((used[a.kw] || {}).at || 0) - ((used[b.kw] || {}).at || 0) || Math.random() - 0.5);
   const picked = [], perCat = {};
   for (const k of all) {
     const key = k.niche + '/' + k.cat;
-    if ((perCat[key] || 0) >= 2) continue;
+    if ((perCat[key] || 0) >= (c(k) === 0 ? 3 : 2)) continue;
     perCat[key] = (perCat[key] || 0) + 1;
     picked.push(k);
     if (picked.length >= CFG.keywordsPerRun) break;
@@ -323,7 +344,10 @@ async function findProducts() {
   const kwTree = readJson(path.join(REPO, 'finder', 'keywords.json'), null);
   if (!kwTree) throw new Error('finder/keywords.json חסר או לא תקין');
   const state = readJson(STATE_FILE, { kw: {} });
-  const picked = pickKeywords(kwTree, state);
+  const siteNow = readJson(PRODUCTS(), { products: [] });
+  const counts = siteCounts(siteNow);
+  const picked = pickKeywords(kwTree, state, counts);
+  const reasons = {};
   log(`מחפש ${picked.length} מילות חיפוש: ${picked.map(k => k.kw).join(' · ')}`);
 
   const found = []; // מועמדים גולמיים מהריצה הזו
@@ -346,10 +370,10 @@ async function findProducts() {
           orders: num(p.lastest_volume), rating: num(p.evaluate_rate),
           image: p.product_main_image_url || '', link: p.promotion_link || '', url: p.product_detail_url || '',
         };
-        if (!c.link || !c.price) continue;
-        if (c.commission === null || c.commission < CFG.minCommission) continue;
-        if ((c.orders || 0) < CFG.minOrders) continue;
-        if (c.rating !== null && c.rating < CFG.minRating) continue;
+        const th = thresholds(catRules(kwTree, k.niche, k.cat), counts[k.niche + '/' + k.cat] || 0);
+        const why = !c.link ? 'link' : !c.price ? 'price' : (c.commission === null || c.commission < th.minCommission) ? 'commission'
+          : (c.orders || 0) < th.minOrders ? 'orders' : (c.rating !== null && c.rating < th.minRating) ? 'rating' : null;
+        if (why) { reasons[k.kw] = reasons[k.kw] || {}; reasons[k.kw][why] = (reasons[k.kw][why] || 0) + 1; continue; }
         if (JUNK.test(title) || !relevant(title, k.kw)) continue;
         if (!fitsCategory(title, c.price, catRules(kwTree, k.niche, k.cat))) continue;
         c.model = modelKey(title);
@@ -413,11 +437,13 @@ async function findProducts() {
       cand.pending.push(entry); added.push(entry);
     }
     // מגבלת גודל: שומרים את הטובים ביותר
-    if (cand.pending.length > CFG.maxPending) cand.pending = cand.pending.sort((a, b) => score(b) - score(a)).slice(0, CFG.maxPending);
+    // כשהרשימה מלאה — שומרים קודם מועמדים לקטגוריות הריקות באתר
+    const cc = c => counts[c.niche + '/' + c.cat] || 0;
+    if (cand.pending.length > CFG.maxPending) cand.pending = cand.pending.sort((a, b) => cc(a) - cc(b) || score(b) - score(a)).slice(0, CFG.maxPending);
     cand.pending.sort((a, b) => a.niche.localeCompare(b.niche) || a.cat.localeCompare(b.cat) || b.num - a.num);
     cand.updated = nowIso();
     writeJson(path.join(REPO, 'data', 'candidates.json'), cand);
-    writeStatus('find', { at: nowIso(), ok: true, keywords: picked.map(k => k.kw), rawMatches: found.length, added: added.map(c => c.num), pending: cand.pending.length });
+    writeStatus('find', { at: nowIso(), ok: true, keywords: picked.map(k => k.kw), reasons, rawMatches: found.length, added: added.map(c => c.num), pending: cand.pending.length });
     return true;
   });
   log(added.length ? `🆕 ${added.length} מועמדים חדשים:` : 'לא נמצאו מועמדים חדשים בריצה הזו.');
@@ -496,15 +522,20 @@ async function publishProducts(kwTree) {
   syncRepo();
   const site = readJson(PRODUCTS(), { products: [], categories: {} });
   const cand = readJson(path.join(REPO, 'data', 'candidates.json'), { pending: [] });
-  const count = {};
-  site.products.filter(p => p.active !== false).forEach(p => (p.niches || []).forEach(n => { const k = n + '/' + p.cat; count[k] = (count[k] || 0) + 1; }));
-  // עדיפות לקטגוריות שעדיין ריקות באתר, ואחר כך הזמנות, עמלה ודירוג
-  const score = c => Math.log10((c.orders || 1) + 1) * 10 + (c.commission || 0) - (count[c.niche + '/' + c.cat] || 0) * 6 + ((c.rating || 95) - 95);
+  const count = siteCounts(site);
+  // איזון: מספר שווה של מוצרים בכל קטגוריה — קודם הקטגוריות הכי ריקות, ובתוך אותה רמה לפי הזמנות, עמלה ודירוג
+  const cnt = c => count[c.niche + '/' + c.cat] || 0;
+  const allCats = Object.entries(kwTree).filter(([n]) => !n.startsWith('_')).flatMap(([n, cats]) => Object.keys(cats).map(c => count[n + '/' + c] || 0));
+  const floor = allCats.length ? Math.min(...allCats) : 0;
+  const score = c => Math.log10((c.orders || 1) + 1) * 10 + (c.commission || 0) + ((c.rating || 95) - 95);
   const eligible = (cand.pending || [])
-    .filter(c => (c.orders || 0) >= CFG.publishMinOrders && (c.rating || 0) >= CFG.publishMinRating && (c.commission || 0) >= CFG.minCommission && c.link)
+    .filter(c => { const th = thresholds(catRules(kwTree, c.niche, c.cat), cnt(c)); return (c.orders || 0) >= th.pubOrders && (c.rating || 0) >= th.pubRating && (c.commission || 0) >= th.minCommission && c.link; })
     .filter(c => fitsCategory(c.title, c.price, catRules(kwTree, c.niche, c.cat)))
     .filter(c => !site.products.some(p => String(p.id) === c.id || (p.cat === c.cat && similar(p.name, c.title))))
-    .sort((a, b) => score(b) - score(a));
+    .sort((a, b) => cnt(a) - cnt(b) || score(b) - score(a));
+  // קטגוריות שכבר מלאות הרבה מעל הממוצע לא מקבלות עוד מוצרים כל עוד יש קטגוריות חסרות
+  const balanced = eligible.filter(c => cnt(c) <= floor + 2);
+  if (balanced.length >= quota) eligible.splice(0, eligible.length, ...balanced);
   // גיוון: מוצר אחד לכל קטגוריה, ועדיפות לתחומים שונים
   const picks = [], usedCats = new Set(), usedNiches = new Set();
   for (const pass of [0, 1]) for (const c of eligible) {
@@ -522,7 +553,7 @@ async function publishProducts(kwTree) {
     const d = details.get(c.id);
     if (!d) { log(`  דילגתי (לא נמצא ב-API): ${c.title.slice(0, 60)}`); continue; }
     const price = bestPrice(d), cr = commission(d) ?? c.commission, link = d.promotion_link || c.link;
-    if (!price || !link || !/^https:\/\/s\.click\.aliexpress\.com\//.test(link) || !(cr >= CFG.minCommission)) { log(`  דילגתי (אין מחיר/קישור/עמלה): ${c.title.slice(0, 60)}`); continue; }
+    if (!price || !link || !/^https:\/\/s\.click\.aliexpress\.com\//.test(link) || !(cr >= thresholds(catRules(kwTree, c.niche, c.cat), cnt(c)).minCommission)) { log(`  דילגתי (אין מחיר/קישור/עמלה): ${c.title.slice(0, 60)}`); continue; }
     const conf = catRules(kwTree, c.niche, c.cat) || {};
     const title = d.product_title && similar(d.product_title, c.title) ? d.product_title : c.title;
     const feats = hebrewFeatures(title, c.cat);
