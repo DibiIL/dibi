@@ -418,7 +418,7 @@ function card(p){
         : p.positive ? `<span class="stars">👍</span><span class="stars-score">${esc(p.positive)}%</span><span class="stars-count">חוות דעת חיוביות</span>` : ''}${p.sold ? `<span class="stars-count">(${esc(p.sold)})</span>` : ''}</div>
       <div class="product-footer">
         <div><div class="price-row"><div class="price-current">${fmt(p.price)}</div>${old}</div>${p.freeShip !== false ? '<div class="price-ship">✈ משלוח חינם</div>' : ''}</div>
-        <a href="${esc(p.link)}" target="_blank" rel="sponsored noopener" class="btn-buy" data-track="${esc(p.short || p.name)}">לרכישה ←</a>
+        <a href="${esc(p.link)}" target="_blank" rel="sponsored noopener" class="btn-buy" data-track="${esc(p.short || p.name)}" data-pid="${esc(p.id)}" data-cat="${esc(p.cat)}">לרכישה ←</a>
       </div>
     </div>
   </div>`;
@@ -515,6 +515,7 @@ document.addEventListener('click', e => {
   if (c) { state.cat = c.dataset.cat; renderChips(); renderCatalog(); return; }
   const b = e.target.closest('[data-track]');
   if (b && typeof trackClick === 'function') trackClick(b.dataset.track + (state.niche !== ALL ? ' | ' + state.niche : ''));
+  if (b) stat('click', { pid: b.dataset.pid, cat: b.dataset.cat, niche: state.niche !== ALL ? state.niche : null });
 });
 function fromHash(scroll){
   const h = location.hash.slice(1);
@@ -522,6 +523,33 @@ function fromHash(scroll){
   return false;
 }
 window.addEventListener('hashchange', () => fromHash(true));
+
+/* סטטיסטיקה: צפיות וקליקים לפי מקור התנועה (אינסטגרם, פייסבוק, טיקטוק...). בלי עוגיות ובלי פרטים אישיים. */
+const SRC = (() => {
+  let s = null;
+  try { s = sessionStorage.getItem('dibi_src'); } catch (_) {}
+  if (s) return s;
+  const u = new URLSearchParams(location.search).get('utm_source');
+  const r = document.referrer ? new URL(document.referrer).hostname.replace(/^www\./, '') : '';
+  const map = [[/instagram/, 'instagram'], [/facebook|fb\.(com|me)/, 'facebook'], [/tiktok/, 'tiktok'], [/whatsapp|wa\.me/, 'whatsapp'],
+    [/google\./, 'google'], [/youtube|youtu\.be/, 'youtube'], [/t\.me|telegram/, 'telegram']];
+  s = (u && u.toLowerCase()) || (map.find(([re]) => re.test(r)) || [])[1] || (r && !r.endsWith('dibi.co.il') ? 'other' : 'direct');
+  try { sessionStorage.setItem('dibi_src', s); } catch (_) {}
+  return s;
+})();
+const SID = (() => {
+  try { let v = sessionStorage.getItem('dibi_sid'); if (!v) { v = Math.random().toString(36).slice(2, 12); sessionStorage.setItem('dibi_sid', v); } return v; }
+  catch (_) { return Math.random().toString(36).slice(2, 12); }
+})();
+function stat(t, extra) {
+  try {
+    const ref = document.referrer ? new URL(document.referrer).hostname : '';
+    const body = JSON.stringify({ t, src: SRC, ref, sid: SID, ...(extra || {}) });
+    if (navigator.sendBeacon) navigator.sendBeacon('/api/t', new Blob([body], { type: 'application/json' }));
+    else fetch('/api/t', { method: 'POST', body, keepalive: true });
+  } catch (_) {}
+}
+stat('view');
 
 /* load data */
 /* הנתונים נטענים ישר מ-GitHub, כדי שעדכוני הבוט יופיעו מיד בלי פריסה חדשה של האתר. אם GitHub לא זמין — העותק המקומי. */

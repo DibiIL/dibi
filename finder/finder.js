@@ -253,6 +253,7 @@ async function updatePrices() {
     return true; // תמיד שומרים את הדוח — גם משמש "דופק" שהבוט חי
   });
   if (changes.length) changes.forEach(c => log('  ' + c)); else log('המחירים לא השתנו.');
+  try { await verifyLinks(details); } catch (e) { log('בדיקת קישורים נכשלה:', e.message); }
 }
 
 // ---------- find ----------
@@ -594,6 +595,67 @@ async function publishProducts(kwTree) {
   ready.forEach(r => log(`  [${r.niches[0]}/${r.cat}] ₪${r.price} · ${r.commission}% · ${r.name}`));
 }
 
+// ---------- verify: בדיקה מוצר-מוצר של קישור ה-Affiliate והעמלה ----------
+// לכל מוצר באתר: עוקבים אחרי ההפניות של קישור s.click ובודקים שהוא מגיע לעמוד של אותו מוצר ב-AliExpress,
+// ורושמים את שלושת שדות העמלה שה-API מחזיר (רגילה / מוצר חם / שוק מקומי). נכתב ל-data/link-report.json פעם ביום.
+async function followLink(url) {
+  const hops = [];
+  let cur = url;
+  for (let i = 0; i < 6; i++) {
+    let r;
+    try { r = await fetch(cur, { redirect: 'manual', headers: { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126 Safari/537.36', 'Accept-Language': 'he-IL,he;q=0.9' }, signal: AbortSignal.timeout(15000) }); }
+    catch (e) { return { ok: false, error: e.message, hops }; }
+    const loc = r.headers.get('location');
+    hops.push({ status: r.status, host: (() => { try { return new URL(cur).hostname; } catch (_) { return ''; } })() });
+    if (r.status >= 300 && r.status < 400 && loc) {
+      cur = new URL(loc, cur).toString();
+      if (/\/item\/\d{10,}/.test(cur)) return { ok: true, final: cur, status: r.status, hops }; // הגענו לעמוד המוצר — לא צריך לטעון אותו
+      continue;
+    }
+    let body = '';
+    if (r.status === 200 && !/aliexpress\.(com|us|ru)\/item\//.test(cur)) { try { body = (await r.text()).slice(0, 200000); } catch (_) {} }
+    return { ok: r.status < 400, final: cur, status: r.status, hops, body };
+  }
+  return { ok: true, final: cur, hops };
+}
+async function verifyLinks(details) {
+  const state = readJson(STATE_FILE, { kw: {} });
+  const today = todayIL();
+  if (state.linksChecked === today && process.argv[2] !== 'verify') return;
+  syncRepo();
+  const site = readJson(PRODUCTS(), { products: [] });
+  const items = [];
+  for (const p of site.products.filter(x => x.active !== false)) {
+    const d = details.get(String(p.id));
+    const f = p.link ? await followLink(p.link) : { ok: false, error: 'אין קישור' };
+    const text = (f.final || '') + ' ' + (f.body || '');
+    const idMatch = text.includes(String(p.id));
+    const rate = x => (x === undefined || x === null || x === '' ? null : num(x));
+    items.push({
+      id: String(p.id), name: p.short || p.name,
+      link: { ok: !!f.ok, reachesProduct: idMatch, status: f.status || null, hops: (f.hops || []).length, finalHost: (() => { try { return new URL(f.final).hostname; } catch (_) { return null; } })(), error: f.error || null },
+      commission: d ? { regular: rate(d.commission_rate), hot: rate(d.hot_product_commission_rate), market: rate(d.relevant_market_commission_rate) } : null,
+      shownOnSite: p.commission ?? null,
+      inApi: !!d,
+    });
+    await sleep(400);
+  }
+  const summary = {
+    total: items.length,
+    linkOk: items.filter(i => i.link.reachesProduct).length,
+    linkProblem: items.filter(i => !i.link.reachesProduct).map(i => i.name),
+    noCommission: items.filter(i => i.commission && !(i.commission.regular > 0) && !(i.commission.hot > 0) && !(i.commission.market > 0)).map(i => i.name),
+    regularBelowShown: items.filter(i => i.commission && i.commission.regular !== null && i.shownOnSite !== null && i.commission.regular < i.shownOnSite).length,
+  };
+  await commitChange(['data/link-report.json'], 'בדיקת קישורים ועמלות', () => {
+    writeJson(path.join(REPO, 'data', 'link-report.json'), { at: nowIso(), summary, items });
+    return true;
+  });
+  state.linksChecked = today;
+  if (!CFG.dryRun) writeJson(STATE_FILE, state);
+  log(`🔗 קישורים תקינים: ${summary.linkOk}/${summary.total}` + (summary.linkProblem.length ? ` · בעיה ב: ${summary.linkProblem.join(', ')}` : ''));
+}
+
 // ---------- diagnose: בדיקת מצב השרת והאתר (קריאה בלבד) ----------
 // נכתב ל-data/bot-status.json תחת "server". בלי מפתחות, בלי מזהי קבוצות ובלי מספרי טלפון.
 const DIAG_VERSION = 1;
@@ -698,14 +760,14 @@ async function selfTest() {
     if (cmd === 'test') process.exitCode = (await selfTest()) ? 0 : 1;
     else {
       if (!CFG.key || !CFG.secret || !CFG.tracking) throw new Error(`חסרים מפתחות בקובץ ${ENV_FILE} — הריצו שוב את install.sh`);
-      if (cmd === 'diagnose' || cmd === 'prices' || cmd === 'all') { try { await diagnose(); } catch (e) { log('דוח שרת נכשל:', e.message); } }
-      if (cmd === 'prices' || cmd === 'all') { try { await updatePrices(); } catch (e) { log('❌ מחירים:', e.message); await reportFailure('prices', e.message); process.exitCode = 1; } }
+      if (cmd === 'diagnose' || cmd === 'prices' || cmd === 'all' || cmd === 'verify') { try { await diagnose(); } catch (e) { log('דוח שרת נכשל:', e.message); } }
+      if (cmd === 'prices' || cmd === 'all' || cmd === 'verify') { try { await updatePrices(); } catch (e) { log('❌ מחירים:', e.message); await reportFailure('prices', e.message); process.exitCode = 1; } }
       if (cmd === 'find' || cmd === 'all') { try { await findProducts(); } catch (e) { log('❌ חיפוש:', e.message); await reportFailure('find', e.message); process.exitCode = 1; } }
       if (cmd === 'find' || cmd === 'all' || cmd === 'publish') {
         try { await publishProducts(readJson(path.join(REPO, 'finder', 'keywords.json'), {})); }
         catch (e) { log('❌ הוספה לאתר:', e.message); await reportFailure('publish', e.message); process.exitCode = 1; }
       }
-      if (!['prices', 'find', 'all', 'publish', 'diagnose'].includes(cmd)) log('פקודות: prices | find | publish | all | test');
+      if (!['prices', 'find', 'all', 'publish', 'diagnose', 'verify'].includes(cmd)) log('פקודות: prices | find | publish | all | test');
     }
   } catch (e) {
     log('❌', e.message);
