@@ -1,27 +1,10 @@
 {
  "prices": {
-  "at": "2026-12-01T16:17:25.308Z",
+  "at": "2026-12-01T22:17:26.055Z",
   "ok": true,
   "checked": 105,
   "returned": 100,
-  "changes": [
-   "Gaming Laptop Cooler: ₪71 → ₪69",
-   "Lenovo Original Stylus: ₪90 → ₪91",
-   "FIFINE Gaming USB: ₪171 → ₪172",
-   "TAVOSOP Portable 4: ₪97 → ₪98",
-   "APEXEL 10-20X Zoom: ₪117 → ₪116",
-   "Ourlife 4K Action: ₪207 → ₪206",
-   "Wireless Gaming Headset: ₪94 → ₪95",
-   "Zealsound RGB Recording: ₪128 → ₪127",
-   "XMSJ Laptop Stand: ₪123 → ₪126",
-   "Acinaci Wireless Gaming: ₪76 → ₪78",
-   "Haomuren USB Microphone: ₪91 → ₪90",
-   "Cardioid Dynamic Microphone: ₪176 → ₪177",
-   "Carrying Case Backpack: ₪124 → ₪126",
-   "Rowin LT-910 Guitar: ₪53 → ₪52",
-   "Long Arm Stand: ₪131 → ₪132",
-   "MAONO PD200W Hybrid: ₪309 → ₪318"
-  ],
+  "changes": [],
   "items": [
    {
     "id": "1005012329009344",
@@ -187,7 +170,7 @@
     "id": "1005008719757425",
     "name": "V8S Sound Card",
     "before": 63,
-    "missing": 170,
+    "missing": 171,
     "after": 63,
     "listPrice": 126,
     "siteImage": "https://ae-pic-a1.aliexpress-media.com/kf/Sdc4f469239b84743be1cd7fa0b76a808A.jpg",
@@ -325,7 +308,7 @@
     "id": "1005007805766024",
     "name": "HOMEFISH Light Bar",
     "before": 42,
-    "missing": 15,
+    "missing": 16,
     "after": 42,
     "listPrice": 97,
     "siteImage": "https://ae-pic-a1.aliexpress-media.com/kf/S5f07b510728442a48ce25a6e280b7effo.png",
@@ -447,7 +430,7 @@
     "id": "1005009184927989",
     "name": "Spring-Free Microphone Arm",
     "before": 54,
-    "missing": 14,
+    "missing": 15,
     "after": 54,
     "listPrice": 118,
     "siteImage": "https://ae-pic-a1.aliexpress-media.com/kf/Sb82a2513a2e54a53b81944a723891fc7R.png",
@@ -472,7 +455,7 @@
    {
     "id": "1005006861793306",
     "name": "Gaming Laptop Cooler",
-    "before": 71,
+    "before": 69,
     "api": {
      "sale": "69.44",
      "app": "69.44",
@@ -568,7 +551,7 @@
    {
     "id": "1005009874196617",
     "name": "Lenovo Original Stylus",
-    "before": 90,
+    "before": 91,
     "api": {
      "sale": "91.39",
      "app": "91.39",
@@ -616,7 +599,7 @@
    {
     "id": "1005005950115658",
     "name": "FIFINE Gaming USB",
-    "before": 171,
+    "before": 172,
     "api": {
      "sale": "171.90",
      "app": "171.90",
@@ -650,8 +633,8 @@
     "name": "Professional Studio Low",
     "before": 164,
     "api": {
-     "sale": "164.37",
-     "app": "164.37",
+     "sale": "164.34",
+     "app": "164.34",
      "original": "383.20",
      "currency": "ILS"
     },
@@ -664,7 +647,7 @@
    {
     "id": "1005011940113445",
     "name": "TAVOSOP Portable 4",
-    "before": 97,
+    "before": 98,
     "api": {
      "sale": "98.39",
      "app": "98.39",
@@ -777,7 +760,7 @@
     "id": "1005004110574958",
     "name": "HIFIMAN Edition XS",
     "before": 620,
-    "missing": 18,
+    "missing": 19,
     "after": 620,
     "listPrice": 2869,
     "siteImage": "https://ae-pic-a1.aliexpress-media.com/kf/S02ccee5607da49b7a983a8803398565d4.jpg",
@@ -818,7 +801,7 @@
    {
     "id": "1005008932500509",
     "name": "APEXEL 10-20X Zoom",
-    "before": 117,
+    "before": 116,
     "api": {
      "sale": "116.38",
      "app": "116.38",
@@ -914,7 +897,7 @@
    {
     "id": "1005012177106297",
     "name": "Ourlife 4K Action",
-    "before": 207,
+    "before": 206,
     "api": {
      "sale": "206.46",
      "app": "206.46",
@@ -994,7 +977,7 @@
    {
     "id": "1005008908865943",
     "name": "Wireless Gaming Headset",
-    "before": 94,
+    "before": 95,
     "api": {
      "sale": "94.90",
      "app": "94.90",
@@ -1091,7 +1074,7 @@
     "id": "1005007344994416",
     "name": "Gaming Laptop Cooling",
     "before": 64,
-    "missing": 12,
+    "missing": 13,
     "after": 64,
     "listPrice": 140,
     "siteImage": "https://ae-pic-a1.aliexpress-media.com/kf/S57b263c2f2244dc9b975f5f25b6ef61fo.jpg",
@@ -1132,7 +1115,7 @@
    {
     "id": "1005007096854664",
     "name": "Zealsound RGB Recording",
-    "before": 128,
+    "before": 127,
     "api": {
      "sale": "127.11",
      "app": "127.11",
@@ -1292,7 +1275,7 @@
    {
     "id": "1005008589597733",
     "name": "XMSJ Laptop Stand",
-    "before": 123,
+    "before": 126,
     "api": {
      "sale": "125.99",
      "app": "125.99",
@@ -1340,7 +1323,7 @@
    {
     "id": "1005007805449941",
     "name": "Acinaci Wireless Gaming",
-    "before": 76,
+    "before": 78,
     "api": {
      "sale": "77.97",
      "app": "77.97",
@@ -1356,7 +1339,7 @@
    {
     "id": "1005006994683790",
     "name": "Haomuren USB Microphone",
-    "before": 91,
+    "before": 90,
     "api": {
      "sale": "90.49",
      "app": "90.49",
@@ -1564,7 +1547,7 @@
    {
     "id": "1005012221694884",
     "name": "Cardioid Dynamic Microphone",
-    "before": 176,
+    "before": 177,
     "api": {
      "sale": "177.16",
      "app": "177.16",
@@ -1596,7 +1579,7 @@
    {
     "id": "1005013423838504",
     "name": "Carrying Case Backpack",
-    "before": 124,
+    "before": 126,
     "api": {
      "sale": "126.39",
      "app": "126.39",
@@ -1612,7 +1595,7 @@
    {
     "id": "1005007170671964",
     "name": "Rowin LT-910 Guitar",
-    "before": 53,
+    "before": 52,
     "api": {
      "sale": "52.25",
      "app": "52.25",
@@ -1644,7 +1627,7 @@
    {
     "id": "1005008144765816",
     "name": "Long Arm Stand",
-    "before": 131,
+    "before": 132,
     "api": {
      "sale": "131.90",
      "app": "131.90",
@@ -1660,7 +1643,7 @@
    {
     "id": "1005010248459259",
     "name": "MAONO PD200W Hybrid",
-    "before": 309,
+    "before": 318,
     "api": {
      "sale": "317.90",
      "app": "317.90",
