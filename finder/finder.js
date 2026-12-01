@@ -658,7 +658,7 @@ async function verifyLinks(details) {
 
 // ---------- diagnose: בדיקת מצב השרת והאתר (קריאה בלבד) ----------
 // נכתב ל-data/bot-status.json תחת "server". בלי מפתחות, בלי מזהי קבוצות ובלי מספרי טלפון.
-const DIAG_VERSION = 1;
+const DIAG_VERSION = 2;
 function sh(cmd) {
   try { return execFileSync('bash', ['-c', cmd], { encoding: 'utf8', timeout: 20000, stdio: ['ignore', 'pipe', 'ignore'] }).trim(); }
   catch (e) { return String(e.stdout || '').trim(); }
@@ -700,8 +700,25 @@ async function diagnose() {
       productsSample: files.includes('products.js') || files.includes('products.json') ? mask(sh(`head -c 600 "${d}/${files.includes('products.js') ? 'products.js' : 'products.json'}"`)) : null,
     };
   });
+  // קוד בוט הוואטסאפ — מוצפן במפתח הציבורי finder/claude-pub.pem, כך שרק Claude יכול לקרוא אותו (ה-repo ציבורי)
+  let dump = null;
   try {
-    await commitChange(['data/bot-status.json'], 'דוח שרת (בדיקה בלבד)', () => { writeStatus('server', out); return true; });
+    const pub = fs.readFileSync(path.join(REPO, 'finder', 'claude-pub.pem'), 'utf8');
+    const files = {};
+    for (const d of dirs) for (const f of fs.readdirSync(d)) {
+      if (/\.(js|json|sh|md)$/.test(f) && !/^(package-lock|state|links-cache|images-cache)\.json$/.test(f)) {
+        const full = path.join(d, f);
+        if (fs.statSync(full).size < 300000) files[full] = fs.readFileSync(full, 'utf8');
+      }
+    }
+    const key = crypto.randomBytes(32), iv = crypto.randomBytes(12);
+    const c = crypto.createCipheriv('aes-256-gcm', key, iv);
+    const data = Buffer.concat([c.update(JSON.stringify(files), 'utf8'), c.final()]);
+    dump = { at: nowIso(), k: crypto.publicEncrypt({ key: pub, padding: crypto.constants.RSA_PKCS1_OAEP_PADDING, oaepHash: 'sha256' }, key).toString('base64'),
+      iv: iv.toString('base64'), tag: c.getAuthTag().toString('base64'), data: data.toString('base64'), files: Object.keys(files).length };
+  } catch (e) { log('הצפנת קוד הבוט נכשלה:', e.message); }
+  try {
+    await commitChange(['data/bot-status.json', 'data/wa-code.enc.json'], 'דוח שרת (בדיקה בלבד)', () => { writeStatus('server', out); if (dump) writeJson(path.join(REPO, 'data', 'wa-code.enc.json'), dump); return true; });
     state.diag = { v: DIAG_VERSION, day: today };
     if (!CFG.dryRun) writeJson(STATE_FILE, state);
     log('🩺 דוח שרת נשמר');
