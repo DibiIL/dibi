@@ -2008,21 +2008,15 @@
   ]
  },
  "whatsapp": {
-  "at": "2026-12-02T10:17:25.323Z",
+  "at": "2026-12-02T16:17:35.702Z",
   "bot": {
    "online": true,
-   "restarts": 304,
+   "restarts": 305,
    "paused": false,
    "hasGroup": true,
-   "nextSendAt": "2026-12-02T11:43:29.589Z",
-   "lastProduct": 6
+   "nextSendAt": "2026-12-02T16:20:30.029Z",
+   "lastProduct": "1005005466762416"
   },
-  "deployed": [
-   "afflinks.js",
-   "bot.js",
-   "catalog.js",
-   "voice.js"
-  ],
-  "ok": true
+  "deployed": []
  }
 }
