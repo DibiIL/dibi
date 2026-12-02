@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T16:17:25.305Z",
+ "updated": "2026-12-02T03:43:51.756Z",
  "niches": [
   {
    "id": "music",
@@ -2725,6 +2725,78 @@
    "active": true,
    "auto": true,
    "added": "2026-12-01"
+  },
+  {
+   "id": "1005007636243499",
+   "name": "Portable Phonograph 33/45RPM Turntable Player",
+   "short": "Portable Phonograph 33/45RPM",
+   "cat": "turntable",
+   "niches": [
+    "dj"
+   ],
+   "tag": "פטיפון",
+   "icon": "🎶",
+   "badge": "✨ חדש באתר",
+   "desc": "פטיפון לתקליטים — לאספנים, לדיג'ייז ולמי שאוהב סאונד ויניל.",
+   "positive": 98,
+   "sold": "150+ מכירות",
+   "price": 166,
+   "listPrice": 354,
+   "commission": 7,
+   "freeShip": true,
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/H87ff2b9d51834f8e8fe113ac9d565d57r.jpg",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3CnEBslBPrBt3q6aBbeiURIA7lziItdcdhhNATcdSAZt8JU5o8qGlCk3yIevu416YY4a6bxLD0TX1VC1gsO4n7nzf5szWZPCohfUsNrNuCHdaNaOyCNIWMXmOEIHiSkL41T2WA1FhkPaE6QUPAfDsZzkkRp37jPDY0wfgmf2qYlsqXQlDpM8KDHultLvThTvnj1FNtNJvIGVTUGuBSnEFQCU8DVwPjwC60jxk77EF8BMCPhnUgA6w0FRvxYTgYmmw1YaceD41uTZP02vdbILOUAuEnYmxD2HV9r3m1nSS2SBrCUSl880pOVYZk4PhXRZgz5nQlxOyHyIEVWhzrLg1Y4furZTcBaEM5tRDQHyRb03FeCnWKLx7FMXFWwjz0QpgD9odlYGGlN0hyIvCFMwkQS6yIg4CFodkKKXGaqHCIuBab3w8IHLWf0BMoas2zkOWZkOncXd6JefqoW5rnDTCEA8f0U7fREJoWTtnRLUpsNb1xSCJRtBp3s8KaQAJ7xJQQBnJ0GxP1yqnrok0xaBiGUUwHhtOehIZRPLOzxIwuq4JlpSqqsX3TsRlX26K4QBSca3MgcHESTJpZqKXt7fAejJ5N1649IgdOF40lV7MwRECVjQBnyFVIrJIgpFqhWgw20l8q18LpB6eOEWnpg8tIZTfdjU5WKoh6FWkw20czPhoFeYwj4T4tRLyqTsXJyvnCiQASqNNoYMzUU",
+   "active": true,
+   "auto": true,
+   "added": "2026-12-02"
+  },
+  {
+   "id": "1005011845411021",
+   "name": "12.3 Inch Portable Monitor Touchscreen HDMI",
+   "short": "12.3 Inch Portable",
+   "cat": "display",
+   "niches": [
+    "screens"
+   ],
+   "tag": "מסך",
+   "icon": "🖥️",
+   "badge": "✨ חדש באתר",
+   "desc": "מסך נוסף לעבודה, עריכה וגיימינג — יותר מקום על השולחן. כולל: חיבור USB-C, 12.3 אינץ', פאנל IPS, מסך מגע.",
+   "positive": 100,
+   "sold": "93 מכירות",
+   "price": 285,
+   "listPrice": 522,
+   "commission": 3,
+   "freeShip": true,
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S8eabbda3261d402fb145f076d0e6f99c7.jpg",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3CmIOK1SydgzvHKwiZp0FKSNzziPswl2m1gXUgY37qEwhRqzTbsJHxuc6ffP7nXsVJ7ioZhAye1TLD8xI5mSF4MBgIjqYA2I2jFxD6o83mpmDSkM3ORhb9WoFkMWw5uaco7r6lnTPEnIWZK4o2XNes7jqg6nbJG1HvlHFySdvuWOEfn8BiDDP4QSj5mnuMforonEZdZtEvnUwl9CPt0Drt3oadOnUmA29p3YrsavLPCTkHZbTm7SeMVm2YlIupykeTSpjulpNmCurrxuCCQoNGzo1gJ7ZU6sA61fb5QQL4pw14s5t6YbsKbV828XS1cw25gZhY1nLRTWj2Vk45jCaqZ7RiOtoHhJarHIfu3B9gOdBkMslCJ0s0PC5QKRqazgqOdQ6VrzpmqDZ6S1yLyimmGk16mRMGOUEYdD4zv53TLshNBAfgeQL7b77Kz6DDfy0b9B1yGen6ARZYvlo5pJvBYhWiPxoMsJpZFroblIrLhwsXj6uwn9CusZ3iVQtJjp1irluQPppmRRYpeeN251nLfWn3Rdl1IglRXicVPg0U4Cx2kP9PSaVKJoxg1k3IP1omOv61llnrtPGP9RGNm3AooT9a7CUwUfthp9cY5VpkufGNsB3L8Wj6h2D19Uq1nFCKXC5P1nM6rQWWmie00VPBqOabWbx0KEuaOmFFkslI2r37TmEW5dUs82pQFW34n8jiNNnUHW1eQWrG1",
+   "active": true,
+   "auto": true,
+   "added": "2026-12-02"
+  },
+  {
+   "id": "1005010266089511",
+   "name": "Ourlife 4K30FPS Action Camera HD 16MP WiFi 2.0",
+   "short": "Ourlife 4K30FPS Action",
+   "cat": "camera",
+   "niches": [
+    "creators"
+   ],
+   "tag": "מצלמת רשת",
+   "icon": "📷",
+   "badge": "✨ חדש באתר",
+   "desc": "מצלמת רשת לשידורים, לשיחות וידאו ולהקלטה מול המחשב.",
+   "positive": 98,
+   "sold": "400+ מכירות",
+   "price": 106,
+   "listPrice": 234,
+   "commission": 7,
+   "freeShip": true,
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sc0dc79da27484ff7b6da08353efa45ceN.jpg",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3CoyjC0hOanIMgL5G6e6FkUlknwunraMOdo5QVnze8WfNrsnapftznVcppiiNNosze2pethH7ITghAZS4plqVsTfx9FZMQHSB9T6VFCG0aSbZOkZFgc7LVMtPMZpFjd8vYPCVpSo7D1frStju9Puw4zW1cr36qADw2BQ8TTZDwxpv3TCokTeGjMF6X2PsX7CX5bdNcIfl7oGDSr4X5le55u5mFZ6U9fN6hFhTC0O6NDIGJCh4zMe5WsUIFtd81iQWKv5WRBm14scox6nnsG67W4mWjQBcApiO4zbeadkJ9hoyBHg3mbOklob8JPYnxwTC3e6EL1UfWTK0MWjIFTi5sXc4XEWx7cnTM20rDdFXA7WQ5BP2b2yTpD37NzLsZpqkTxFWQ05h9q3Pra58Ls66MaBzfkaR95zcs1GBD7ouF0k4EYBfyV72Pm9ebaaMwRRVrTEG9FBLm69YsuyGGTsiPaqKmWqK2rOrtFvpgZ920MLRUwBsnbgE2XhhCsv17C1pX3Zps4eAwAU95EYbgEtIcOkk1yY1UmCRUF3MdHTMCKUyTh1AyyDZ3A7bfBGKYyedLkOrYKRhFUumwXucrzXwP9GdL30hh0mv08kQ7YaB60nNkOLkX7vnag3v8r2nD7EXvXwTmB4bJsr5p1pAlGpAD0tVeqKS0oKKEOABetsX7suwHCn064v46pJPs6taaXOBncODT8sg6xlZj6",
+   "active": true,
+   "auto": true,
+   "added": "2026-12-02"
   }
  ]
 }
