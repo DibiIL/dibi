@@ -1,8 +1,8 @@
 {
- "at": "2026-12-01T22:18:42.514Z",
+ "at": "2026-12-02T22:19:05.538Z",
  "summary": {
-  "total": 100,
-  "linkOk": 100,
+  "total": 102,
+  "linkOk": 102,
   "linkProblem": [],
   "noCommission": [],
   "regularBelowShown": 18
@@ -372,25 +372,6 @@
   {
    "id": "1005008337928752",
    "name": "Ezcap326C",
-   "link": {
-    "ok": true,
-    "reachesProduct": true,
-    "status": 302,
-    "hops": 1,
-    "finalHost": "www.aliexpress.com",
-    "error": null
-   },
-   "commission": {
-    "regular": 7,
-    "hot": 0,
-    "market": null
-   },
-   "shownOnSite": 7,
-   "inApi": true
-  },
-  {
-   "id": "1005008406447372",
-   "name": "MAONO PD100X",
    "link": {
     "ok": true,
     "reachesProduct": true,
@@ -1906,6 +1887,63 @@
     "market": null
    },
    "shownOnSite": 10,
+   "inApi": true
+  },
+  {
+   "id": "1005007636243499",
+   "name": "Portable Phonograph 33/45RPM",
+   "link": {
+    "ok": true,
+    "reachesProduct": true,
+    "status": 302,
+    "hops": 1,
+    "finalHost": "www.aliexpress.com",
+    "error": null
+   },
+   "commission": {
+    "regular": 7,
+    "hot": 0,
+    "market": null
+   },
+   "shownOnSite": 7,
+   "inApi": true
+  },
+  {
+   "id": "1005011845411021",
+   "name": "12.3 Inch Portable",
+   "link": {
+    "ok": true,
+    "reachesProduct": true,
+    "status": 302,
+    "hops": 1,
+    "finalHost": "www.aliexpress.com",
+    "error": null
+   },
+   "commission": {
+    "regular": 3,
+    "hot": 0,
+    "market": null
+   },
+   "shownOnSite": 3,
+   "inApi": true
+  },
+  {
+   "id": "1005010266089511",
+   "name": "Ourlife 4K30FPS Action",
+   "link": {
+    "ok": true,
+    "reachesProduct": true,
+    "status": 302,
+    "hops": 1,
+    "finalHost": "www.aliexpress.com",
+    "error": null
+   },
+   "commission": {
+    "regular": 7,
+    "hot": 0,
+    "market": null
+   },
+   "shownOnSite": 7,
    "inApi": true
   }
  ]
