@@ -2064,5 +2064,23 @@
     "productsSample": "const products = [\n  {\n    name: 'MAONO PS22 Lite USB Audio Interface',\n    message: `🎛️ *דיל מ-Dibi | ממשק אודיו*\n\n*MAONO PS22 Lite* — ממשק אודיו USB עם כניסת XLR 🎙️\n\n✅ Plug & Play — אין צורך בהתקנה\n✅ תואם לכל DAW\n✅ XLR מקצועי במחיר ביתי\n✈️ משלוח חינם לישראל\n\n💰 *רק ₪154*\n\n👉 https://s.click.aliexpress.com/e/_c3Lvs4dJ\n\n📲 _Dibi.co.il — ציוד מוזיקה מקצועי_`\n  },\n  {\n    name: 'FIFINE AmpliGame A2 RGB USB Microphone',\n    message: `🎙️ *דיל מ-Dibi | מיקר"
    }
   ]
+ },
+ "whatsapp": {
+  "at": "2026-12-02T10:17:25.323Z",
+  "bot": {
+   "online": true,
+   "restarts": 304,
+   "paused": false,
+   "hasGroup": true,
+   "nextSendAt": "2026-12-02T11:43:29.589Z",
+   "lastProduct": 6
+  },
+  "deployed": [
+   "afflinks.js",
+   "bot.js",
+   "catalog.js",
+   "voice.js"
+  ],
+  "ok": true
  }
 }
