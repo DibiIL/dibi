@@ -1839,7 +1839,7 @@
   ]
  },
  "server": {
-  "at": "2026-12-01T22:17:03.368Z",
+  "at": "2026-12-02T22:17:03.321Z",
   "site": {
    "status": 200,
    "newVersion": true,
@@ -1847,17 +1847,17 @@
    "cf": true
   },
   "ns": [
-   "2606:4700:3036::6815:3eb7 dibi.co.il",
    "2606:4700:3031::ac43:8a04 dibi.co.il",
-   "cortney.ns.cloudflare.com.",
-   "donald.ns.cloudflare.com."
+   "2606:4700:3036::6815:3eb7 dibi.co.il",
+   "donald.ns.cloudflare.com.",
+   "cortney.ns.cloudflare.com."
   ],
   "node": "v22.23.3",
   "processes": [
-   "27-05:35:59 node /root/dibi-bot/bot.js"
+   "11:59:37 node /root/dibi-bot/bot.js"
   ],
   "pm2": [
-   "dibi | online | /root/dibi-bot/bot.js | restarts 304"
+   "dibi | online | /root/dibi-bot/bot.js | restarts 305"
   ],
   "services": [
    "kmod-static-nodes.service                             loaded active exited  Create List of Static Device Nodes",
@@ -1874,10 +1874,13 @@
     "dir": "/root/dibi-bot",
     "files": [
      "afflinks.js",
+     "backup-2026-12-02T10-17-25-828Z/",
      "bot.js",
+     "catalog.js",
      "holidays.js",
      "images-cache.json",
      "links-cache.json",
+     "local.json",
      "media.js",
      "messages.js",
      "package.json",
@@ -1898,32 +1901,32 @@
     "code": [
      {
       "file": "afflinks.js",
-      "lines": 122,
+      "lines": 123,
       "hits": [
        "6:const fs = require('fs');",
        "7:const path = require('path');",
        "8:const crypto = require('crypto');",
-       "54:// ── קריאה ל-API: aliexpress.affiliate.link.generate ──",
-       "55:async function generate(source, trackingId, creds) {",
-       "57:    method: 'aliexpress.affiliate.link.generate',",
-       "63:    tracking_id: trackingId,",
-       "76:async function convert(link, trackingId, creds) {",
-       "79:    try { return await generate(itemUrl, trackingId, creds); } catch (e) { /* ננסה עם הלינק המקורי */ }",
-       "81:  return generate(link, trackingId, creds);",
-       "86:async function withTracking(text, trackingId) {",
-       "88:  if (!trackingId || !links.length) return { text, ok: true, errors: [] };",
-       "93:    const cacheKey = *** + '|' + link;",
-       "98:        cache[cacheKey] = *** convert(link, trackingId, creds);",
-       "108:async function prepareLinks(products, trackingId) {",
-       "109:  if (!trackingId) return;",
-       "112:  for (const p of products) {",
-       "113:    const r = await withTracking(p.message, trackingId);",
-       "117:  console.log(`🔗 Tracking ID \"${trackingId}\": ${good}/${products.length} מוצרים עם לינק מעודכן`);"
+       "55:// ── קריאה ל-API: aliexpress.affiliate.link.generate ──",
+       "56:async function generate(source, trackingId, creds) {",
+       "58:    method: 'aliexpress.affiliate.link.generate',",
+       "64:    tracking_id: trackingId,",
+       "77:async function convert(link, trackingId, creds) {",
+       "80:    try { return await generate(itemUrl, trackingId, creds); } catch (e) { /* ננסה עם הלינק המקורי */ }",
+       "82:  return generate(link, trackingId, creds);",
+       "87:async function withTracking(text, trackingId) {",
+       "89:  if (!trackingId || !links.length) return { text, ok: true, errors: [] };",
+       "94:    const cacheKey = *** + '|' + link;",
+       "99:        cache[cacheKey] = *** convert(link, trackingId, creds);",
+       "109:async function prepareLinks(products, trackingId) {",
+       "110:  if (!trackingId) return;",
+       "113:  for (const p of products) {",
+       "114:    const r = await withTracking(p.message, trackingId);",
+       "118:  console.log(`🔗 Tracking ID \"${trackingId}\": ${good}/${products.length} מוצרים עם לינק מעודכן`);"
       ]
      },
      {
       "file": "bot.js",
-      "lines": 448,
+      "lines": 461,
       "hits": [
        "1:const { Client, LocalAuth, MessageMedia } = require('whatsapp-web.js');",
        "2:const { productImage, prepareImages } = require('./media');",
@@ -1933,38 +1936,51 @@
        "6:const { exec } = require('child_process');",
        "7:const path = require('path');",
        "8:const { canSend, todayInfo, TZ } = require('./holidays');",
-       "9:const products = require('./products');",
-       "10:const { withTracking, prepareLinks } = require('./afflinks');",
-       "11:const { opener, vary, shuffle } = require('./messages');",
-       "16:const GROUP_NAME   = '';   // שם הקבוצה בדיוק כמו בוואטסאפ — אם ממלאים, הבוט מתחיל לבד בלי פקודה",
-       "23:const GROUP_INVITE = '';   // קישור הצטרפות לקבוצה (https://chat.whatsapp.com/...). אם ריק — הבוט מנסה לקחת אותו לבד מהקבוצה (צריך להיות מנהל בקבוצה)",
-       "58:  queue = queue.filter(i => Number.isInteger(i) && i >= 0 && i < products.length);",
-       "59:  if (!queue.length) queue = shuffle(products.length, lastProduct);",
-       "68:  authStrategy: new LocalAuth(),",
-       "71:    headless: IS_SERVER,",
-       "97:  if (!ticker) ticker = setInterval(tick, 30 * 1000);",
-       "111:  // התחלה אוטומטית לפי GROUP_NAME, אחרת מחכים לבחירת קבוצה בצ׳אט הפרטי",
-       "114:    if (GROUP_NAME) {",
-       "115:      const g = groups.find(g => g.name.trim() === GROUP_NAME.trim());",
-       "121:      console.log(`⚠️ לא נמצאה קבוצה בשם \"${GROUP_NAME}\".`);",
-       "134:    client.getChats(),",
-       "135:    new Promise((_, rej) => setTimeout(() => rej(new Error('timeout')), 60000)),",
-       "199:  '📦 !products — רשימת המוצרים, ואז !send 3 לשליחת מוצר מסוים',",
-       "208:  if (chatId.endsWith('@g.us')) return false;",
-       "243:  const say = async text => { console.log(`[${time()}] ↩️ ${text.split('\\n')[0]}`); try { await client.sendMessage(chatId, text); } catch (e) {} };",
-       "247:    if (chatId.endsWith('@g.us')) {",
-       "290:      const p = products[nextIndex()];",
-       "300:    if (cmd === '!products') return say('📦 *המוצרים:*\\n' + products.map((p, i) => `${i + 1}. ${p.name}`).join('\\n') + '\\n\\nלשליחה שלח למשל: !send 3');",
-       "305:      if (isNaN(num) || num < 1 || num > products.length) return say(`⚠️ שלח מספר בין 1 ל-${products.length}. לרשימה: !products`);",
-       "339:  if (GROUP_INVITE) return GROUP_INVITE;",
-       "346:    console.log(`[${time()}] ⚠️ לא הצלחתי לקבל קישור הצטרפות לקבוצה (צריך להיות מנהל, או למלא GROUP_INVITE): ${e.message}`);",
-       "370:        const media = await MessageMedia.fromUrl(url, { unsafeMime: true });",
-       "371:        await client.sendMessage(to, media, { caption: text });",
-       "378:  await client.sendMessage(to, text);",
-       "387:    const p = products[idx];",
-       "413:      new Promise((_, rej) => setTimeout(() => rej(new Error('המחיקה נתקעה (timeout)')), 10000)),",
-       "421:function wait(ms) { return new Promise(r => setTimeout(r, ms)); }",
-       "424:prepareLinks(products, TRACKING_ID)"
+       "9:const catalog = require('./catalog');",
+       "10:const staticProducts = (() => { try { return require('./products'); } catch (e) { return []; } })();",
+       "11:// המוצרים מגיעים מהאתר (catalog.js) ומתרעננים לפני כל שימוש; products.js נשאר רק כגיבוי",
+       "12:let products = catalog.load(staticProducts);",
+       "13:const refresh = () => (products = catalog.load(staticProducts));",
+       "17:const { withTracking, prepareLinks } = require('./afflinks');",
+       "18:const { opener, vary, shuffle } = require('./messages');",
+       "23:const GROUP_NAME   = '';   // שם הקבוצה בדיוק כמו בוואטסאפ — אם ממלאים, הבוט מתחיל לבד בלי פקודה",
+       "30:const GROUP_INVITE = LOCAL.groupInvite || 'https://chat.whatsapp.com/DvEnXLhU2RY2DSl3z3tAzM';   // קישור הצטרפות לקבוצה (https://chat.whatsapp.com/...). אם ריק — הבוט ",
+       "67:  const keys = products.map(keyOf);",
+       "78:  authStrategy: new LocalAuth(),",
+       "81:    headless: IS_SERVER,",
+       "107:  if (!ticker) ticker = setInterval(tick, 30 * 1000);",
+       "121:  // התחלה אוטומטית לפי GROUP_NAME, אחרת מחכים לבחירת קבוצה בצ׳אט הפרטי",
+       "124:    if (GROUP_NAME) {",
+       "125:      const g = groups.find(g => g.name.trim() === GROUP_NAME.trim());",
+       "131:      console.log(`⚠️ לא נמצאה קבוצה בשם \"${GROUP_NAME}\".`);",
+       "144:    client.getChats(),",
+       "145:    new Promise((_, rej) => setTimeout(() => rej(new Error('timeout')), 60000)),",
+       "209:  '📦 !products — רשימת המוצרים, ואז !send 3 לשליחת מוצר מסוים',",
+       "218:  if (chatId.endsWith('@g.us')) return false;",
+       "253:  const say = async text => { console.log(`[${time()}] ↩️ ${text.split('\\n')[0]}`); try { await client.sendMessage(chatId, text); } catch (e) {} };",
+       "257:    if (chatId.endsWith('@g.us')) {",
+       "300:      const p = products[nextIndex()];",
+       "310:    if (cmd === '!products') { refresh(); return say('📦 *המוצרים:*\\n' + products.map((p, i) => `${i + 1}. ${p.name}`).join('\\n') + '\\n\\nלשליחה שלח למשל: !send 3'); }",
+       "316:      if (isNaN(num) || num < 1 || num > products.length) return say(`⚠️ שלח מספר בין 1 ל-${products.length}. לרשימה: !products`);",
+       "350:  if (GROUP_INVITE) return GROUP_INVITE;",
+       "357:    console.log(`[${time()}] ⚠️ לא הצלחתי לקבל קישור הצטרפות לקבוצה (צריך להיות מנהל, או למלא GROUP_INVITE): ${e.message}`);",
+       "381:        const media = await MessageMedia.fromUrl(url, { unsafeMime: true });",
+       "382:        await client.sendMessage(to, media, { caption: text });",
+       "389:  await client.sendMessage(to, text);",
+       "398:    const p = products[idx];"
+      ]
+     },
+     {
+      "file": "catalog.js",
+      "lines": 64,
+      "hits": [
+       "3:// הקובץ data/products.json נמשך לשרת ומתעדכן כל 6 שעות ע\"י dibi-finder (מחירים, תמונות, מוצרים חדשים),",
+       "6:// אם הקובץ לא נמצא — חוזרים לרשימה הקבועה ב-products.js.",
+       "8:const fs = require('fs');",
+       "9:const path = require('path');",
+       "12:  path.join(__dirname, '..', 'dibi-finder', 'repo', 'data', 'products.json'),",
+       "13:  path.join(__dirname, 'products.json'),",
+       "51:      const list = (data.products || [])"
       ]
      },
      {
@@ -1992,14 +2008,6 @@
       "lines": 140,
       "hits": [
        "5:const { israelParts, dayDate } = require('./holidays');"
-      ]
-     },
-     {
-      "file": "products.js",
-      "lines": 191,
-      "hits": [
-       "1:const products = [",
-       "191:module.exports = products;"
       ]
      }
     ],
