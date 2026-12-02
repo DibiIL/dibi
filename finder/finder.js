@@ -656,6 +656,76 @@ async function verifyLinks(details) {
   log(`🔗 קישורים תקינים: ${summary.linkOk}/${summary.total}` + (summary.linkProblem.length ? ` · בעיה ב: ${summary.linkProblem.join(', ')}` : ''));
 }
 
+// ---------- whatsapp: עדכון בוט הוואטסאפ בשרת מתוך whatsapp/bot ב-GitHub ----------
+// מעתיק רק קבצי קוד (.js). לא נוגע ב-state.json, בקבצי ה-cache, בחיבור לוואטסאפ (.wwebjs_auth) ולא ב-node_modules.
+// לפני כל עדכון: בדיקת תחביר, גיבוי, ואחרי ההפעלה מחדש — בדיקה שהבוט עלה; אם לא — חזרה לגרסה הקודמת.
+const WA_DIR = E.WA_BOT_DIR || '/root/dibi-bot';
+function pm2List() {
+  try { return JSON.parse(sh('pm2 jlist 2>/dev/null') || '[]'); } catch (_) { return []; }
+}
+function pm2Bot() { return pm2List().find(p => (p.pm2_env.pm_exec_path || '').startsWith(WA_DIR)) || null; }
+async function deployWhatsApp() {
+  const src = path.join(REPO, 'whatsapp', 'bot');
+  if (!fs.existsSync(src) || !fs.existsSync(path.join(WA_DIR, 'bot.js'))) return;
+  const report = { at: nowIso() };
+  // הגדרות מקומיות שלא נשמרות ב-GitHub (מזהה הצ'אט שלך עם עצמך, קישור הקבוצה)
+  const localFile = path.join(WA_DIR, 'local.json');
+  if (!fs.existsSync(localFile)) {
+    const old = fs.readFileSync(path.join(WA_DIR, 'bot.js'), 'utf8');
+    const lid = (old.match(/SELF_LID\s*=\s*'(\d+)'/) || [])[1] || '';
+    writeJson(localFile, { selfLid: lid, groupInvite: 'https://chat.whatsapp.com/DvEnXLhU2RY2DSl3z3tAzM' });
+    log('נוצר local.json לבוט הוואטסאפ');
+  }
+  const changed = fs.readdirSync(src).filter(f => f.endsWith('.js')).filter(f => {
+    const cur = path.join(WA_DIR, f);
+    return !fs.existsSync(cur) || fs.readFileSync(cur, 'utf8') !== fs.readFileSync(path.join(src, f), 'utf8');
+  });
+  // מצב הבוט (בלי מזהים): מושהה? מתי הדיל הבא? כמה מוצרים בקטלוג?
+  try {
+    const st = readJson(path.join(WA_DIR, 'state.json'), {});
+    const bot = pm2Bot();
+    report.bot = { online: bot ? bot.pm2_env.status === 'online' : null, restarts: bot ? bot.pm2_env.restart_time : null,
+      paused: !!st.paused, hasGroup: !!st.groupId, nextSendAt: st.nextSendAt ? new Date(st.nextSendAt).toISOString() : null, lastProduct: st.lastProduct || null };
+  } catch (_) {}
+  if (!changed.length) { report.deployed = []; writeStatusSoon('whatsapp', report); return; }
+  for (const f of changed) {
+    try { execFileSync(process.execPath, ['--check', path.join(src, f)], { stdio: 'pipe' }); }
+    catch (e) { log(`❌ בוט וואטסאפ: שגיאת תחביר ב-${f}, לא מעדכן`); report.error = 'syntax ' + f; writeStatusSoon('whatsapp', report); return; }
+  }
+  const backup = path.join(WA_DIR, 'backup-' + nowIso().replace(/[:.]/g, '-'));
+  fs.mkdirSync(backup, { recursive: true });
+  for (const f of changed) { const cur = path.join(WA_DIR, f); if (fs.existsSync(cur)) fs.copyFileSync(cur, path.join(backup, f)); }
+  for (const f of changed) fs.copyFileSync(path.join(src, f), path.join(WA_DIR, f));
+  const before = pm2Bot();
+  const name = before ? before.name : 'dibi';
+  const restarts0 = before ? before.pm2_env.restart_time : 0;
+  sh(`pm2 restart ${name} --update-env`);
+  log(`🔄 בוט וואטסאפ עודכן (${changed.join(', ')}) והופעל מחדש — בודק שהוא עלה…`);
+  await sleep(90000);
+  const after = pm2Bot();
+  const ok = after && after.pm2_env.status === 'online' && after.pm2_env.restart_time - restarts0 <= 2 && Date.now() - after.pm2_env.pm_uptime > 60000;
+  report.deployed = changed;
+  if (ok) { log('✅ בוט הוואטסאפ רץ עם הגרסה החדשה'); sh('pm2 save'); }
+  else {
+    log('❌ הבוט לא עלה תקין — מחזיר לגרסה הקודמת');
+    for (const f of changed) { const b = path.join(backup, f); if (fs.existsSync(b)) fs.copyFileSync(b, path.join(WA_DIR, f)); else fs.unlinkSync(path.join(WA_DIR, f)); }
+    sh(`pm2 restart ${name} --update-env`);
+    report.rolledBack = true;
+    report.logTail = mask(sh(`pm2 logs ${name} --nostream --lines 25 2>&1 | tail -25`)).split('\n').slice(-25);
+  }
+  report.ok = !!ok;
+  writeStatusSoon('whatsapp', report);
+}
+let pendingStatus = {};
+function writeStatusSoon(part, value) { pendingStatus[part] = value; }
+async function flushStatus() {
+  const parts = Object.keys(pendingStatus);
+  if (!parts.length) return;
+  const vals = pendingStatus; pendingStatus = {};
+  try { await commitChange(['data/bot-status.json'], 'דוח בוט וואטסאפ', () => { for (const k of parts) writeStatus(k, vals[k]); return true; }); }
+  catch (e) { log('לא הצלחתי לשמור דוח וואטסאפ:', e.message); }
+}
+
 // ---------- diagnose: בדיקת מצב השרת והאתר (קריאה בלבד) ----------
 // נכתב ל-data/bot-status.json תחת "server". בלי מפתחות, בלי מזהי קבוצות ובלי מספרי טלפון.
 const DIAG_VERSION = 2;
@@ -793,11 +863,15 @@ async function selfTest() {
       if (cmd === 'diagnose' || cmd === 'prices' || cmd === 'all' || cmd === 'verify') { try { await diagnose(); } catch (e) { log('דוח שרת נכשל:', e.message); } }
       if (cmd === 'prices' || cmd === 'all' || cmd === 'verify') { try { await updatePrices(); } catch (e) { log('❌ מחירים:', e.message); await reportFailure('prices', e.message); process.exitCode = 1; } }
       if (cmd === 'find' || cmd === 'all') { try { await findProducts(); } catch (e) { log('❌ חיפוש:', e.message); await reportFailure('find', e.message); process.exitCode = 1; } }
+      if (cmd === 'prices' || cmd === 'find' || cmd === 'all' || cmd === 'deploy-wa') {
+        try { syncRepo(); await deployWhatsApp(); } catch (e) { log('❌ עדכון בוט וואטסאפ:', e.message); writeStatusSoon('whatsapp', { at: nowIso(), ok: false, error: e.message }); }
+        await flushStatus();
+      }
       if (cmd === 'find' || cmd === 'all' || cmd === 'publish') {
         try { await publishProducts(readJson(path.join(REPO, 'finder', 'keywords.json'), {})); }
         catch (e) { log('❌ הוספה לאתר:', e.message); await reportFailure('publish', e.message); process.exitCode = 1; }
       }
-      if (!['prices', 'find', 'all', 'publish', 'diagnose', 'verify'].includes(cmd)) log('פקודות: prices | find | publish | all | test');
+      if (!['prices', 'find', 'all', 'publish', 'diagnose', 'verify', 'deploy-wa'].includes(cmd)) log('פקודות: prices | find | publish | all | test');
     }
   } catch (e) {
     log('❌', e.message);
