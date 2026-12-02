@@ -1659,36 +1659,106 @@
   ]
  },
  "find": {
-  "at": "2026-12-01T03:43:51.138Z",
+  "at": "2026-12-02T03:43:44.152Z",
   "ok": true,
   "keywords": [
+   "monitor 27 inch ips 2k",
+   "gaming monitor 165hz",
+   "dj turntable",
+   "portable monitor touch",
+   "vinyl record player turntable",
+   "turntable bluetooth belt drive",
+   "dj controller serato rekordbox",
+   "dj controller",
+   "dj controller 2 channel",
+   "video capture card usb 3.0",
+   "capture card 4k60 passthrough",
+   "pa speaker portable dj",
+   "monitoring headphones podcast",
+   "desktop studio monitors bluetooth",
+   "dj mixer 2 channel",
    "dj mixer crossfader",
-   "ring light with tripod",
    "closed back headphones recording",
-   "hdmi capture card 4k",
-   "wireless microphone for phone camera",
-   "rgb light wand photography",
-   "gaming headset 7.1",
-   "wireless lapel mic usb c",
-   "monitor light bar",
-   "phone tripod bluetooth remote",
-   "portable dj controller",
-   "podcast microphone usb",
-   "studio condenser microphone kit",
-   "webcam 1080p",
-   "dj headphones swivel",
-   "shotgun microphone camera",
-   "usb xlr dynamic microphone",
-   "on camera microphone",
-   "desk mat xxl",
-   "gaming microphone rgb usb"
+   "audio interface 2 channel recording",
+   "midi keyboard controller 25 keys",
+   "webcam 4k streaming"
   ],
-  "rawMatches": 136,
+  "reasons": {
+   "monitor 27 inch ips 2k": {
+    "orders": 27
+   },
+   "gaming monitor 165hz": {
+    "orders": 50
+   },
+   "dj turntable": {
+    "orders": 49
+   },
+   "portable monitor touch": {
+    "rating": 8
+   },
+   "vinyl record player turntable": {
+    "orders": 42,
+    "rating": 4
+   },
+   "turntable bluetooth belt drive": {
+    "orders": 27
+   },
+   "dj controller serato rekordbox": {
+    "orders": 9
+   },
+   "dj controller": {
+    "rating": 5
+   },
+   "dj controller 2 channel": {
+    "orders": 10
+   },
+   "video capture card usb 3.0": {
+    "orders": 25,
+    "commission": 18,
+    "rating": 1
+   },
+   "capture card 4k60 passthrough": {
+    "orders": 3
+   },
+   "pa speaker portable dj": {
+    "orders": 22,
+    "commission": 1
+   },
+   "monitoring headphones podcast": {
+    "orders": 33
+   },
+   "desktop studio monitors bluetooth": {
+    "orders": 15
+   },
+   "dj mixer 2 channel": {
+    "orders": 16,
+    "commission": 1
+   },
+   "closed back headphones recording": {
+    "orders": 11
+   },
+   "audio interface 2 channel recording": {
+    "orders": 1
+   },
+   "midi keyboard controller 25 keys": {
+    "orders": 50
+   },
+   "webcam 4k streaming": {
+    "commission": 28,
+    "orders": 10
+   }
+  },
+  "rawMatches": 58,
   "added": [
-   309,
-   310,
-   311,
-   312
+   313,
+   314,
+   315,
+   316,
+   317,
+   318,
+   319,
+   320,
+   321
   ],
   "pending": 60
  },
