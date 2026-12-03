@@ -1,8 +1,8 @@
 {
- "at": "2026-12-02T22:19:05.538Z",
+ "at": "2026-12-03T22:19:05.285Z",
  "summary": {
-  "total": 102,
-  "linkOk": 102,
+  "total": 106,
+  "linkOk": 106,
   "linkProblem": [],
   "noCommission": [],
   "regularBelowShown": 18
@@ -348,6 +348,25 @@
     "market": null
    },
    "shownOnSite": 10,
+   "inApi": true
+  },
+  {
+   "id": "1005007805766024",
+   "name": "HOMEFISH Light Bar",
+   "link": {
+    "ok": true,
+    "reachesProduct": true,
+    "status": 302,
+    "hops": 1,
+    "finalHost": "www.aliexpress.com",
+    "error": null
+   },
+   "commission": {
+    "regular": 7,
+    "hot": 0,
+    "market": null
+   },
+   "shownOnSite": 7,
    "inApi": true
   },
   {
@@ -1930,6 +1949,63 @@
   {
    "id": "1005010266089511",
    "name": "Ourlife 4K30FPS Action",
+   "link": {
+    "ok": true,
+    "reachesProduct": true,
+    "status": 302,
+    "hops": 1,
+    "finalHost": "www.aliexpress.com",
+    "error": null
+   },
+   "commission": {
+    "regular": 7,
+    "hot": 0,
+    "market": null
+   },
+   "shownOnSite": 7,
+   "inApi": true
+  },
+  {
+   "id": "1005006384112217",
+   "name": "ZEUSLAP 16' 2.5K",
+   "link": {
+    "ok": true,
+    "reachesProduct": true,
+    "status": 302,
+    "hops": 1,
+    "finalHost": "www.aliexpress.com",
+    "error": null
+   },
+   "commission": {
+    "regular": 3,
+    "hot": 0,
+    "market": null
+   },
+   "shownOnSite": 3,
+   "inApi": true
+  },
+  {
+   "id": "1005010155313453",
+   "name": "Waterproof 4K mini",
+   "link": {
+    "ok": true,
+    "reachesProduct": true,
+    "status": 302,
+    "hops": 1,
+    "finalHost": "www.aliexpress.com",
+    "error": null
+   },
+   "commission": {
+    "regular": 7,
+    "hot": 0,
+    "market": null
+   },
+   "shownOnSite": 7,
+   "inApi": true
+  },
+  {
+   "id": "1005009994652450",
+   "name": "SmallRig Universal Phone",
    "link": {
     "ok": true,
     "reachesProduct": true,
