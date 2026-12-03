@@ -2066,14 +2066,14 @@
   ]
  },
  "whatsapp": {
-  "at": "2026-12-03T04:17:30.058Z",
+  "at": "2026-12-03T10:17:28.206Z",
   "bot": {
    "online": true,
    "restarts": 305,
    "paused": false,
    "hasGroup": true,
-   "nextSendAt": "2026-12-03T07:23:06.003Z",
-   "lastProduct": "1005007586588050"
+   "nextSendAt": "2026-12-03T10:25:57.687Z",
+   "lastProduct": "1005010271862772"
   },
   "deployed": []
  }
