@@ -1,13 +1,10 @@
 {
  "prices": {
-  "at": "2026-12-03T10:17:23.815Z",
+  "at": "2026-12-03T16:17:22.894Z",
   "ok": true,
   "checked": 111,
   "returned": 106,
-  "changes": [
-   "♻️ חזר למלאי: HOMEFISH Light Bar",
-   "HOMEFISH Light Bar: ₪42 → ₪43"
-  ],
+  "changes": [],
   "items": [
    {
     "id": "1005012329009344",
@@ -173,7 +170,7 @@
     "id": "1005008719757425",
     "name": "V8S Sound Card",
     "before": 63,
-    "missing": 177,
+    "missing": 178,
     "after": 63,
     "listPrice": 126,
     "siteImage": "https://ae-pic-a1.aliexpress-media.com/kf/Sdc4f469239b84743be1cd7fa0b76a808A.jpg",
@@ -310,7 +307,7 @@
    {
     "id": "1005007805766024",
     "name": "HOMEFISH Light Bar",
-    "before": 42,
+    "before": 43,
     "api": {
      "sale": "43.19",
      "app": "43.19",
@@ -359,7 +356,7 @@
     "id": "1005008406447372",
     "name": "MAONO PD100X",
     "before": 165,
-    "missing": 5,
+    "missing": 6,
     "after": 165,
     "listPrice": 355,
     "siteImage": "https://ae-pic-a1.aliexpress-media.com/kf/Sbddfe2820721454fa46fadcd42a7d2396.jpg",
@@ -433,7 +430,7 @@
     "id": "1005009184927989",
     "name": "Spring-Free Microphone Arm",
     "before": 54,
-    "missing": 21,
+    "missing": 22,
     "after": 54,
     "listPrice": 118,
     "siteImage": "https://ae-pic-a1.aliexpress-media.com/kf/Sb82a2513a2e54a53b81944a723891fc7R.png",
@@ -763,7 +760,7 @@
     "id": "1005004110574958",
     "name": "HIFIMAN Edition XS",
     "before": 620,
-    "missing": 25,
+    "missing": 26,
     "after": 620,
     "listPrice": 2869,
     "siteImage": "https://ae-pic-a1.aliexpress-media.com/kf/S02ccee5607da49b7a983a8803398565d4.jpg",
@@ -1077,7 +1074,7 @@
     "id": "1005007344994416",
     "name": "Gaming Laptop Cooling",
     "before": 64,
-    "missing": 19,
+    "missing": 20,
     "after": 64,
     "listPrice": 140,
     "siteImage": "https://ae-pic-a1.aliexpress-media.com/kf/S57b263c2f2244dc9b975f5f25b6ef61fo.jpg",
