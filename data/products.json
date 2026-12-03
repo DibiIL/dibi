@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T22:17:46.227Z",
+ "updated": "2026-12-03T03:44:06.874Z",
  "niches": [
   {
    "id": "music",
@@ -2799,6 +2799,78 @@
    "active": true,
    "auto": true,
    "added": "2026-12-02"
+  },
+  {
+   "id": "1005006384112217",
+   "name": "ZEUSLAP 16' 2.5K 144Hz Portable Monitor 2560*1600",
+   "short": "ZEUSLAP 16' 2.5K",
+   "cat": "display",
+   "niches": [
+    "screens"
+   ],
+   "tag": "מסך",
+   "icon": "🖥️",
+   "badge": "🔥 2,500+ מכירות",
+   "desc": "מסך נוסף לעבודה, עריכה וגיימינג — יותר מקום על השולחן. כולל: קצב רענון 144Hz, תואם קונסולות.",
+   "positive": 96,
+   "sold": "2,500+ מכירות",
+   "price": 586,
+   "listPrice": 1247,
+   "commission": 3,
+   "freeShip": true,
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S007adc381cb147d7a45542200d981479F.jpg",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3CoxQZcJw2y2HnKUH5y74Lk8hpgleC2zmGDOzd64gSbPiME46Rd57X5xn0tRA9LcjHwByz6SV8buIhNg6MaiSFQkTWzuxezjinwfSOwLLHhOgPC4ARgNIK3K0ltDULAnGd9Edxd5yOE2eGO9jrcN6HP3RCI3CiDHEWyfSqna5NBm00UoR9V19gJCix38wwqi4JdSMuNEPlX6hkOdpGc299fPdYENG7RtQTfQ0EiKXXK5XDwtiCX22CbdwJORcO2ypSgwyv7Vm1Pgqxm0iyG8ybag2QtXxlpzk9Qlsy3T6XuN9u12AULsR4E7s3WLvUYbVOHuUpZ96NgGqE0viGlEKe1vT6DJZFWVWaXVmMkVEQKA2M0FVsWiZJUTJ3JZaBZuAt1kXwGfdHSf8s83DORJeRtKmqCwZ6Cw4n5EmxbpK44A5Sq03X57N9Oz0e9JfvfA4YzzZx7McxGeCY0Pbwv6M1kDp0Oeb44YbsfqSMqHCejZJjAmHJKsiCP2ZSKtongmGFkqEN3ksdaNQGoPi5iKDWu1wyFxo9hYs2I3E29v6muwYddfW71dgihbTUvRbyhuJVe1vG7JnfIlui1xhR2CG9WAlB2jB0lElkTvccdfXdh3Ng5vh3xfB4u9sEimGnEIsaWy5RgUFrmyUXzXYResBaBFiLeRX7uzIhPLAEWaM79F4NyiYK2Wz3P8vz6M2bqL3J7Lej901W1zwaT",
+   "active": true,
+   "auto": true,
+   "added": "2026-12-03"
+  },
+  {
+   "id": "1005010155313453",
+   "name": "Waterproof 4K mini Pocket Magnetic POV Vlog",
+   "short": "Waterproof 4K mini",
+   "cat": "action-cam",
+   "niches": [
+    "creators"
+   ],
+   "tag": "מצלמת אקשן",
+   "icon": "🎥",
+   "badge": "✨ חדש באתר",
+   "desc": "מצלמה קטנה לוולוגים, טיולים וספורט — מצלמים מכל מקום. כולל: רזולוציית 4K, עמיד במים, הצמדה מגנטית.",
+   "positive": 98,
+   "sold": "400+ מכירות",
+   "price": 105,
+   "listPrice": 231,
+   "commission": 7,
+   "freeShip": true,
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S9918e24d15e24ebb988397c2c1a279be0.png",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3C4rqTFb9mgrZTwHDDcCENzKtP9baUU03GlkDUjS79HGecpuKe8i0CB0PmH7YdDajsHmkYhwwTdJDLmzkkYFpmBfAeYKSe9BPvWXKSWbHpksXWqMKaqxv8yF002PnH7WzextZFCkRH5H6zFtcJU5RA08JuLWJjYh759SP4zQ9noO4jNd18PFHghjUo9ckni3QB03t0yaSFqjXzN0JLbbFuGgJj9nTUcCSeOFlV2DO3ZGikfyA3Vl84TUe8NnYSQlRbd8956zavUE6tJo1j8WqDfMdrQllXCt3rLzI6PHE6iT4W31Hlio6226CxFKfBwQdzSLCZ2aemonGQzLVeU3SEFJNqt4w0vFX5qoruPX71z6hO1Cd89nhD1pOAu5YdHhTlFcsGDjiXGMk8ELQhDTxitFLOmh5tVy9ZZHsf3RQFVH8UbahLEi5OBlf8q0Jhe0yFtlZ2ZdgIuxT8dXbgvGHjZGQHLclYkfb87OckcxD458BFIYRcHlpotcRnb3l8NYd3iGN00ySDobJtg0KdJ61M2zB2WwMHC63evdfV9I6xQQ5aLl4OpQIxFKMElr37GiZsptmZP8pv1pqYGNYdP1PPjmHkdqAJmGdnbtdWh8VCl1VF3fyi3nEZ7sEAeaa8jJxhsXqdFfA6jdH9Z7rwRcwVxuRmRux7I18SZMpkWBLj3GvasnfoKvY2rLj8rWbysXOllZhsg1MrHjVWo",
+   "active": true,
+   "auto": true,
+   "added": "2026-12-03"
+  },
+  {
+   "id": "1005009994652450",
+   "name": "SmallRig Universal Phone Cage Smartphone Video",
+   "short": "SmallRig Universal Phone",
+   "cat": "creator-gear",
+   "niches": [
+    "creators"
+   ],
+   "tag": "אביזר צילום",
+   "icon": "🎬",
+   "badge": "✨ חדש באתר",
+   "desc": "אביזר ליוצרי תוכן — סטודיו קטן ומסודר בבית. כולל: ייצוב תמונה, תואם iPhone.",
+   "positive": 98,
+   "sold": "330+ מכירות",
+   "price": 154,
+   "listPrice": 414,
+   "commission": 7,
+   "freeShip": true,
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S03b1bc2000374c218b1986f435d784e9e.jpg",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3C4MHRckWxjEQxoI1InGqCYNDunMbK8fbPsguvNzrCZL17AnOIHb2IGuGREu0Rvyf56UooM3c0h6VP1HC0nkpgjsMY0VsGWfHleIfDTAnfij8q4sctaVEfnS526sScdM1Sq8xTrnKUGOrGUydz93MJOB6NnzL9dBRC1fBycn4TLjFMtfGqwsZ5cj5Y1lf3p0D7YfXpuphPe1z458SdFumD1qChsUIIneGUnO4fAMdi8v0CUiFaWIuPbXDIoXLXtY8vKBIqE2tsADrrkYGOHcCu78sxbHRRis4nQwr8c3mbJrvkxQQeCUeJcLrU8QtEw9bQ8rn4rwjmPkkLLDgkp3lc7KFS0izC6V9QZ56Nav09lbd6UsO2o928ke20lIpdJuIHLgaxBwjFDbVqfv5SIpsSn3sp6YNiJMjqp0iDEDMv016h6AkkOnkhC6NNUaz6cpsruxMcrpOpcS3niMTnab8LRTxAs77jRCytlNT4MbOa6oMB1gMvbwweHcE7bdpqAEu2XnUIhxQ6XySZP3I0EYJMkQQfmXlHa5dUIkoQoMIPLMoLWzQhjjajG0Gq10nkQle6psG6svvtUdfmpTzxdOC9eSllV0ocYZleal5qVCD5RkZ6jMaaUwdTpTdT3LSf6IIiT7lxtPSxy1a1qUI1cgrKljPOtmf8xaeBzFEy7WgjXj1ZJnJiH8wKbAfiD8UTjr4xRF1DrYPBGlOCn",
+   "active": true,
+   "auto": true,
+   "added": "2026-12-03"
   }
  ]
 }

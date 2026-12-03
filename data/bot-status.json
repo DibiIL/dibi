@@ -1809,31 +1809,31 @@
   "pending": 58
  },
  "publish": {
-  "at": "2026-12-02T03:43:51.761Z",
+  "at": "2026-12-03T03:44:06.878Z",
   "ok": true,
   "added": [
    {
-    "id": "1005007636243499",
-    "name": "Portable Phonograph 33/45RPM Turntable Player",
-    "niche": "dj",
-    "cat": "turntable",
-    "price": 166,
-    "commission": 7
-   },
-   {
-    "id": "1005011845411021",
-    "name": "12.3 Inch Portable Monitor Touchscreen HDMI",
+    "id": "1005006384112217",
+    "name": "ZEUSLAP 16' 2.5K 144Hz Portable Monitor 2560*1600",
     "niche": "screens",
     "cat": "display",
-    "price": 285,
+    "price": 586,
     "commission": 3
    },
    {
-    "id": "1005010266089511",
-    "name": "Ourlife 4K30FPS Action Camera HD 16MP WiFi 2.0",
+    "id": "1005010155313453",
+    "name": "Waterproof 4K mini Pocket Magnetic POV Vlog",
     "niche": "creators",
-    "cat": "camera",
-    "price": 106,
+    "cat": "action-cam",
+    "price": 105,
+    "commission": 7
+   },
+   {
+    "id": "1005009994652450",
+    "name": "SmallRig Universal Phone Cage Smartphone Video",
+    "niche": "creators",
+    "cat": "creator-gear",
+    "price": 154,
     "commission": 7
    }
   ]
