@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T04:17:25.880Z",
+ "updated": "2026-12-03T10:17:23.810Z",
  "niches": [
   {
    "id": "music",
@@ -473,7 +473,7 @@
    "added": "2026-10-06",
    "listPrice": 126,
    "commission": 7,
-   "missing": 176,
+   "missing": 177,
    "autoHidden": true
   },
   {
@@ -674,16 +674,14 @@
    "desc": "מנורת מסך באורך 50 ס\"מ שנתלית על המסך ומאירה את השולחן בלי לסנוור. חיבור USB ועוצמה מתכווננת — לעבודה, ללימודים ולגיימינג בלילה.",
    "positive": 98,
    "sold": "2,000+ מכירות",
-   "price": 42,
+   "price": 43,
    "commission": 7,
    "freeShip": true,
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S5f07b510728442a48ce25a6e280b7effo.png",
    "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4m1Qhg6kiUy6olGHsRrVanz6OTLGW0sMEj7SaxZBT3a8lq9O0LynadP8iIkyYJRhpzz6V6bgM7DPvkub5uIQcEtmk5qzoiCAEIN2Q4gWsFqXqXGVjir02sWTygpEx7P8IqZFtN1ysoxQOJN9iwEG1dE1pzjdQJqvJj7WeA8Kba7jyIABLmVeuyHKUVAhFcJLX6moZ2Up8TRT5yonwFhFL6kIs8iGWqiEKuzNR9GnmaYwhLsPv6ELk4LdZK63ZOvYDZ4V27Tm8T5nxiSdZU7zjQmgVQO7QHo0zr0PngYAGuAc7U25F4ugrZq2YV7UEKjYxLHJQWE6TpKTlQLdFbLAxKMvEVTIUbKSFTVXePBmtiTcMIrYcRAV8N02sbKtI28loGd91vEgo11nDGKQTSPmIGJIEY85IFIpWv27hqPVQ6cnMmObQPt7UDomusXVW4thGNBYNLX9xJKBrSmAlGcyjCn5jBOGMYZBThskaIKndlS74XPa03iBf6oaeOAD2a0fIU0pccRja4WflEJDrrzWHZa12fM7W7E7rBUgCNMJO7n8e9Hmxm2qGYmIlhVwBDw0SAil6Tvph9jz2VkKCh8fpi5XZKTYBObMHuvZbGYohH7KCJYMTI2NXbrI2YSdGIO7JRabp36lIcidCxJPRhr2C2PuqmHaWp0DTn4Fvyuy6Er88XfhDHnRzuZbZOvopbrBDHRpAD2vrPWM3l",
-   "active": false,
+   "active": true,
    "added": "2026-11-04",
-   "listPrice": 97,
-   "missing": 21,
-   "autoHidden": true
+   "listPrice": 95
   },
   {
    "id": "1005006782794822",
@@ -752,7 +750,7 @@
    "active": false,
    "added": "2026-11-04",
    "listPrice": 355,
-   "missing": 4,
+   "missing": 5,
    "autoHidden": true
   },
   {
@@ -873,7 +871,7 @@
    "active": false,
    "auto": true,
    "added": "2026-11-06",
-   "missing": 20,
+   "missing": 21,
    "autoHidden": true
   },
   {
@@ -1379,7 +1377,7 @@
    "active": false,
    "auto": true,
    "added": "2026-11-13",
-   "missing": 24,
+   "missing": 25,
    "autoHidden": true
   },
   {
@@ -1861,7 +1859,7 @@
    "active": false,
    "auto": true,
    "added": "2026-11-19",
-   "missing": 18,
+   "missing": 19,
    "autoHidden": true
   },
   {
