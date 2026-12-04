@@ -1946,32 +1946,24 @@
   "pending": 57
  },
  "publish": {
-  "at": "2026-12-03T03:44:06.878Z",
+  "at": "2026-12-04T03:44:01.406Z",
   "ok": true,
   "added": [
    {
-    "id": "1005006384112217",
-    "name": "ZEUSLAP 16' 2.5K 144Hz Portable Monitor 2560*1600",
+    "id": "1005013195009804",
+    "name": "JAMJUM JP-1 Wireless MIDI Controller Pad",
+    "niche": "music",
+    "cat": "midi",
+    "price": 147,
+    "commission": 7
+   },
+   {
+    "id": "1005008988109354",
+    "name": "ZSUS 2160*1440 14-inch 2K 60HZ Portable Monitor",
     "niche": "screens",
     "cat": "display",
-    "price": 586,
+    "price": 376,
     "commission": 3
-   },
-   {
-    "id": "1005010155313453",
-    "name": "Waterproof 4K mini Pocket Magnetic POV Vlog",
-    "niche": "creators",
-    "cat": "action-cam",
-    "price": 105,
-    "commission": 7
-   },
-   {
-    "id": "1005009994652450",
-    "name": "SmallRig Universal Phone Cage Smartphone Video",
-    "niche": "creators",
-    "cat": "creator-gear",
-    "price": 154,
-    "commission": 7
    }
   ]
  },

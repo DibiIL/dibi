@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T22:17:44.567Z",
+ "updated": "2026-12-04T03:44:01.402Z",
  "niches": [
   {
    "id": "music",
@@ -2867,6 +2867,54 @@
    "active": true,
    "auto": true,
    "added": "2026-12-03"
+  },
+  {
+   "id": "1005013195009804",
+   "name": "JAMJUM JP-1 Wireless MIDI Controller Pad",
+   "short": "JAMJUM JP-1 Wireless",
+   "cat": "midi",
+   "niches": [
+    "music"
+   ],
+   "tag": "בקר MIDI",
+   "icon": "🎹",
+   "badge": "✨ חדש באתר",
+   "desc": "בקר MIDI להפקה בתוכנות כמו Ableton, FL Studio ו-Logic — מנגנים, מקליטים ושולטים בתוכנה בידיים. כולל: חיבור USB-C, תאורת RGB.",
+   "positive": 98,
+   "sold": "210+ מכירות",
+   "price": 147,
+   "listPrice": 294,
+   "commission": 7,
+   "freeShip": true,
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sc89777eded48421d825ed8ac6b040079Z.jpg",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3CnaEGj2RCwaJ9ypQRWn4pNzx5UVsTIsEvOqX7CMQkL8mF5Nzrtk2uTKTXBd05kogUAv5zky1o3QCz40n7C9M5rgi7UHIooObU3zA3GwDMn6NB2aIxeAz0TN2Yfoi6q4MWcIbMLu0OwquKkjW5emJHOU23w76gE0SkuIaCCwIxhtViUJMqaetlvL5LaQxGqOymHuPlFUXqtb3N761BDWzau9wuWcRmWVgn0o0wg6fnRGEDxWbEKM4negblE44x9llg6ZOyANclPdG1G5MKHikSsxP1JNdFOgQHWZXXi2YYqKe6bEB5UEpCV2TvBvWJx4t2P67sB7PBOFtGFTjnpg93Pw8IbT3F3r6bDt2eeXKiMS8zM147q4duFICMnXQIIfRM8862FqKR8BzPCMsEMhOZS52Ln647BOJfIFVa5nIejSuVglBdqmt7YBSB6HVtKeEtmfc4j37TnlGtRhFt7HpQRoNSPgKfZb6TOoD4fxZ3piHDfnjr7giyfWTTM4W5ul7ZfVuHk8BkoZlOCKQddqBEkOsjRKEZLQPAFbT1MuQ24ZgM2s5hdA4cOBRplNIMHtAc7BfMTFVpfJ6c5WHfrj4mhA4NW5WGqcitSEWRYBRzeWakw64Sf5adGJrkj7AQ8IN8nqVAVoq4nekRk1JUulcNTxGEmFxvyMidjE7TzZFLpFWMuWvqJIDQaV3uCFPH3z8CoTTMZzc6ACxSY",
+   "active": true,
+   "auto": true,
+   "added": "2026-12-04"
+  },
+  {
+   "id": "1005008988109354",
+   "name": "ZSUS 2160*1440 14-inch 2K 60HZ Portable Monitor",
+   "short": "ZSUS 2160*1440 14-inch",
+   "cat": "display",
+   "niches": [
+    "screens"
+   ],
+   "tag": "מסך",
+   "icon": "🖥️",
+   "badge": "✨ חדש באתר",
+   "desc": "מסך נוסף לעבודה, עריכה וגיימינג — יותר מקום על השולחן. כולל: רזולוציית 2K, תואם קונסולות.",
+   "positive": 100,
+   "sold": "71 מכירות",
+   "price": 376,
+   "listPrice": 767,
+   "commission": 3,
+   "freeShip": true,
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S158ece33fd954964aa0f55f933bd116av.jpg",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3C2AMy5ioUAUA6gjprdX6atxbg8DIgw35uhOurs54lSY08YqaJmOLPEWMAppWDWRA9ObPfQzYJtpGdygoTb5ky5Tv02krUc6muHxGW5Aee3NXCFKnlPtZUhsUD1VTLpcVbYiV4H0MJO20Lx5R8RISpsIiwWH9mG2xsoILhMswQcKwW2LZAq0vvcBiF22Jhs1QBk5vdOhrtm5IWhT9nLngl8w3NnGeofo67OF86d9w7DuZtmBQH1kiVXPlHeFJjzsVqjG2BjoyAQJhaUpaX3YGBAJjZuR1YwkWnHvF2e9uVbU4aRzEWcYNAQG1dp3xDMjmhdXNOFIAQfwAF0Hrt1Zj5tKL1i79odaq3oMTUGFbT8XYOXmvfpCWvq90wcCcVhExqFGW9CVvLomxQRSsMNv1tJDglAsYbgV8nHGInL4ihsWNc6ho6uMmJM39gpv89wlCQGaQMQyy9kkjtHnZmHEavqPC1SxPXHh0JFOrG4CAPBOumOJpIT71q35XieRBMMSqIWXlEloHIf4F2xqi3W4cfpdUGqLyfi41JcboDNsNSCo76NXCGoqH6u7jOzXxgXq6H6JN2ltliWdaTn3v7FNuo9hms2lghq7puP9p7ccsih86iYyONDRoVSqA3ga1yj2NSBfozeZU30EhmG7coigxLM8X9FX856uKgqFMBvtAFF4wW9Rf7y8ngD42votO0GYEdJWWTSk6lnRIyl",
+   "active": true,
+   "auto": true,
+   "added": "2026-12-04"
   }
  ]
 }
