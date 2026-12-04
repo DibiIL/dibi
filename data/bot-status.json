@@ -1916,7 +1916,7 @@
   ]
  },
  "server": {
-  "at": "2026-12-03T22:17:02.891Z",
+  "at": "2026-12-04T22:17:02.651Z",
   "site": {
    "status": 200,
    "newVersion": true,
@@ -1924,14 +1924,14 @@
    "cf": true
   },
   "ns": [
-   "2606:4700:3031::ac43:8a04 dibi.co.il",
    "2606:4700:3036::6815:3eb7 dibi.co.il",
-   "donald.ns.cloudflare.com.",
-   "cortney.ns.cloudflare.com."
+   "2606:4700:3031::ac43:8a04 dibi.co.il",
+   "cortney.ns.cloudflare.com.",
+   "donald.ns.cloudflare.com."
   ],
   "node": "v22.23.3",
   "processes": [
-   "1-11:59:36 node /root/dibi-bot/bot.js"
+   "2-11:59:35 node /root/dibi-bot/bot.js"
   ],
   "pm2": [
    "dibi | online | /root/dibi-bot/bot.js | restarts 305"
