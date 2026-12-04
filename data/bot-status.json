@@ -1845,75 +1845,68 @@
   ]
  },
  "find": {
-  "at": "2026-12-03T03:43:48.985Z",
+  "at": "2026-12-04T03:43:47.731Z",
   "ok": true,
   "keywords": [
+   "dj controller 2 channel",
    "portable dj controller",
    "dj controller serato rekordbox",
-   "dj controller",
-   "portable monitor 15.6 inch",
+   "turntable bluetooth belt drive",
+   "capture card 4k60 passthrough",
+   "desktop studio monitors bluetooth",
    "powered speakers bluetooth dj",
    "hdmi capture card 4k",
-   "monitor 27 inch ips 2k",
    "dj turntable",
-   "vinyl record player turntable",
-   "video capture card usb 3.0",
-   "pa speaker portable dj",
    "monitoring headphones podcast",
    "dj mixer 2 channel",
    "dj mixer crossfader",
    "closed back headphones recording",
-   "green screen backdrop",
-   "midi keyboard 49 keys",
-   "action camera 4k",
-   "camera bag photography",
-   "vlog camera 4k"
+   "audio interface 48v phantom power",
+   "usb audio interface xlr",
+   "midi pad controller",
+   "studio monitor speakers active",
+   "bookshelf speakers studio monitor",
+   "analog mixer 6 channel",
+   "midi controller knobs faders"
   ],
   "reasons": {
+   "dj controller 2 channel": {
+    "orders": 45,
+    "rating": 1
+   },
    "portable dj controller": {
-    "orders": 44,
+    "orders": 43,
     "rating": 1
    },
    "dj controller serato rekordbox": {
     "orders": 9
    },
-   "dj controller": {
-    "rating": 5
+   "turntable bluetooth belt drive": {
+    "orders": 26
    },
-   "portable monitor 15.6 inch": {
-    "rating": 6
+   "capture card 4k60 passthrough": {
+    "orders": 3
+   },
+   "desktop studio monitors bluetooth": {
+    "orders": 14
    },
    "powered speakers bluetooth dj": {
-    "orders": 28,
+    "orders": 30,
     "commission": 1
    },
    "hdmi capture card 4k": {
-    "orders": 32,
-    "commission": 18
-   },
-   "monitor 27 inch ips 2k": {
-    "orders": 50
+    "orders": 11,
+    "commission": 17,
+    "rating": 1
    },
    "dj turntable": {
-    "orders": 49
-   },
-   "vinyl record player turntable": {
-    "orders": 49
-   },
-   "video capture card usb 3.0": {
-    "orders": 26,
-    "commission": 18
-   },
-   "pa speaker portable dj": {
-    "orders": 22,
-    "commission": 1
+    "orders": 50
    },
    "monitoring headphones podcast": {
     "orders": 35
    },
    "dj mixer 2 channel": {
-    "orders": 48,
-    "commission": 2
+    "orders": 12
    },
    "dj mixer crossfader": {
     "orders": 8
@@ -1921,29 +1914,36 @@
    "closed back headphones recording": {
     "orders": 11
    },
-   "green screen backdrop": {
-    "orders": 46,
-    "rating": 1
-   },
-   "midi keyboard 49 keys": {
-    "orders": 36
-   },
-   "action camera 4k": {
-    "rating": 16,
+   "audio interface 48v phantom power": {
+    "orders": 49,
     "commission": 1
    },
-   "camera bag photography": {
+   "usb audio interface xlr": {
+    "orders": 45,
     "rating": 1
    },
-   "vlog camera 4k": {
-    "orders": 50
+   "midi pad controller": {
+    "orders": 28
+   },
+   "studio monitor speakers active": {
+    "orders": 48
+   },
+   "bookshelf speakers studio monitor": {
+    "orders": 12
+   },
+   "analog mixer 6 channel": {
+    "orders": 4
+   },
+   "midi controller knobs faders": {
+    "orders": 44
    }
   },
-  "rawMatches": 126,
+  "rawMatches": 44,
   "added": [
-   322
+   323,
+   324
   ],
-  "pending": 58
+  "pending": 57
  },
  "publish": {
   "at": "2026-12-03T03:44:06.878Z",
