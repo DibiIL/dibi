@@ -1,8 +1,8 @@
 {
- "at": "2026-12-03T22:19:05.285Z",
+ "at": "2026-12-04T22:18:52.711Z",
  "summary": {
-  "total": 106,
-  "linkOk": 106,
+  "total": 107,
+  "linkOk": 107,
   "linkProblem": [],
   "noCommission": [],
   "regularBelowShown": 18
@@ -351,25 +351,6 @@
    "inApi": true
   },
   {
-   "id": "1005007805766024",
-   "name": "HOMEFISH Light Bar",
-   "link": {
-    "ok": true,
-    "reachesProduct": true,
-    "status": 302,
-    "hops": 1,
-    "finalHost": "www.aliexpress.com",
-    "error": null
-   },
-   "commission": {
-    "regular": 7,
-    "hot": 0,
-    "market": null
-   },
-   "shownOnSite": 7,
-   "inApi": true
-  },
-  {
    "id": "1005006782794822",
    "name": "Haomuren Pink Mic",
    "link": {
@@ -467,6 +448,25 @@
   {
    "id": "1005010653444372",
    "name": "DJ Controller Case",
+   "link": {
+    "ok": true,
+    "reachesProduct": true,
+    "status": 302,
+    "hops": 1,
+    "finalHost": "www.aliexpress.com",
+    "error": null
+   },
+   "commission": {
+    "regular": 7,
+    "hot": 0,
+    "market": null
+   },
+   "shownOnSite": 7,
+   "inApi": true
+  },
+  {
+   "id": "1005009184927989",
+   "name": "Spring-Free Microphone Arm",
    "link": {
     "ok": true,
     "reachesProduct": true,
@@ -627,13 +627,9 @@
     "finalHost": "www.aliexpress.com",
     "error": null
    },
-   "commission": {
-    "regular": 7,
-    "hot": 0,
-    "market": null
-   },
+   "commission": null,
    "shownOnSite": 7,
-   "inApi": true
+   "inApi": false
   },
   {
    "id": "1005007539994621",
@@ -690,25 +686,6 @@
     "market": null
    },
    "shownOnSite": 8,
-   "inApi": true
-  },
-  {
-   "id": "1005009960273547",
-   "name": "Ourlife Compact Digital",
-   "link": {
-    "ok": true,
-    "reachesProduct": true,
-    "status": 302,
-    "hops": 1,
-    "finalHost": "www.aliexpress.com",
-    "error": null
-   },
-   "commission": {
-    "regular": 7,
-    "hot": 0,
-    "market": null
-   },
-   "shownOnSite": 7,
    "inApi": true
   },
   {
@@ -1208,6 +1185,25 @@
   {
    "id": "1005007938007660",
    "name": "MAONO G1 NEO",
+   "link": {
+    "ok": true,
+    "reachesProduct": true,
+    "status": 302,
+    "hops": 1,
+    "finalHost": "www.aliexpress.com",
+    "error": null
+   },
+   "commission": {
+    "regular": 7,
+    "hot": 0,
+    "market": null
+   },
+   "shownOnSite": 7,
+   "inApi": true
+  },
+  {
+   "id": "1005007344994416",
+   "name": "Gaming Laptop Cooling",
    "link": {
     "ok": true,
     "reachesProduct": true,
@@ -1814,25 +1810,6 @@
    "inApi": true
   },
   {
-   "id": "1005013423838504",
-   "name": "Carrying Case Backpack",
-   "link": {
-    "ok": true,
-    "reachesProduct": true,
-    "status": 302,
-    "hops": 1,
-    "finalHost": "www.aliexpress.com",
-    "error": null
-   },
-   "commission": {
-    "regular": 7,
-    "hot": 0,
-    "market": null
-   },
-   "shownOnSite": 7,
-   "inApi": true
-  },
-  {
    "id": "1005007170671964",
    "name": "Rowin LT-910 Guitar",
    "link": {
@@ -2020,6 +1997,44 @@
     "market": null
    },
    "shownOnSite": 7,
+   "inApi": true
+  },
+  {
+   "id": "1005013195009804",
+   "name": "JAMJUM JP-1 Wireless",
+   "link": {
+    "ok": true,
+    "reachesProduct": true,
+    "status": 302,
+    "hops": 1,
+    "finalHost": "www.aliexpress.com",
+    "error": null
+   },
+   "commission": {
+    "regular": 7,
+    "hot": 0,
+    "market": null
+   },
+   "shownOnSite": 7,
+   "inApi": true
+  },
+  {
+   "id": "1005008988109354",
+   "name": "ZSUS 2160*1440 14-inch",
+   "link": {
+    "ok": true,
+    "reachesProduct": true,
+    "status": 302,
+    "hops": 1,
+    "finalHost": "www.aliexpress.com",
+    "error": null
+   },
+   "commission": {
+    "regular": 3,
+    "hot": 0,
+    "market": null
+   },
+   "shownOnSite": 3,
    "inApi": true
   }
  ]
