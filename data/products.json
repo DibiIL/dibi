@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T16:17:43.232Z",
+ "updated": "2026-12-05T22:17:25.274Z",
  "niches": [
   {
    "id": "music",
@@ -296,13 +296,13 @@
    "desc": "קלידיית MIDI נייחת עם 25 מקשים Spring-Action, כפתורי Pitch ו-Mod, USB-C ותמיכה אלחוטית. תואמת iOS, Mac ו-PC — סטודיו ביתי בכיס.",
    "rating": 4.9,
    "sold": "129 מכירות",
-   "price": 173,
+   "price": 172,
    "freeShip": true,
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sab92b7354eb84856b718036ceecfce93d.jpg",
    "link": "https://s.click.aliexpress.com/e/_c4E0aQhJ",
    "active": true,
    "added": "2026-10-06",
-   "listPrice": 360,
+   "listPrice": 358,
    "commission": 7
   },
   {
@@ -473,7 +473,7 @@
    "added": "2026-10-06",
    "listPrice": 126,
    "commission": 7,
-   "missing": 186,
+   "missing": 187,
    "autoHidden": true
   },
   {
@@ -674,14 +674,14 @@
    "desc": "מנורת מסך באורך 50 ס\"מ שנתלית על המסך ומאירה את השולחן בלי לסנוור. חיבור USB ועוצמה מתכווננת — לעבודה, ללימודים ולגיימינג בלילה.",
    "positive": 98,
    "sold": "2,000+ מכירות",
-   "price": 47,
+   "price": 48,
    "commission": 7,
    "freeShip": true,
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S5f07b510728442a48ce25a6e280b7effo.png",
    "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4m1Qhg6kiUy6olGHsRrVanz6OTLGW0sMEj7SaxZBT3a8lq9O0LynadP8iIkyYJRhpzz6V6bgM7DPvkub5uIQcEtmk5qzoiCAEIN2Q4gWsFqXqXGVjir02sWTygpEx7P8IqZFtN1ysoxQOJN9iwEG1dE1pzjdQJqvJj7WeA8Kba7jyIABLmVeuyHKUVAhFcJLX6moZ2Up8TRT5yonwFhFL6kIs8iGWqiEKuzNR9GnmaYwhLsPv6ELk4LdZK63ZOvYDZ4V27Tm8T5nxiSdZU7zjQmgVQO7QHo0zr0PngYAGuAc7U25F4ugrZq2YV7UEKjYxLHJQWE6TpKTlQLdFbLAxKMvEVTIUbKSFTVXePBmtiTcMIrYcRAV8N02sbKtI28loGd91vEgo11nDGKQTSPmIGJIEY85IFIpWv27hqPVQ6cnMmObQPt7UDomusXVW4thGNBYNLX9xJKBrSmAlGcyjCn5jBOGMYZBThskaIKndlS74XPa03iBf6oaeOAD2a0fIU0pccRja4WflEJDrrzWHZa12fM7W7E7rBUgCNMJO7n8e9Hmxm2qGYmIlhVwBDw0SAil6Tvph9jz2VkKCh8fpi5XZKTYBObMHuvZbGYohH7KCJYMTI2NXbrI2YSdGIO7JRabp36lIcidCxJPRhr2C2PuqmHaWp0DTn4Fvyuy6Er88XfhDHnRzuZbZOvopbrBDHRpAD2vrPWM3l",
    "active": true,
    "added": "2026-11-04",
-   "listPrice": 99
+   "listPrice": 100
   },
   {
    "id": "1005006782794822",
@@ -1060,7 +1060,7 @@
    "active": false,
    "auto": true,
    "added": "2026-11-08",
-   "missing": 5,
+   "missing": 6,
    "autoHidden": true
   },
   {
@@ -1374,7 +1374,7 @@
    "active": false,
    "auto": true,
    "added": "2026-11-13",
-   "missing": 34,
+   "missing": 35,
    "autoHidden": true
   },
   {
@@ -2085,7 +2085,7 @@
    "desc": "מקרן לסרטים, גיימינג ומצגות — מסך ענק על כל קיר. כולל: תומך בתוכן 4K, בהירות 50000 לומן.",
    "positive": 97,
    "sold": "220+ מכירות",
-   "price": 957,
+   "price": 956,
    "listPrice": 2346,
    "commission": 8,
    "freeShip": true,
@@ -2420,7 +2420,7 @@
    "desc": "אוזניות גיימינג עם מיקרופון — שומעים כל צעד ומדברים עם הקבוצה בבירור. כולל: Bluetooth, סינון רעשים.",
    "positive": 97,
    "sold": "3,100+ מכירות",
-   "price": 162,
+   "price": 164,
    "listPrice": 333,
    "commission": 7,
    "freeShip": true,
