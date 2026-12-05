@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T22:17:31.715Z",
+ "updated": "2026-12-05T03:44:03.283Z",
  "niches": [
   {
    "id": "music",
@@ -2913,6 +2913,29 @@
    "active": true,
    "auto": true,
    "added": "2026-12-04"
+  },
+  {
+   "id": "1005012906343714",
+   "name": "Handheld Gimbal Sports Camera",
+   "short": "Handheld Gimbal Sports",
+   "cat": "action-cam",
+   "niches": [
+    "creators"
+   ],
+   "tag": "מצלמת אקשן",
+   "icon": "🎥",
+   "badge": "✨ חדש באתר",
+   "desc": "מצלמה קטנה לוולוגים, טיולים וספורט — מצלמים מכל מקום. כולל: ייצוב תמונה.",
+   "positive": 99,
+   "sold": "310+ מכירות",
+   "price": 112,
+   "commission": 7,
+   "freeShip": true,
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S2f1af989d11c40fe83b9ead198c0ff41U.jpg",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3CmjW7MpWBo4ib5jBSPzQvdlGQp20Szd9QvpGsB2PahYs5Nmx8y45saJeFYrVny8ETUNcJ5QpUp0Ct2l1NbrRea2zcprXtJNMpWGTuMk4mfuE7oCveT071FUdJjAm5WLetyBdavcFrmDgfn8KHUeqwAOXiE2B3aXv5sqISPbg7h7lgsbttvxZhE6UFIbh7XkDRHC6TKGT0kPwfALwDXYsSamDMwNAOrfdFCAQSGWQyCHjfdeNrFbSNdpZ8pFQ7pSlokauexFD0N8ucH6QoH7wJCq1ihUN00j2eYPaQzUR8pmNRXIj6XqZ5KirhLqUj6EsM4mggKeG8SgjT177erbVJYz3sjpjVOpXOxIIFEtArdIlfmJuLsz6OaSrbDSPJ6QW0NFEmUMY6n543s6r6KGhXzl7I0YspdA7IjvfxLo9xrTGZOHbT09NJzKr4lfcbuLFqwYwKhoFzaqCuEZ4BR7cb3Xue6eC3aVNoBa6IJBJZpG4sDRqfcR1yeakWZOHJOO96z6fhQyO4VlGVwsdQldC6mRxqVKrVSKC9D615i9we1b7m9WCrYQg8UFXIN8Y3fZGqnbSqAASkWj1ZlAwWIYnScOhgWtLQ2O8AdQz7wFVaDtYgVU3tQSG2VCbl54UG6Jlly3oLFSimFBzsrhqQXLDfiuUKmQoD3BhJunBh9q5NmD0CrNpkiMHwjzr6SCFfqEyq0BFN9e0nqds2M",
+   "active": true,
+   "auto": true,
+   "added": "2026-12-05"
   }
  ]
 }
