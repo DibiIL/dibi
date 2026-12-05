@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T04:17:18.896Z",
+ "updated": "2026-12-05T10:17:21.201Z",
  "niches": [
   {
    "id": "music",
@@ -247,13 +247,13 @@
    "desc": "מיקרופון קונדנסר USB עם תאורת RGB, כפתור מיוט חד-מגע וחצובה מובנית. מושלם לסטרימינג, גיימינג, פודקאסט והקלטה ביתית.",
    "rating": 4.9,
    "sold": "4,000+ מכירות",
-   "price": 88,
+   "price": 91,
    "freeShip": true,
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S5b6c726f9d374bd49f4368f3b7256c9aS.jpg",
    "link": "https://s.click.aliexpress.com/e/_c40ZMzpL",
    "active": true,
    "added": "2026-10-06",
-   "listPrice": 180,
+   "listPrice": 186,
    "commission": 7
   },
   {
@@ -473,7 +473,7 @@
    "added": "2026-10-06",
    "listPrice": 126,
    "commission": 7,
-   "missing": 184,
+   "missing": 185,
    "autoHidden": true
   },
   {
@@ -747,11 +747,9 @@
    "freeShip": true,
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sbddfe2820721454fa46fadcd42a7d2396.jpg",
    "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4opTXvIVqxhCFp2kGEFuCUeQvfseHXDnPfhIBJd8D7FL7gkyBteDADxiWxEbSu66XQHpQ0JrT0ZpJlQs9ULiisT1SE7Z7Q17ltDggUsqeScDecbAUa4xD8sDFoe80TyeGXfrkzr1Zv2YeTtwQLOanNGCrSE6ogdP4nHTdRwtZSsB4WvVlHkDzNKM70FTRrcCXVowz6vSu8o4utygC8Wdz5hK6281quWvmTiLsloFtqbMfQUWvWWWHwfeBA9nxFZBxYTgiAtrSqtCDwSrazv9UGeDK8gCmoAm4btOdycp3llDQZccxou1Xbz2uyzOKUNZPnim7BUNOkEPOSR3bUcpCVUbMLyJOHNtRGGzOu7guHYkeGTUdusYdo2WI0z35tXQCWxmlEoUhNLCeKWW9mnhi8MWK2IuXjD2Kcv3HUXK8KVN5WkebGXRafpSo4Au5hnvMjZyui8cndR4cRlcM4xT8tyu6On7SDyDzaGV8tvrMktvSuBbYEMWkAXk9EVHZNnoE5j530zPz85Tif1ZyzFyD2p1eu4gb47wCoKlonfUr27DQO2Mj27EL2u6qPzgzw9jFOx3qTzodBwSlp2jyx6SMubi8bAytWJsztzoZe4JpqmVojbb8HotAD4e90ebw2Z7BRnX9TahxICkrDm4dwohVzdhlgyVRoLOcOKhLRUVhVborV7yuNedeMkIkkvgbW5gBsgVl5t6RJbI3u",
-   "active": false,
+   "active": true,
    "added": "2026-11-04",
-   "listPrice": 355,
-   "missing": 12,
-   "autoHidden": true
+   "listPrice": 345
   },
   {
    "id": "1005005709908265",
@@ -1062,7 +1060,7 @@
    "active": false,
    "auto": true,
    "added": "2026-11-08",
-   "missing": 3,
+   "missing": 4,
    "autoHidden": true
   },
   {
@@ -1376,7 +1374,7 @@
    "active": false,
    "auto": true,
    "added": "2026-11-13",
-   "missing": 32,
+   "missing": 33,
    "autoHidden": true
   },
   {
@@ -1489,8 +1487,8 @@
    "desc": "ממשק אודיו להקלטה ביתית של שירה, כלים ופודקאסט — מחברים למחשב ומתחילים להקליט. כולל: חיבור XLR, מיקרופון קונדנסר, פנטום 48V.",
    "positive": 98,
    "sold": "280+ מכירות",
-   "price": 143,
-   "listPrice": 287,
+   "price": 211,
+   "listPrice": 422,
    "commission": 7,
    "freeShip": true,
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S7f3c3d0c27894541b4510952074d6a0df.png",
@@ -2350,8 +2348,8 @@
    "desc": "אביזר לדיג'יי — לנשיאה, לסידור העמדה ולהופעות.",
    "positive": 96,
    "sold": "420+ מכירות",
-   "price": 217,
-   "listPrice": 482,
+   "price": 216,
+   "listPrice": 479,
    "commission": 7,
    "freeShip": true,
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S05913674d61243b893cd4eca3716953bc.jpg",
@@ -2493,8 +2491,8 @@
    "desc": "אביזר לגיטריסטים — לתרגול, להופעות ולהקלטה בבית. כולל: סוללה נטענת.",
    "positive": 98,
    "sold": "320+ מכירות",
-   "price": 118,
-   "listPrice": 235,
+   "price": 114,
+   "listPrice": 229,
    "commission": 7,
    "freeShip": true,
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S64b4421c42f5422ebae8745d8e7f9672U.jpg",
