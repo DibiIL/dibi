@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T22:17:25.274Z",
+ "updated": "2026-12-06T03:44:00.998Z",
  "niches": [
   {
    "id": "music",
@@ -2929,6 +2929,78 @@
    "active": true,
    "auto": true,
    "added": "2026-12-05"
+  },
+  {
+   "id": "1005010439294645",
+   "name": "Ortizan Audio Bookshelf Active Speakers Studio",
+   "short": "Ortizan Audio Bookshelf",
+   "cat": "monitor",
+   "niches": [
+    "music"
+   ],
+   "tag": "מוניטור סטודיו",
+   "icon": "🔊",
+   "badge": "✨ חדש באתר",
+   "desc": "רמקולים למוזיקה ולהפקה — סאונד מדויק לעבודה על שירים ולהאזנה יומיומית. כולל: Bluetooth.",
+   "positive": 98,
+   "sold": "46 מכירות",
+   "price": 508,
+   "listPrice": 1015,
+   "commission": 7,
+   "freeShip": true,
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S5d96bfb7706a43e6ae178d0001649c9fW.jpg",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3C4K2OwqWZCYfMlJaYYpOgjXA1Zr3QvL3Z6QdIjvdNiJQCqcniH14ncNwRW8EW2UqjMCjLFVz0itYLEYaIkJxjGecDwt5KJ92dICI03qdsAECjQfALJHLq5pQ8ntmqNbt5q6qwxhFtrTZp2XcQHCpxAwap9ODe4FqXNCqHqP7R3XluVtlPVll3DO8k5keXYVRFw9LftlrSjTk8AR8L5FJ36NbncTO92sghzUySISmoQQkMJDWVfAJ4PQfOlJI0iFyhlLKGIK9lQcStdJJ6s7xOCXbMDXZGT3oTEjQwIK4raf0KMDiE5raAzr2JiKLbNNAKELEduKyYjPBvMwiKyJXZ59ixk7KmBmM2AiPtn4JU7tbWhzGEOFRmkMbHtEapKNw3XdSlf5mhrP6vEf2RQdnh8ph4vnJq4E7GGOI4aXikf6WdXyuD0mt59oTx497MOThF21nUHXSZqAEHjHnh6Tt1frk271gRqR5ppp4zLUgYC3mFh4NtH1uTwMPRcAcPZ5t5k3Sv3AgleIO1cMPIIFbBomPO7siFhw3UBcpRqQQWNQTePmx1C5WOotSHvE1eUC6U6GQley3qufTRzJPPmpJ1bXYONrEbrSydBzn9UtJjK054V2tkTzS9QjyvL5YaK8ggDZQ9vtZCX2iLEM5xv1NU0fNJFgJGYZaxuaVfBHayyDwQiSRN0fvIt2xm0FSq2LIvg7loZgZZyYBRh",
+   "active": true,
+   "auto": true,
+   "added": "2026-12-06"
+  },
+  {
+   "id": "1005010332256909",
+   "name": "HGFRTEE 16inch Touch Portable Monitor 100%sRGB",
+   "short": "HGFRTEE 16inch Touch",
+   "cat": "display",
+   "niches": [
+    "screens"
+   ],
+   "tag": "מסך",
+   "icon": "🖥️",
+   "badge": "✨ חדש באתר",
+   "desc": "מסך נוסף לעבודה, עריכה וגיימינג — יותר מקום על השולחן. כולל: 16 אינץ'.",
+   "positive": 98,
+   "sold": "100+ מכירות",
+   "price": 315,
+   "listPrice": 629,
+   "commission": 3,
+   "freeShip": true,
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sf392e8d38e924112822a8da1dea1b82aH.jpg",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3C2filfGXefjzNKssXoiW9IInZoQzkVjER5IjMMBKxkKfvva1NUBi9ZjZASJ0Nwx4h98ALnNzHIIdENiEo92elOJbu7CCfwQtslT1US82gJ17EpuJnUOGzzaJ5c9us1d5T4QV8APnl3EopUfJC3EaLWch0fnDJxeNBlrbF0reIVL7diBb05y7hERQ9roCtFyqDZc288Jl1QXuWcOrdV9G7hBgHKUIzk7ygxNnEEW3J7yUaBA5GUEyhRWIPdfnMucGrfu74Ya04yw5hANCONYoBMmLQ5nlYIEOEnrQgxTOGSvEdgLvOlFDrP91BzMtCqTZmtXs6CjmqwNkl3GfP9Ybxve1tLSZ3HOqzSllbINWIDzohdJvKgXYVE09C1vxJekJ87rEC4PezB9dpSKqFel6VSvgh6Kf0xGs379TkzR7EZNE8Q4TVzRwBGBtfbZVrzWhUk237CpbDG0XtsYsXpuA1beSq7msOp5irEO3hOrK1fdI0Qbxq3klkIO5CvopbY5978f8xQ147N9bxdjVBraTsrIynEfB9QC02QU6WrNS3RgRvRtjbBuMFA6Vku15PuCS4Zjl1Zq2qTZCETpV3BlruQyalRsAlLqQtZqidhMtWLE3QJnlVDypRTK4EYRnq6SB1i4rfsQzMoaXcXuXE1N9Mzy0YxNd72eNffrAyGRh7JZT7DvOzHUW79xTFSRNlGBVBwRyTovD50O40d",
+   "active": true,
+   "auto": true,
+   "added": "2026-12-06"
+  },
+  {
+   "id": "1005009462893635",
+   "name": "Baseus Inspire XH1 Sound by Bose ANC Wireless",
+   "short": "Baseus Inspire XH1",
+   "cat": "gaming-headset",
+   "niches": [
+    "gaming"
+   ],
+   "tag": "אוזניות גיימינג",
+   "icon": "🎮",
+   "badge": "🔥 3,200+ מכירות",
+   "desc": "אוזניות גיימינג עם מיקרופון — שומעים כל צעד ומדברים עם הקבוצה בבירור. כולל: Bluetooth, סינון רעשים.",
+   "positive": 96,
+   "sold": "3,200+ מכירות",
+   "price": 480,
+   "listPrice": 832,
+   "commission": 7,
+   "freeShip": true,
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S52c2abff188c47b6b271ba07ed916011G.jpg",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3C27y349f6dLxpGxw0ruz6J5gZhLNS4iyjYDmpb5aNOZEzWD8P54TQMFzGcsDGcyHAym9Rwk7L6Z3lmA7sM4hBsWvgt6f3mrBU2JTj9hcpwGwStMNKP8cZ7Af2tGgWGYloaYuu0LjBOznWf7tunuIZwE5eEhfrxG9cBcmKSSZHPw9p66Appo6bllrqNiKhAh8K1FsdkVarCvvEHNfs3IQhoP96totZElpou4nen3byRxC4W2fv1F94BssBUxdXQn0HcRaE4z7vHa5Bfcj1xIEfXJS8G8v1Cs5RdjOY12jWpXBeGFsa3vExSSZFWjKZlD7Xm4bSvSuN7nwL81bLlFg3IuwaWPDGau1b7E97bKL5yIY8nlozGEBRbg1J7M1RvPcrt3ObFySyUU2On9iCQB5HGc8jwWYHs7h3V8hXB3xvYPpqoBAE1r93i968DCZjvigdi00amUzilfgiNfLrYWGlMJOg41ZCcpPsov1782Ck5kjj9l1sdJBGDY3x1hN8vbArRj5FURUPhIZxiLrxwGzVLfgl9fZTNJwFqJZEMNXH310uUsaFxip1TDXnoDplR8aftkgy7ooBGrYBwPrHkGRuJ5fT3MMCEoIl4GK8Riy3ECNTtR9EkOVN62cnVzgTWE2besKzKHzthuthCPIiUTTgPA4XkNkSFqwuvIn9M3R2kfWlXsbGHHaLUTucQPilx0Xs5FkKFiIvsY3Qi",
+   "active": true,
+   "auto": true,
+   "added": "2026-12-06"
   }
  ]
 }

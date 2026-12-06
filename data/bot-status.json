@@ -1922,15 +1922,31 @@
   "pending": 56
  },
  "publish": {
-  "at": "2026-12-05T03:44:03.287Z",
+  "at": "2026-12-06T03:44:01.004Z",
   "ok": true,
   "added": [
    {
-    "id": "1005012906343714",
-    "name": "Handheld Gimbal Sports Camera",
-    "niche": "creators",
-    "cat": "action-cam",
-    "price": 112,
+    "id": "1005010439294645",
+    "name": "Ortizan Audio Bookshelf Active Speakers Studio",
+    "niche": "music",
+    "cat": "monitor",
+    "price": 508,
+    "commission": 7
+   },
+   {
+    "id": "1005010332256909",
+    "name": "HGFRTEE 16inch Touch Portable Monitor 100%sRGB",
+    "niche": "screens",
+    "cat": "display",
+    "price": 315,
+    "commission": 3
+   },
+   {
+    "id": "1005009462893635",
+    "name": "Baseus Inspire XH1 Sound by Bose ANC Wireless",
+    "niche": "gaming",
+    "cat": "gaming-headset",
+    "price": 480,
     "commission": 7
    }
   ]
