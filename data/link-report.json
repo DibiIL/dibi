@@ -1,8 +1,8 @@
 {
- "at": "2026-12-05T22:18:48.245Z",
+ "at": "2026-12-06T22:18:52.623Z",
  "summary": {
-  "total": 111,
-  "linkOk": 111,
+  "total": 114,
+  "linkOk": 114,
   "linkProblem": [],
   "noCommission": [],
   "regularBelowShown": 18
@@ -2101,6 +2101,63 @@
   {
    "id": "1005012906343714",
    "name": "Handheld Gimbal Sports",
+   "link": {
+    "ok": true,
+    "reachesProduct": true,
+    "status": 302,
+    "hops": 1,
+    "finalHost": "www.aliexpress.com",
+    "error": null
+   },
+   "commission": {
+    "regular": 7,
+    "hot": 0,
+    "market": null
+   },
+   "shownOnSite": 7,
+   "inApi": true
+  },
+  {
+   "id": "1005010439294645",
+   "name": "Ortizan Audio Bookshelf",
+   "link": {
+    "ok": true,
+    "reachesProduct": true,
+    "status": 302,
+    "hops": 1,
+    "finalHost": "www.aliexpress.com",
+    "error": null
+   },
+   "commission": {
+    "regular": 7,
+    "hot": 0,
+    "market": null
+   },
+   "shownOnSite": 7,
+   "inApi": true
+  },
+  {
+   "id": "1005010332256909",
+   "name": "HGFRTEE 16inch Touch",
+   "link": {
+    "ok": true,
+    "reachesProduct": true,
+    "status": 302,
+    "hops": 1,
+    "finalHost": "www.aliexpress.com",
+    "error": null
+   },
+   "commission": {
+    "regular": 3,
+    "hot": 0,
+    "market": null
+   },
+   "shownOnSite": 3,
+   "inApi": true
+  },
+  {
+   "id": "1005009462893635",
+   "name": "Baseus Inspire XH1",
    "link": {
     "ok": true,
     "reachesProduct": true,
