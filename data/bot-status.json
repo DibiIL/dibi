@@ -1,14 +1,12 @@
 {
  "prices": {
-  "at": "2026-12-05T22:17:25.276Z",
+  "at": "2026-12-06T04:17:20.089Z",
   "ok": true,
-  "checked": 114,
-  "returned": 111,
+  "checked": 117,
+  "returned": 114,
   "changes": [
-   "M-VAVE SMK-25: ₪173 → ₪172",
-   "HOMEFISH Light Bar: ₪47 → ₪48",
-   "HORLAT 50000Lumens Google: ₪957 → ₪956",
-   "Baseus EH10 NC: ₪162 → ₪164"
+   "SMAILWOLF L80 Bluetooth: ₪88 → ₪87",
+   "JAMJUM JP-1 Wireless: ₪149 → ₪145"
   ],
   "items": [
    {
@@ -62,7 +60,7 @@
    {
     "id": "1005008077659125",
     "name": "M-VAVE SMK-25",
-    "before": 173,
+    "before": 172,
     "api": {
      "sale": "171.90",
      "app": "171.90",
@@ -175,7 +173,7 @@
     "id": "1005008719757425",
     "name": "V8S Sound Card",
     "before": 63,
-    "missing": 187,
+    "missing": 188,
     "after": 63,
     "listPrice": 126,
     "siteImage": "https://ae-pic-a1.aliexpress-media.com/kf/Sdc4f469239b84743be1cd7fa0b76a808A.jpg",
@@ -202,8 +200,8 @@
     "name": "EMEET PIXY",
     "before": 305,
     "api": {
-     "sale": "305.43",
-     "app": "305.43",
+     "sale": "305.46",
+     "app": "305.46",
      "original": "976.93",
      "currency": "ILS"
     },
@@ -312,7 +310,7 @@
    {
     "id": "1005007805766024",
     "name": "HOMEFISH Light Bar",
-    "before": 47,
+    "before": 48,
     "api": {
      "sale": "47.90",
      "app": "47.90",
@@ -569,7 +567,7 @@
     "id": "1005009874196617",
     "name": "Lenovo Original Stylus",
     "before": 94,
-    "missing": 6,
+    "missing": 7,
     "after": 94,
     "listPrice": 188,
     "siteImage": "https://ae-pic-a1.aliexpress-media.com/kf/S2b68f699abf74d439cb9dcfd930975292.png",
@@ -756,14 +754,14 @@
     "name": "SMAILWOLF L80 Bluetooth",
     "before": 88,
     "api": {
-     "sale": "87.99",
-     "app": "87.99",
-     "original": "183.31",
+     "sale": "87.39",
+     "app": "87.39",
+     "original": "182.06",
      "currency": "ILS"
     },
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sdec259192db943bebcd7b7a5065b192c1.jpg",
-    "after": 88,
-    "listPrice": 183,
+    "after": 87,
+    "listPrice": 182,
     "siteImage": "https://ae-pic-a1.aliexpress-media.com/kf/Sdec259192db943bebcd7b7a5065b192c1.jpg",
     "active": true
    },
@@ -771,7 +769,7 @@
     "id": "1005004110574958",
     "name": "HIFIMAN Edition XS",
     "before": 620,
-    "missing": 35,
+    "missing": 36,
     "after": 620,
     "listPrice": 2869,
     "siteImage": "https://ae-pic-a1.aliexpress-media.com/kf/S02ccee5607da49b7a983a8803398565d4.jpg",
@@ -1244,7 +1242,7 @@
    {
     "id": "1005010504458955",
     "name": "HORLAT 50000Lumens Google",
-    "before": 957,
+    "before": 956,
     "api": {
      "sale": "956.36",
      "app": "956.36",
@@ -1468,7 +1466,7 @@
    {
     "id": "1005009463011323",
     "name": "Baseus EH10 NC",
-    "before": 162,
+    "before": 164,
     "api": {
      "sale": "163.81",
      "app": "163.81",
@@ -1614,14 +1612,14 @@
     "name": "Rowin LT-910 Guitar",
     "before": 53,
     "api": {
-     "sale": "53.39",
-     "app": "53.39",
-     "original": "111.23",
+     "sale": "52.59",
+     "app": "52.59",
+     "original": "109.56",
      "currency": "ILS"
     },
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/S49080372be764685b1eb1989ca4c4734x.jpg",
     "after": 53,
-    "listPrice": 111,
+    "listPrice": 110,
     "siteImage": "https://ae-pic-a1.aliexpress-media.com/kf/S49080372be764685b1eb1989ca4c4734x.jpg",
     "active": true
    },
@@ -1774,14 +1772,14 @@
     "name": "JAMJUM JP-1 Wireless",
     "before": 149,
     "api": {
-     "sale": "149.39",
-     "app": "149.39",
-     "original": "298.52",
+     "sale": "144.90",
+     "app": "144.90",
+     "original": "289.69",
      "currency": "ILS"
     },
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sc89777eded48421d825ed8ac6b040079Z.jpg",
-    "after": 149,
-    "listPrice": 299,
+    "after": 145,
+    "listPrice": 290,
     "siteImage": "https://ae-pic-a1.aliexpress-media.com/kf/Sc89777eded48421d825ed8ac6b040079Z.jpg",
     "active": true
    },
@@ -1815,6 +1813,54 @@
     "after": 112,
     "listPrice": null,
     "siteImage": "https://ae-pic-a1.aliexpress-media.com/kf/S2f1af989d11c40fe83b9ead198c0ff41U.jpg",
+    "active": true
+   },
+   {
+    "id": "1005010439294645",
+    "name": "Ortizan Audio Bookshelf",
+    "before": 508,
+    "api": {
+     "sale": "507.90",
+     "app": "507.90",
+     "original": "1015.26",
+     "currency": "ILS"
+    },
+    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S5d96bfb7706a43e6ae178d0001649c9fW.jpg",
+    "after": 508,
+    "listPrice": 1015,
+    "siteImage": "https://ae-pic-a1.aliexpress-media.com/kf/S5d96bfb7706a43e6ae178d0001649c9fW.jpg",
+    "active": true
+   },
+   {
+    "id": "1005010332256909",
+    "name": "HGFRTEE 16inch Touch",
+    "before": 315,
+    "api": {
+     "sale": "314.90",
+     "app": "314.90",
+     "original": "629.31",
+     "currency": "ILS"
+    },
+    "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sf392e8d38e924112822a8da1dea1b82aH.jpg",
+    "after": 315,
+    "listPrice": 629,
+    "siteImage": "https://ae-pic-a1.aliexpress-media.com/kf/Sf392e8d38e924112822a8da1dea1b82aH.jpg",
+    "active": true
+   },
+   {
+    "id": "1005009462893635",
+    "name": "Baseus Inspire XH1",
+    "before": 480,
+    "api": {
+     "sale": "479.59",
+     "app": "479.59",
+     "original": "831.72",
+     "currency": "ILS"
+    },
+    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S52c2abff188c47b6b271ba07ed916011G.jpg",
+    "after": 480,
+    "listPrice": 832,
+    "siteImage": "https://ae-pic-a1.aliexpress-media.com/kf/S52c2abff188c47b6b271ba07ed916011G.jpg",
     "active": true
    }
   ]

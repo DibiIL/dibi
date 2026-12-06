@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T03:44:00.998Z",
+ "updated": "2026-12-06T04:17:20.087Z",
  "niches": [
   {
    "id": "music",
@@ -473,7 +473,7 @@
    "added": "2026-10-06",
    "listPrice": 126,
    "commission": 7,
-   "missing": 187,
+   "missing": 188,
    "autoHidden": true
   },
   {
@@ -1060,7 +1060,7 @@
    "active": false,
    "auto": true,
    "added": "2026-11-08",
-   "missing": 6,
+   "missing": 7,
    "autoHidden": true
   },
   {
@@ -1341,8 +1341,8 @@
    "desc": "אוזניות גיימינג עם מיקרופון — שומעים כל צעד ומדברים עם הקבוצה בבירור. כולל: Bluetooth.",
    "positive": 98,
    "sold": "3,500+ מכירות",
-   "price": 88,
-   "listPrice": 183,
+   "price": 87,
+   "listPrice": 182,
    "commission": 7,
    "freeShip": true,
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sdec259192db943bebcd7b7a5065b192c1.jpg",
@@ -1374,7 +1374,7 @@
    "active": false,
    "auto": true,
    "added": "2026-11-13",
-   "missing": 35,
+   "missing": 36,
    "autoHidden": true
   },
   {
@@ -2635,7 +2635,7 @@
    "positive": 98,
    "sold": "850+ מכירות",
    "price": 53,
-   "listPrice": 111,
+   "listPrice": 110,
    "commission": 7,
    "freeShip": true,
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S49080372be764685b1eb1989ca4c4734x.jpg",
@@ -2873,8 +2873,8 @@
    "desc": "בקר MIDI להפקה בתוכנות כמו Ableton, FL Studio ו-Logic — מנגנים, מקליטים ושולטים בתוכנה בידיים. כולל: חיבור USB-C, תאורת RGB.",
    "positive": 98,
    "sold": "210+ מכירות",
-   "price": 149,
-   "listPrice": 299,
+   "price": 145,
+   "listPrice": 290,
    "commission": 7,
    "freeShip": true,
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sc89777eded48421d825ed8ac6b040079Z.jpg",
