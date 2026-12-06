@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T04:17:20.087Z",
+ "updated": "2026-12-06T10:17:20.399Z",
  "niches": [
   {
    "id": "music",
@@ -473,7 +473,7 @@
    "added": "2026-10-06",
    "listPrice": 126,
    "commission": 7,
-   "missing": 188,
+   "missing": 189,
    "autoHidden": true
   },
   {
@@ -931,8 +931,8 @@
    "desc": "חצובה או מייצב לצילום יציב — סרטונים חלקים ותמונות חדות. כולל: שלט רחוק, הצמדה מגנטית.",
    "positive": 98,
    "sold": "7,000+ מכירות",
-   "price": 73,
-   "listPrice": 193,
+   "price": 75,
+   "listPrice": 199,
    "commission": 7,
    "freeShip": true,
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sbeae48f0ec7947b898a8ce312bec1e75O.png",
@@ -979,8 +979,8 @@
    "desc": "מקרן לסרטים, גיימינג ומצגות — מסך ענק על כל קיר. כולל: Bluetooth, תומך בתוכן 4K, מערכת Android מובנית.",
    "positive": 100,
    "sold": "240+ מכירות",
-   "price": 1122,
-   "listPrice": 1603,
+   "price": 1138,
+   "listPrice": 1626,
    "commission": 3,
    "freeShip": true,
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S49926beac4974027a7ccfba45e27dbd5T.jpg",
@@ -1060,7 +1060,7 @@
    "active": false,
    "auto": true,
    "added": "2026-11-08",
-   "missing": 7,
+   "missing": 8,
    "autoHidden": true
   },
   {
@@ -1374,7 +1374,7 @@
    "active": false,
    "auto": true,
    "added": "2026-11-13",
-   "missing": 36,
+   "missing": 37,
    "autoHidden": true
   },
   {
@@ -1463,8 +1463,8 @@
    "desc": "אוזניות לדיג'יי — סגורות, עם בס חזק ומבנה שמחזיק גם בסטים ארוכים. כולל: חיבור אלחוטי 2.4GHz, Bluetooth, תאורת RGB.",
    "positive": 95,
    "sold": "2,500+ מכירות",
-   "price": 199,
-   "listPrice": 526,
+   "price": 205,
+   "listPrice": 541,
    "commission": 7,
    "freeShip": true,
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S569bc178484c484580182579363d4a1f3.jpg",
@@ -2420,8 +2420,8 @@
    "desc": "אוזניות גיימינג עם מיקרופון — שומעים כל צעד ומדברים עם הקבוצה בבירור. כולל: Bluetooth, סינון רעשים.",
    "positive": 97,
    "sold": "3,100+ מכירות",
-   "price": 164,
-   "listPrice": 333,
+   "price": 169,
+   "listPrice": 343,
    "commission": 7,
    "freeShip": true,
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S01068676843e49518bb8b060fc4b9d7bg.jpg",
