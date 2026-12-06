@@ -2177,14 +2177,14 @@
   ]
  },
  "whatsapp": {
-  "at": "2026-12-06T04:17:24.216Z",
+  "at": "2026-12-06T10:17:25.106Z",
   "bot": {
    "online": true,
-   "restarts": 305,
+   "restarts": 306,
    "paused": false,
    "hasGroup": true,
-   "nextSendAt": "2026-12-06T07:46:02.880Z",
-   "lastProduct": "1005005503855948"
+   "nextSendAt": "2026-12-06T11:41:28.036Z",
+   "lastProduct": "1005006356702381"
   },
   "deployed": []
  }
