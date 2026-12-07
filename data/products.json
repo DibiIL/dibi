@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T22:17:26.334Z",
+ "updated": "2026-12-07T03:44:03.387Z",
  "niches": [
   {
    "id": "music",
@@ -3002,6 +3002,78 @@
    "active": true,
    "auto": true,
    "added": "2026-12-06"
+  },
+  {
+   "id": "1005012203417964",
+   "name": "QCY H3 ANC Wireless Headphones 43dB Hybrid Active",
+   "short": "QCY H3 ANC",
+   "cat": "gaming-headset",
+   "niches": [
+    "gaming"
+   ],
+   "tag": "אוזניות גיימינג",
+   "icon": "🎮",
+   "badge": "🔥 1,500+ מכירות",
+   "desc": "אוזניות גיימינג עם מיקרופון — שומעים כל צעד ומדברים עם הקבוצה בבירור. כולל: Bluetooth, סינון רעשים.",
+   "positive": 99,
+   "sold": "1,500+ מכירות",
+   "price": 121,
+   "listPrice": 248,
+   "commission": 7,
+   "freeShip": true,
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S443bc14363c24125bb3b0dab689f5c81b.jpg",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3CnoIhygBIwpMNzWorFJJyEKjzceYHCnqHN6awShFX22lkwUMYnisdzZworHJuvmCOpUNxBharmmpJMa26VOobnW2QsWNexU9Wp9Wmu6q09EtTnTDmgTmECEwZ6KhEFpv2bqH6l98JpaGQ55PAeDPx5S87dtIBtlZ4zO4yhaSIA9QsPOE8FqbrQPkgWAWJ5sy89CfTtVJQcT3Gy6Xo5pb8GN1F2M7BYtgA1bj9fWT3TzNLAPm8hdU60zr6QFuuYJ96QEhUo4Hpm0Ham5f9DplVTupNaUIkoLMbzvTK2wTlhLq3TMG1aORJkGUyyrb1FR2mbMCxa1UE6O4ZBDbwic3dftV4YjIBZbJWcPvJBgW47emgo5l88ozfIF2F9Vj2Y1ASIjGsEz90DhOfDCK7kFDbyc3YYoKTiiOSQ4GEqOYfXX6JTzE5QScV9cIQ2xkSl0M6k1UxyOXwxVOWPYV6c9iHnrExegAeM9MV9FvaTkzmR43Sqi5fyDSkOeU2qPF9iqE3jyjDLncsVcf7Fs3PAbOerY22ywMAtIvSY38cJ5cUTtneivCBc4L8rrYyVh04SSj8wonYyVCAMiRF3Y2Imlhfaahcnag1804z2O1Z6tcI1KCzxIbjaaV914jhJm2OwsgD2zIvDxXX4UF9JOgBACG1bjssw8SwiHo6KFLHP8Jb1gqS2jx1WAVZ4g5Z4X2o4uVjb6w7kVXLltT3S",
+   "active": true,
+   "auto": true,
+   "added": "2026-12-07"
+  },
+  {
+   "id": "1005010302846967",
+   "name": "Freewell 3 Pack Magnetic Filters ND",
+   "short": "Freewell 3 Pack",
+   "cat": "lens",
+   "niches": [
+    "creators"
+   ],
+   "tag": "עדשה / פילטר",
+   "icon": "🔭",
+   "badge": "🔥 1,300+ מכירות",
+   "desc": "עדשה או פילטר לטלפון ולמצלמה — זווית רחבה, מאקרו ומראה קולנועי. כולל: הצמדה מגנטית.",
+   "positive": 97,
+   "sold": "1,300+ מכירות",
+   "price": 95,
+   "listPrice": 173,
+   "commission": 8,
+   "freeShip": true,
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S044b375263054f2988bd338aefdd8b63P.jpg",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3C40oa9x6a96kMGM1gYfEXotpRvAOKb61yeYbvRYJSWsI92IQ4uunFvwYLmqYjsochGdiZ0HulVm3rRDyaCyO9unwkbafonfQimyPd1rtAVBybulRcpEvHgDv9it2jTg8rNwz9cT9DwoeRZUMEgEZRohp9Vwhi0TvVRuze4MDgEegC94l1xaV0m0QnCLWBqYVzKl5wGP9q2JfOgoZhdfuX1FN14yGyOQ1tqD1zIQ10zTOH4M6rF1rUvBYyES09BetbFLs4H61hypTxySSpKD7az7XvEQa8v7LQu31Vx0Ds3T6rSksAEBh2LObn8lAk8h5OQ87yQjjaM83a6Ihh10MZvLEHhIR7TYPwqlBKanwVyolCyE5yJocDxCLyRfsmK0UdP87dbsMScaaL8Tcj3xaWyD3VZThPJaigOcQSKhaI7IVyoSussBwB3AOC8kNgWynLrEZkJrjatwOow5Us8aEBTGcBD6eVHwWSBP2HuiSBc0J2synjqFbvKGpm3xd7zkGOIYYwLIwB36u5tcJwWzjicC7BCViTFVE0xE874KPP37VYjHRDCxzW6LY3kjhXvIPV9NI1srn7ZN5TpvPUk0wb7RTyHGh0rf7zzjNM2gVkkUTv2iENahWlAYTgP7EUq2GMovc0hzQkvXpHuYsRygmJRqjdTE30w2OsXi9zwmdibg2p5dZQb5i55dbwJwhqRQWJGVNWrwexAdveB",
+   "active": true,
+   "auto": true,
+   "added": "2026-12-07"
+  },
+  {
+   "id": "1005004255823660",
+   "name": "Ulanzi VL119 Handheld RGB Colorful Stick Light",
+   "short": "Ulanzi VL119 Handheld",
+   "cat": "lighting",
+   "niches": [
+    "creators"
+   ],
+   "tag": "תאורת צילום",
+   "icon": "💡",
+   "badge": "🔥 1,000+ מכירות",
+   "desc": "תאורה לצילום ולוידאו — תמונה מוארת ונקייה גם בבית. כולל: תאורת RGB, צבעים נאמנים (CRI 95+).",
+   "positive": 96,
+   "sold": "1,000+ מכירות",
+   "price": 75,
+   "listPrice": 209,
+   "commission": 7,
+   "freeShip": true,
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S270dd9e597974d21855b550a4bc13ea8P.jpg",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3C3RREMXXUjwRRH9G1Icbq1oLZxshIVPIxlWYluzSTWP1UlZpYqo1sNpkeSH2gKfDHfElcjWVnMhmAwNpyyeswvTPDlOvhJrUvyGd7CANqvXJqvp6xuiGtB0BYVuEBmQJ7drux6N5dL56lq4lhtl9MFqAK7hTaCh1GRMUFMcPh0R9wD1sFgVQulosOF76eJTgUkHQr4CLxt9kadLUOBT8U9JGLb4haafGlfIAhwDaHylmuZ7j1Q7LAgQGL1UbZx3ICabRsPKy1X6gE5AwTkb1FOMyQapvUSqEwxsZEO2mnmS6Vp7IFRRrQzqYHKaNViptHrFtydfkzRY8AIfECsQ5H1L3ZcYaZDnZHBoJmg7HyHFsXcxI3OEsZC6tGU0QOCwuxKKvnis6TEEPPPe7DrMLJtOik21ku7k3rqMVfKZPaUjPIh81ZPjDhWXj9wLgxo2qOJCTOCv4JWjcYCUmhWHFZxHyEy8a4uMuNg4KDZyWX9r3eBSCP9jFpGL6WUQX8mpk9qRYA0p1BxUNc371sbfPLUxMsqjfnjpu5fJlslCdHYHQ9RwQLD07Cl0kWIAhXq6aJ13s4KT1biLSNC6o7xamsHIPBLHZwFM3JGcZPptTMhQELwa0YLN5w2Lcn9Wy1mHuGHDszM3RIqxPbiN8iPlrIQ2luh7XxQvNre3BQmqF2BX4f3prSwfx576B0XzEQ0LyO7MNuhRvtLvmeb",
+   "active": true,
+   "auto": true,
+   "added": "2026-12-07"
   }
  ]
 }
