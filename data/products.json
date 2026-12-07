@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T16:17:24.952Z",
+ "updated": "2026-12-07T22:17:25.980Z",
  "niches": [
   {
    "id": "music",
@@ -369,7 +369,7 @@
    "desc": "מיקסר שמע מקצועי עם תאורת RGB, שלושה מצבי EQ, Preamp XLR מובנה ומשנה קול דיגיטלי. Plug & Play — מושלם לגיימינג, סטרימינג ופודקאסט.",
    "rating": 4.8,
    "sold": "600+ מכירות",
-   "price": 202,
+   "price": 203,
    "freeShip": true,
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sb9c86177ffd64cd9968800192ed6299du.jpg",
    "link": "https://s.click.aliexpress.com/e/_c45rBg2t",
@@ -422,11 +422,12 @@
    "freeShip": true,
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sf650824503484ea7b761be6ab3a7f244M.jpg",
    "link": "https://s.click.aliexpress.com/e/_c4KGDyB3",
-   "active": true,
+   "active": false,
    "added": "2026-10-06",
    "listPrice": 322,
    "commission": 7,
-   "missing": 2
+   "missing": 3,
+   "autoHidden": true
   },
   {
    "id": "1005007938035539",
@@ -474,7 +475,7 @@
    "added": "2026-10-06",
    "listPrice": 126,
    "commission": 7,
-   "missing": 194,
+   "missing": 195,
    "autoHidden": true
   },
   {
@@ -1061,7 +1062,7 @@
    "active": false,
    "auto": true,
    "added": "2026-11-08",
-   "missing": 13,
+   "missing": 14,
    "autoHidden": true
   },
   {
@@ -1375,7 +1376,7 @@
    "active": false,
    "auto": true,
    "added": "2026-11-13",
-   "missing": 42,
+   "missing": 43,
    "autoHidden": true
   },
   {
@@ -1680,8 +1681,8 @@
    "desc": "אביזר למסך ולמקרן — העמדה נוחה, מסודרת ובגובה הנכון. כולל: מתקפל.",
    "positive": 98,
    "sold": "950+ מכירות",
-   "price": 102,
-   "listPrice": 220,
+   "price": 99,
+   "listPrice": 214,
    "commission": 7,
    "freeShip": true,
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sa28eb7348de94e5694629a2a9e111c17S.png",

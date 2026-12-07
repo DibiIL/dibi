@@ -1,11 +1,13 @@
 {
  "prices": {
-  "at": "2026-12-07T16:17:24.957Z",
+  "at": "2026-12-07T22:17:25.985Z",
   "ok": true,
   "checked": 120,
   "returned": 116,
   "changes": [
-   "Art-Net DMX: ₪204 → ₪198"
+   "FIFINE SC8: ₪202 → ₪203",
+   "🚫 הוסתר (לא זמין): Oneodio Pro 50",
+   "3 Rod Tablet: ₪102 → ₪99"
   ],
   "items": [
    {
@@ -109,13 +111,13 @@
     "name": "FIFINE SC8",
     "before": 202,
     "api": {
-     "sale": "202.24",
-     "app": "202.24",
+     "sale": "202.62",
+     "app": "202.62",
      "original": "345.34",
      "currency": "ILS"
     },
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sb9c86177ffd64cd9968800192ed6299du.jpg",
-    "after": 202,
+    "after": 203,
     "listPrice": 345,
     "siteImage": "https://ae-pic-a1.aliexpress-media.com/kf/Sb9c86177ffd64cd9968800192ed6299du.jpg",
     "active": true
@@ -140,11 +142,11 @@
     "id": "1005006966378311",
     "name": "Oneodio Pro 50",
     "before": 148,
-    "missing": 2,
+    "missing": 3,
     "after": 148,
     "listPrice": 322,
     "siteImage": "https://ae-pic-a1.aliexpress-media.com/kf/Sf650824503484ea7b761be6ab3a7f244M.jpg",
-    "active": true
+    "active": false
    },
    {
     "id": "1005007938035539",
@@ -166,7 +168,7 @@
     "id": "1005008719757425",
     "name": "V8S Sound Card",
     "before": 63,
-    "missing": 194,
+    "missing": 195,
     "after": 63,
     "listPrice": 126,
     "siteImage": "https://ae-pic-a1.aliexpress-media.com/kf/Sdc4f469239b84743be1cd7fa0b76a808A.jpg",
@@ -255,7 +257,7 @@
    {
     "id": "1005009116309896",
     "name": "Art-Net DMX",
-    "before": 204,
+    "before": 198,
     "api": {
      "sale": "197.90",
      "app": "197.90",
@@ -529,8 +531,8 @@
     "name": "K&F CONCEPT ND100000",
     "before": 81,
     "api": {
-     "sale": "80.83",
-     "app": "80.83",
+     "sale": "81.23",
+     "app": "81.23",
      "original": "186.80",
      "currency": "ILS"
     },
@@ -560,7 +562,7 @@
     "id": "1005009874196617",
     "name": "Lenovo Original Stylus",
     "before": 94,
-    "missing": 13,
+    "missing": 14,
     "after": 94,
     "listPrice": 188,
     "siteImage": "https://ae-pic-a1.aliexpress-media.com/kf/S2b68f699abf74d439cb9dcfd930975292.png",
@@ -762,7 +764,7 @@
     "id": "1005004110574958",
     "name": "HIFIMAN Edition XS",
     "before": 620,
-    "missing": 42,
+    "missing": 43,
     "after": 620,
     "listPrice": 2869,
     "siteImage": "https://ae-pic-a1.aliexpress-media.com/kf/S02ccee5607da49b7a983a8803398565d4.jpg",
@@ -917,8 +919,8 @@
     "name": "Ulanzi D200X 8",
     "before": 304,
     "api": {
-     "sale": "303.72",
-     "app": "303.72",
+     "sale": "304.02",
+     "app": "304.02",
      "original": "761.24",
      "currency": "ILS"
     },
@@ -965,14 +967,14 @@
     "name": "3 Rod Tablet",
     "before": 102,
     "api": {
-     "sale": "101.90",
-     "app": "101.90",
-     "original": "220.32",
+     "sale": "98.90",
+     "app": "98.90",
+     "original": "213.84",
      "currency": "ILS"
     },
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/S8294db1dea91413c89a675def1ffd19bE.png",
-    "after": 102,
-    "listPrice": 220,
+    "after": 99,
+    "listPrice": 214,
     "siteImage": "https://ae-pic-a1.aliexpress-media.com/kf/Sa28eb7348de94e5694629a2a9e111c17S.png",
     "active": true
    },
@@ -1381,9 +1383,9 @@
     "name": "HD Printing Mouse",
     "before": 31,
     "api": {
-     "sale": "30.99",
-     "app": "30.99",
-     "original": "31.92",
+     "sale": "30.59",
+     "app": "30.59",
+     "original": "31.99",
      "currency": "ILS"
     },
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sad01bd06b9764642b47d52306e79c250O.jpg",
