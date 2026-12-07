@@ -1,69 +1,17 @@
 {
  "prices": {
-  "at": "2026-12-07T10:17:23.473Z",
+  "at": "2026-12-07T16:17:24.957Z",
   "ok": true,
   "checked": 120,
   "returned": 116,
   "changes": [
-   "MAONO PS22: ₪202 → ₪198",
-   "FIFINE A2: ₪91 → ₪90",
-   "Depusheng Mixer: ₪80 → ₪78",
-   "Wireless Guitar: ₪46 → ₪45",
-   "EMEET PIXY: ₪299 → ₪290",
-   "Softbox Kit: ₪135 → ₪132",
-   "MCHOSE V9 Pro: ₪162 → ₪158",
-   "BINNUNE BW06: ₪86 → ₪87",
-   "Haomuren Mic Kit: ₪137 → ₪134",
-   "HOMEFISH Light Bar: ₪47 → ₪46",
-   "Haomuren Pink Mic: ₪98 → ₪95",
-   "MAONO PD100X: ₪175 → ₪174",
-   "Maono DGM20S: ₪221 → ₪217",
-   "DJ Controller Case: ₪154 → ₪151",
-   "Spring-Free Microphone Arm: ₪64 → ₪63",
-   "DT-02B Foldable Adjustable: ₪89 → ₪88",
-   "Ourlife Compact Digital: ₪113 → ₪114",
-   "Professional Studio Low: ₪182 → ₪181",
-   "TAVOSOP Portable 4: ₪97 → ₪95",
-   "Ambitful Phone and: ₪149 → ₪146",
-   "Photo Studio 8-inch: ₪24 → ₪23",
-   "AMX 103 XLR: ₪201 → ₪197",
-   "4K Webcam EMEET: ₪167 → ₪162",
-   "Foldable Magnetic Laptop: ₪42 → ₪41",
-   "BRDRC Pocket 4: ₪75 → ₪74",
-   "3 Rod Tablet: ₪101 → ₪102",
-   "Wireless Gaming Headset: ₪92 → ₪90",
-   "Adjustable Microphone Stand: ₪47 → ₪46",
-   "MAONO G1 NEO: ₪155 → ₪151",
-   "Zealsound RGB Recording: ₪147 → ₪149",
-   "Mouse Pads Gundam: ₪26 → ₪25",
-   "XIWBSY 4K Ultra: ₪990 → ₪960",
-   "SONICAKE Octaver Analog: ₪104 → ₪103",
-   "10-Level Reverb Sound: ₪50 → ₪51",
-   "XMSJ Laptop Stand: ₪139 → ₪136",
-   "Haomuren USB Microphone: ₪97 → ₪95",
-   "MAONO MH700 Studio: ₪121 → ₪125",
-   "Professional Grade 360°: ₪56 → ₪55",
-   "Oatsbasf Laptop Stand: ₪215 → ₪211",
-   "DMX512 Wireless Controller: ₪51 → ₪50",
-   "COMAN MT61 1.96M: ₪129 → ₪126",
-   "FIFINE RGB Gaming: ₪122 → ₪120",
-   "Cardioid Dynamic Microphone: ₪227 → ₪233",
-   "60 Inch/152cm Camera: ₪91 → ₪90",
-   "Carrying Case Backpack: ₪113 → ₪111",
-   "Red and Black: ₪28 → ₪27",
-   "Long Arm Stand: ₪120 → ₪118",
-   "MAONO PD200W Hybrid: ₪297 → ₪294",
-   "Portable Phonograph 33/45RPM: ₪169 → ₪165",
-   "Ourlife 4K30FPS Action: ₪104 → ₪102",
-   "ZSUS 2160*1440 14-inch: ₪378 → ₪374",
-   "Handheld Gimbal Sports: ₪112 → ₪110",
-   "QCY H3 ANC: ₪121 → ₪118"
+   "Art-Net DMX: ₪204 → ₪198"
   ],
   "items": [
    {
     "id": "1005012329009344",
     "name": "MAONO PS22",
-    "before": 202,
+    "before": 198,
     "api": {
      "sale": "198.22",
      "app": "198.22",
@@ -79,7 +27,7 @@
    {
     "id": "1005006930797952",
     "name": "FIFINE A2",
-    "before": 91,
+    "before": 90,
     "api": {
      "sale": "89.69",
      "app": "89.69",
@@ -175,7 +123,7 @@
    {
     "id": "1005008248050829",
     "name": "Depusheng Mixer",
-    "before": 80,
+    "before": 78,
     "api": {
      "sale": "78.39",
      "app": "78.39",
@@ -192,7 +140,7 @@
     "id": "1005006966378311",
     "name": "Oneodio Pro 50",
     "before": 148,
-    "missing": 1,
+    "missing": 2,
     "after": 148,
     "listPrice": 322,
     "siteImage": "https://ae-pic-a1.aliexpress-media.com/kf/Sf650824503484ea7b761be6ab3a7f244M.jpg",
@@ -218,7 +166,7 @@
     "id": "1005008719757425",
     "name": "V8S Sound Card",
     "before": 63,
-    "missing": 193,
+    "missing": 194,
     "after": 63,
     "listPrice": 126,
     "siteImage": "https://ae-pic-a1.aliexpress-media.com/kf/Sdc4f469239b84743be1cd7fa0b76a808A.jpg",
@@ -227,7 +175,7 @@
    {
     "id": "1005011653829651",
     "name": "Wireless Guitar",
-    "before": 46,
+    "before": 45,
     "api": {
      "sale": "44.99",
      "app": "44.99",
@@ -243,7 +191,7 @@
    {
     "id": "1005009353113123",
     "name": "EMEET PIXY",
-    "before": 299,
+    "before": 290,
     "api": {
      "sale": "290.16",
      "app": "290.16",
@@ -259,7 +207,7 @@
    {
     "id": "1005006861879179",
     "name": "Softbox Kit",
-    "before": 135,
+    "before": 132,
     "api": {
      "sale": "132.39",
      "app": "132.39",
@@ -275,7 +223,7 @@
    {
     "id": "1005009508910625",
     "name": "MCHOSE V9 Pro",
-    "before": 162,
+    "before": 158,
     "api": {
      "sale": "158.39",
      "app": "158.39",
@@ -291,7 +239,7 @@
    {
     "id": "1005009719114453",
     "name": "BINNUNE BW06",
-    "before": 86,
+    "before": 87,
     "api": {
      "sale": "87.39",
      "app": "87.39",
@@ -309,21 +257,21 @@
     "name": "Art-Net DMX",
     "before": 204,
     "api": {
-     "sale": "203.69",
-     "app": "203.69",
-     "original": "450.16",
+     "sale": "197.90",
+     "app": "197.90",
+     "original": "437.32",
      "currency": "ILS"
     },
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/S487cf89fda36404b967ede9c992e6e50O.jpg",
-    "after": 204,
-    "listPrice": 450,
+    "after": 198,
+    "listPrice": 437,
     "siteImage": "https://ae-pic-a1.aliexpress-media.com/kf/S487cf89fda36404b967ede9c992e6e50O.jpg",
     "active": true
    },
    {
     "id": "1005006994824375",
     "name": "Haomuren Mic Kit",
-    "before": 137,
+    "before": 134,
     "api": {
      "sale": "133.90",
      "app": "133.90",
@@ -355,7 +303,7 @@
    {
     "id": "1005007805766024",
     "name": "HOMEFISH Light Bar",
-    "before": 47,
+    "before": 46,
     "api": {
      "sale": "45.79",
      "app": "45.79",
@@ -371,7 +319,7 @@
    {
     "id": "1005006782794822",
     "name": "Haomuren Pink Mic",
-    "before": 98,
+    "before": 95,
     "api": {
      "sale": "95.39",
      "app": "95.39",
@@ -403,7 +351,7 @@
    {
     "id": "1005008406447372",
     "name": "MAONO PD100X",
-    "before": 175,
+    "before": 174,
     "api": {
      "sale": "174.39",
      "app": "174.39",
@@ -419,7 +367,7 @@
    {
     "id": "1005005709908265",
     "name": "Maono DGM20S",
-    "before": 221,
+    "before": 217,
     "api": {
      "sale": "216.69",
      "app": "216.69",
@@ -467,7 +415,7 @@
    {
     "id": "1005010653444372",
     "name": "DJ Controller Case",
-    "before": 154,
+    "before": 151,
     "api": {
      "sale": "151.39",
      "app": "151.39",
@@ -483,7 +431,7 @@
    {
     "id": "1005009184927989",
     "name": "Spring-Free Microphone Arm",
-    "before": 64,
+    "before": 63,
     "api": {
      "sale": "62.99",
      "app": "62.99",
@@ -612,7 +560,7 @@
     "id": "1005009874196617",
     "name": "Lenovo Original Stylus",
     "before": 94,
-    "missing": 12,
+    "missing": 13,
     "after": 94,
     "listPrice": 188,
     "siteImage": "https://ae-pic-a1.aliexpress-media.com/kf/S2b68f699abf74d439cb9dcfd930975292.png",
@@ -637,7 +585,7 @@
    {
     "id": "1005010155315423",
     "name": "DT-02B Foldable Adjustable",
-    "before": 89,
+    "before": 88,
     "api": {
      "sale": "87.69",
      "app": "87.69",
@@ -669,7 +617,7 @@
    {
     "id": "1005009960273547",
     "name": "Ourlife Compact Digital",
-    "before": 113,
+    "before": 114,
     "api": {
      "sale": "113.69",
      "app": "113.69",
@@ -685,7 +633,7 @@
    {
     "id": "1005007670533393",
     "name": "Professional Studio Low",
-    "before": 182,
+    "before": 181,
     "api": {
      "sale": "180.69",
      "app": "180.69",
@@ -701,7 +649,7 @@
    {
     "id": "1005011940113445",
     "name": "TAVOSOP Portable 4",
-    "before": 97,
+    "before": 95,
     "api": {
      "sale": "94.90",
      "app": "94.90",
@@ -733,7 +681,7 @@
    {
     "id": "1005006966166974",
     "name": "Ambitful Phone and",
-    "before": 149,
+    "before": 146,
     "api": {
      "sale": "145.69",
      "app": "145.69",
@@ -814,7 +762,7 @@
     "id": "1005004110574958",
     "name": "HIFIMAN Edition XS",
     "before": 620,
-    "missing": 41,
+    "missing": 42,
     "after": 620,
     "listPrice": 2869,
     "siteImage": "https://ae-pic-a1.aliexpress-media.com/kf/S02ccee5607da49b7a983a8803398565d4.jpg",
@@ -823,7 +771,7 @@
    {
     "id": "1005010044183032",
     "name": "Photo Studio 8-inch",
-    "before": 24,
+    "before": 23,
     "api": {
      "sale": "23.09",
      "app": "23.09",
@@ -887,7 +835,7 @@
    {
     "id": "1005012218261540",
     "name": "AMX 103 XLR",
-    "before": 201,
+    "before": 197,
     "api": {
      "sale": "196.99",
      "app": "196.99",
@@ -903,7 +851,7 @@
    {
     "id": "1005010241698060",
     "name": "4K Webcam EMEET",
-    "before": 167,
+    "before": 162,
     "api": {
      "sale": "161.70",
      "app": "161.70",
@@ -935,7 +883,7 @@
    {
     "id": "1005010457504861",
     "name": "Foldable Magnetic Laptop",
-    "before": 42,
+    "before": 41,
     "api": {
      "sale": "41.19",
      "app": "41.19",
@@ -999,7 +947,7 @@
    {
     "id": "1005011656171989",
     "name": "BRDRC Pocket 4",
-    "before": 75,
+    "before": 74,
     "api": {
      "sale": "73.69",
      "app": "73.69",
@@ -1015,7 +963,7 @@
    {
     "id": "1005007477012085",
     "name": "3 Rod Tablet",
-    "before": 101,
+    "before": 102,
     "api": {
      "sale": "101.90",
      "app": "101.90",
@@ -1031,7 +979,7 @@
    {
     "id": "1005008908865943",
     "name": "Wireless Gaming Headset",
-    "before": 92,
+    "before": 90,
     "api": {
      "sale": "89.90",
      "app": "89.90",
@@ -1063,7 +1011,7 @@
    {
     "id": "1005008932977208",
     "name": "Adjustable Microphone Stand",
-    "before": 47,
+    "before": 46,
     "api": {
      "sale": "46.19",
      "app": "46.19",
@@ -1111,7 +1059,7 @@
    {
     "id": "1005007938007660",
     "name": "MAONO G1 NEO",
-    "before": 155,
+    "before": 151,
     "api": {
      "sale": "151.39",
      "app": "151.39",
@@ -1175,7 +1123,7 @@
    {
     "id": "1005007096854664",
     "name": "Zealsound RGB Recording",
-    "before": 147,
+    "before": 149,
     "api": {
      "sale": "148.90",
      "app": "148.90",
@@ -1223,7 +1171,7 @@
    {
     "id": "1005010109669246",
     "name": "Mouse Pads Gundam",
-    "before": 26,
+    "before": 25,
     "api": {
      "sale": "25.39",
      "app": "25.39",
@@ -1239,7 +1187,7 @@
    {
     "id": "1005011649524654",
     "name": "XIWBSY 4K Ultra",
-    "before": 990,
+    "before": 960,
     "api": {
      "sale": "960.24",
      "app": "960.24",
@@ -1255,7 +1203,7 @@
    {
     "id": "1005005466762416",
     "name": "SONICAKE Octaver Analog",
-    "before": 104,
+    "before": 103,
     "api": {
      "sale": "102.69",
      "app": "102.69",
@@ -1303,7 +1251,7 @@
    {
     "id": "1005012263114252",
     "name": "10-Level Reverb Sound",
-    "before": 50,
+    "before": 51,
     "api": {
      "sale": "51.19",
      "app": "51.19",
@@ -1335,7 +1283,7 @@
    {
     "id": "1005008589597733",
     "name": "XMSJ Laptop Stand",
-    "before": 139,
+    "before": 136,
     "api": {
      "sale": "136.39",
      "app": "136.39",
@@ -1399,7 +1347,7 @@
    {
     "id": "1005006994683790",
     "name": "Haomuren USB Microphone",
-    "before": 97,
+    "before": 95,
     "api": {
      "sale": "94.69",
      "app": "94.69",
@@ -1415,7 +1363,7 @@
    {
     "id": "1005012650225043",
     "name": "MAONO MH700 Studio",
-    "before": 121,
+    "before": 125,
     "api": {
      "sale": "124.90",
      "app": "124.90",
@@ -1447,7 +1395,7 @@
    {
     "id": "1005012014162013",
     "name": "Professional Grade 360°",
-    "before": 56,
+    "before": 55,
     "api": {
      "sale": "54.90",
      "app": "54.90",
@@ -1463,7 +1411,7 @@
    {
     "id": "1005005503855948",
     "name": "Oatsbasf Laptop Stand",
-    "before": 215,
+    "before": 211,
     "api": {
      "sale": "211.39",
      "app": "211.39",
@@ -1495,7 +1443,7 @@
    {
     "id": "1005011718070603",
     "name": "DMX512 Wireless Controller",
-    "before": 51,
+    "before": 50,
     "api": {
      "sale": "49.79",
      "app": "49.79",
@@ -1527,7 +1475,7 @@
    {
     "id": "1005010804345103",
     "name": "COMAN MT61 1.96M",
-    "before": 129,
+    "before": 126,
     "api": {
      "sale": "126.39",
      "app": "126.39",
@@ -1543,7 +1491,7 @@
    {
     "id": "1005006860959251",
     "name": "FIFINE RGB Gaming",
-    "before": 122,
+    "before": 120,
     "api": {
      "sale": "119.90",
      "app": "119.90",
@@ -1607,7 +1555,7 @@
    {
     "id": "1005012221694884",
     "name": "Cardioid Dynamic Microphone",
-    "before": 227,
+    "before": 233,
     "api": {
      "sale": "232.90",
      "app": "232.90",
@@ -1623,7 +1571,7 @@
    {
     "id": "1005010271862772",
     "name": "60 Inch/152cm Camera",
-    "before": 91,
+    "before": 90,
     "api": {
      "sale": "89.99",
      "app": "89.99",
@@ -1639,7 +1587,7 @@
    {
     "id": "1005013423838504",
     "name": "Carrying Case Backpack",
-    "before": 113,
+    "before": 111,
     "api": {
      "sale": "110.69",
      "app": "110.69",
@@ -1671,7 +1619,7 @@
    {
     "id": "1005009243074430",
     "name": "Red and Black",
-    "before": 28,
+    "before": 27,
     "api": {
      "sale": "27.19",
      "app": "27.19",
@@ -1687,7 +1635,7 @@
    {
     "id": "1005008144765816",
     "name": "Long Arm Stand",
-    "before": 120,
+    "before": 118,
     "api": {
      "sale": "117.90",
      "app": "117.90",
@@ -1703,7 +1651,7 @@
    {
     "id": "1005010248459259",
     "name": "MAONO PD200W Hybrid",
-    "before": 297,
+    "before": 294,
     "api": {
      "sale": "294.01",
      "app": "294.01",
@@ -1719,7 +1667,7 @@
    {
     "id": "1005007636243499",
     "name": "Portable Phonograph 33/45RPM",
-    "before": 169,
+    "before": 165,
     "api": {
      "sale": "164.69",
      "app": "164.69",
@@ -1751,7 +1699,7 @@
    {
     "id": "1005010266089511",
     "name": "Ourlife 4K30FPS Action",
-    "before": 104,
+    "before": 102,
     "api": {
      "sale": "102.39",
      "app": "102.39",
@@ -1831,7 +1779,7 @@
    {
     "id": "1005008988109354",
     "name": "ZSUS 2160*1440 14-inch",
-    "before": 378,
+    "before": 374,
     "api": {
      "sale": "373.99",
      "app": "373.99",
@@ -1847,7 +1795,7 @@
    {
     "id": "1005012906343714",
     "name": "Handheld Gimbal Sports",
-    "before": 112,
+    "before": 110,
     "api": {
      "sale": "109.90",
      "app": "109.90",
@@ -1911,7 +1859,7 @@
    {
     "id": "1005012203417964",
     "name": "QCY H3 ANC",
-    "before": 121,
+    "before": 118,
     "api": {
      "sale": "118.39",
      "app": "118.39",

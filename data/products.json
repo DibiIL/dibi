@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T10:17:23.465Z",
+ "updated": "2026-12-07T16:17:24.952Z",
  "niches": [
   {
    "id": "music",
@@ -426,7 +426,7 @@
    "added": "2026-10-06",
    "listPrice": 322,
    "commission": 7,
-   "missing": 1
+   "missing": 2
   },
   {
    "id": "1005007938035539",
@@ -474,7 +474,7 @@
    "added": "2026-10-06",
    "listPrice": 126,
    "commission": 7,
-   "missing": 193,
+   "missing": 194,
    "autoHidden": true
   },
   {
@@ -606,14 +606,14 @@
    "desc": "ממיר Art-Net ל-DMX בגוף אלומיניום — שולטים בתאורת במה מהמחשב דרך הרשת. מיועד למי שעובד עם תוכנת תאורה ופנסי DMX; זה לא קונטרולר לניגון.",
    "positive": 98,
    "sold": "400+ מכירות",
-   "price": 204,
+   "price": 198,
    "commission": 7,
    "freeShip": true,
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S487cf89fda36404b967ede9c992e6e50O.jpg",
    "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4mmm2y0CoHElbypT2MQpsdZYnlNe4rwNexEADKHWSvEWKT7OwbWsqoqsG977ZBKnN9s2wJyGQ3pm7aOaM9MUbWmXBE4TfRi9Tw6BdzihfJECxiyrKIJC7mfWOmN6hNkjrSwqI1giaSji7MV8gXQPTUTBiVMHALTCeZWSHKg2MKulYzvBFo9KXVbd0gTUzISfIFKwBNaLvgUTV7OQLlbxTxDcg6cVPblIKsiOhGPYesTugcRtr6f80pKtVsNehnBoiuAKxmyheSIb9Lw0p88B8Ttg28271XqpV6y9MxinKH0U4RV30117fb5lTk7LbeXGP4FmF5PmTvyFLOFSvQPWkEuxJLJ8hH1hVc0UMeOb04wMdSE6KpNxjCvtqVYRWVqRNKI6lhvJoB9UGOjFYoKdYghU3hLh7yNxZ1RUNCEBXc0asWbcXPIdcEXZqYFQkKB03XCtFUpq0xazkS9uqtyqugQcb6Q29QajdBQSWcaJefzFhlbmwCRZPWQA5cpmaqnS90yj9JAF0km53k6Xm5MaStaqV7yU5JSmvNPnQnve1w0TpR6OqcGqfIE3JcNrd0Sy5MFXKI6K1vtqfljGbKlvt4AxN6FGQ2fQ9AD1k9oOkY5hUVOxaO2Bv1k7MEwTygDqVdaESUgAJKen04IX0HvBqSR7nRmghEVZ5wOH5OdMAioxvvS4Y2d10kRDRgs8hKMhKM45MDwEYziGEW",
    "active": true,
    "added": "2026-11-04",
-   "listPrice": 450
+   "listPrice": 437
   },
   {
    "id": "1005006994824375",
@@ -1061,7 +1061,7 @@
    "active": false,
    "auto": true,
    "added": "2026-11-08",
-   "missing": 12,
+   "missing": 13,
    "autoHidden": true
   },
   {
@@ -1375,7 +1375,7 @@
    "active": false,
    "auto": true,
    "added": "2026-11-13",
-   "missing": 41,
+   "missing": 42,
    "autoHidden": true
   },
   {
