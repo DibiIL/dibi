@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T22:17:25.980Z",
+ "updated": "2026-12-08T03:43:58.597Z",
  "niches": [
   {
    "id": "music",
@@ -3079,6 +3079,78 @@
    "active": true,
    "auto": true,
    "added": "2026-12-07"
+  },
+  {
+   "id": "1005012267225424",
+   "name": "EKSA P100 Wired Studio Monitor Headphones Hi-Res",
+   "short": "EKSA P100 Wired",
+   "cat": "headphones",
+   "niches": [
+    "podcast"
+   ],
+   "tag": "אוזניות האזנה",
+   "icon": "🎧",
+   "badge": "✨ חדש באתר",
+   "desc": "אוזניות לפודקאסט ולעריכת סאונד — שומעים בדיוק מה מוקלט.",
+   "positive": 99,
+   "sold": "130+ מכירות",
+   "price": 71,
+   "listPrice": 174,
+   "commission": 7,
+   "freeShip": true,
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S4475b939bfdd43baafba0ec6f5bcfbf97.jpg",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3CnpokPx2I5xKOJ6jQ5HnLXpJ6vJyz3nJcB6aOLunpOaL8bfLjmbordt5Yrl9DuPcRJUASfDyD5Wyb0q5ynExJAnWTFoBSqXSB6rOJzMlXL58oTcW2Kb8vLaSOba2akrI1gGD8lO6Mu2rBRQ4uJMOGeNaRsedE1KXj6vXBxAVGKJos5Sc0gL6YFTuf6kS97I44L86kChDkmJAonKjtwA4mEiYjIKzUZByVnkBALb4YtHCnVQRdlQ6A2RsVItTwyQa7X52To6MeDzfXiRT5kFG75iyNrZFJChm9BGUJxYA0Ev2sBDXFjjmTnODhwX0vmix7PHstvtiZnxOqv82eKAfLemTqnFK5LXNT3ZTW2xMa5qLNTZD2ZQyYcMqpUGcJTKySabbxbomUfGC9r7rwmasXu5FYuUgaEOS04VU29EhEE63RVAIbRA4f8hj5iiYqbYrMLr2KGU7lN1leIs0OVxR77z1fqjTWr5Y234QRZs5rAeIngFgkYTxcR2O7BKv40X1rrQEhPxoO4L22vLKFJoOGou26icYJxry7UPu1RYrAgrcdI99wXNoobC1MnDZiIroXJRWv2u29nwRQKh6SV3zYW02CseW0CenyLBRRpjE8XJcK3dEpVWh5nu64Vb8QUfSwh0Xz17TP2E036ywhuJtqiAgJEGNfSyuh6wxdTNvjUGRBLW6Nf8tbGdd5KxL6q4sIHHtwoJh9hRtLp",
+   "active": true,
+   "auto": true,
+   "added": "2026-12-08"
+  },
+  {
+   "id": "1005006996686517",
+   "name": "Saxofone Wireless Microphone Mic Saxophone Transmitter",
+   "short": "Saxofone Wireless Microphone",
+   "cat": "wireless-mic",
+   "niches": [
+    "creators"
+   ],
+   "tag": "מיקרופון אלחוטי",
+   "icon": "📡",
+   "badge": "✨ חדש באתר",
+   "desc": "מיקרופון אלחוטי לצילום בטלפון ובמצלמה — סאונד נקי לסרטונים, ראיונות ולייבים.",
+   "positive": 98,
+   "sold": "390+ מכירות",
+   "price": 88,
+   "listPrice": 197,
+   "commission": 7,
+   "freeShip": true,
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Seb9ff21f75f54b45a00b698da14ad5e7R.jpg",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3Cmy5ToU7XWsmH7NuFXRpQSHdnbInmLubhAEVB4N8CrUupshLytXqGwIC90rmyKSNjpGyimcca555u1TRQ7tn8qJYAgTjsOKvFQwL2wPR3NnjZLqi6EyAhDw0FmnjVv2RVZm3HRQAtUu5q7wFZYDuGSiipTxJuKmM1SzTGD7Do5gTSL8ytspH9US0YaL7IQUO2BKBcPD5fxiU5U2jUYCYFJTuJxcwyUkrnn1RL4gVDXlNEtcZ6hBZ80kSQxYPeon0NYKFagbbM2xxvZ3veeIyKY2e4ER4xVT2a89uGHm9pAc8xJHHmsGv183smyvfjMRmEgd4yyTTuXhIJJTbL3KlkClgjcJ0xxugCo0fvbml7Kl9YqP9XhmrlrAwlMPHTRExUfgXAU4p3BTt1KxzkvtIg4i3RiGd0dPX3ZgCGzpe3qplNKJiPyf309z0CegSrK8IIIw75CjNa1psZkK0KI2QznwRZMUs1zlaln2lpczls0cdM33TML56DYmzYcDgTZAUqcvRlDtxDGfBus6SzL89WXyZxUqJpM4NAJz8LGE9zB22lL5na066eQjmWHJSA9VjIHSk0oUV5eWBrgfmPOMnpyQEeinrvmLFvUFK0k6bOPHO73Xy6TM29lHFgUtfAOKE2XZOoFgRdEPoUEIfY81Ms80kkEhjp1HwtmEDiNfR16gtltnEVeb8VXQvlP9vCoCMuz8yP8qZKlrycS",
+   "active": true,
+   "auto": true,
+   "added": "2026-12-08"
+  },
+  {
+   "id": "1005008534907844",
+   "name": "MAONO Wave T5 Wireless Lavalier Lapel Microphone",
+   "short": "MAONO Wave T5",
+   "cat": "mic",
+   "niches": [
+    "creators"
+   ],
+   "tag": "מיקרופון למצלמה",
+   "icon": "🎙️",
+   "badge": "✨ חדש באתר",
+   "desc": "מיקרופון שמתחבר למצלמה או לטלפון — קול ברור יותר בכל צילום. כולל: סינון רעשים.",
+   "positive": 97,
+   "sold": "310+ מכירות",
+   "price": 237,
+   "listPrice": 398,
+   "commission": 8.5,
+   "freeShip": true,
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Se26796e6285549caa4da4e0103fe5defH.jpg",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3C4E5iFIsaIyMhx2SzHceN5xZnDEutNimUKt9cGhzmO0sWVSNS1jN7F4x3mnQT0DW3rTKtbVDU0XrgJ0SjgnWXfd05m5rRWEn5HBtAbWbJk5J3QjoqxDsH0ahMaaoz699S4GEDdmVJzPCgjqbqIdzTkTXgc8LM7TfgxSeObBD6ZweO2cfDNxUPADrqkR35qAL1phiCKP6vU6U6NzYauKMchnI3HFplFxFjd900ei4kdFBoHe3PGbATSlZOcxrbHdgc7uO5x9VyNsZR0CDqgcqYzYk1scxrLjYIOxDAIuwfoXCKpa42Ya1TfsI00bsL6T62X7A5IQULXG8n2qW3i9ilshz0v02Lw1lG08vJDp0RYh8fvbcYruOF3AgEsHLpHFZdREIg8ZJZh0Oh2JHl8VxPciLbDpm2Cq4uxFnf3XLx3bayXxHvu8bABHSQOnLu0eYkXz4O4dI0KX5dGc7Bpl7TvmcHuy9EPiWJROdj16whHOUsWbWOthFldgf4WrCCg0L8SXT3rZpASUQ3XGrJLBi7O5akxGGrahaaA8mthEEzeAEfkKVKhZKJW3PGwmal0CcKbZWFzG43dDrgcx5cDu2QgrTIhimXuMHGBID8t0qGKUBz1QYWjSdpU7uAsQ5HvMb9xDYvN3hcS1kn0arkqRlWUPX8JLXDqIzL6qDyO1wHF7CkxOtL1REYoIngKSBTwfruk1gATKRslC61v",
+   "active": true,
+   "auto": true,
+   "added": "2026-12-08"
   }
  ]
 }

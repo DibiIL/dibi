@@ -2009,32 +2009,32 @@
   "pending": 51
  },
  "publish": {
-  "at": "2026-12-07T03:44:03.393Z",
+  "at": "2026-12-08T03:43:58.602Z",
   "ok": true,
   "added": [
    {
-    "id": "1005012203417964",
-    "name": "QCY H3 ANC Wireless Headphones 43dB Hybrid Active",
-    "niche": "gaming",
-    "cat": "gaming-headset",
-    "price": 121,
+    "id": "1005012267225424",
+    "name": "EKSA P100 Wired Studio Monitor Headphones Hi-Res",
+    "niche": "podcast",
+    "cat": "headphones",
+    "price": 71,
     "commission": 7
    },
    {
-    "id": "1005010302846967",
-    "name": "Freewell 3 Pack Magnetic Filters ND",
+    "id": "1005006996686517",
+    "name": "Saxofone Wireless Microphone Mic Saxophone Transmitter",
     "niche": "creators",
-    "cat": "lens",
-    "price": 95,
-    "commission": 8
+    "cat": "wireless-mic",
+    "price": 88,
+    "commission": 7
    },
    {
-    "id": "1005004255823660",
-    "name": "Ulanzi VL119 Handheld RGB Colorful Stick Light",
+    "id": "1005008534907844",
+    "name": "MAONO Wave T5 Wireless Lavalier Lapel Microphone",
     "niche": "creators",
-    "cat": "lighting",
-    "price": 75,
-    "commission": 7
+    "cat": "mic",
+    "price": 237,
+    "commission": 8.5
    }
   ]
  },
