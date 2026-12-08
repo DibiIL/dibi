@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T16:17:43.823Z",
+ "updated": "2026-12-08T22:17:49.062Z",
  "niches": [
   {
    "id": "music",
@@ -426,7 +426,7 @@
    "added": "2026-10-06",
    "listPrice": 322,
    "commission": 7,
-   "missing": 6,
+   "missing": 7,
    "autoHidden": true
   },
   {
@@ -475,7 +475,7 @@
    "added": "2026-10-06",
    "listPrice": 126,
    "commission": 7,
-   "missing": 198,
+   "missing": 199,
    "autoHidden": true
   },
   {
@@ -1149,8 +1149,8 @@
    "desc": "מצלמה קטנה לוולוגים, טיולים וספורט — מצלמים מכל מקום.",
    "positive": 98,
    "sold": "540+ מכירות",
-   "price": 114,
-   "listPrice": 247,
+   "price": 111,
+   "listPrice": 240,
    "commission": 7,
    "freeShip": true,
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S8fb76117bf9a44458ea3e313f3b035390.jpg",
@@ -1374,7 +1374,7 @@
    "active": false,
    "auto": true,
    "added": "2026-11-13",
-   "missing": 46,
+   "missing": 47,
    "autoHidden": true
   },
   {
@@ -2191,7 +2191,7 @@
    "active": false,
    "auto": true,
    "added": "2026-11-24",
-   "missing": 3,
+   "missing": 4,
    "autoHidden": true
   },
   {
@@ -2238,10 +2238,11 @@
    "freeShip": true,
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sd12e61527d76485d8253c324fbc22f48F.jpg",
    "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3Cnax0Z2inOKFSBI7E03XVO36s7qdd76u24Bq1dmEJBdgO1EmIajMkK0ZeglysWnGvCHiXEiJxY4HMxVrIXarewBkFtT76GRGLw5zKnOHqwvzD6Dmt4PeYAYvnM3hmOeL5cQ7Br8XZJlZpT0a9ToQmqsGsq0qU3ccIv3M7OnX5v95YPuWbZc2khfUOxUCdczO7wiQYstoZJgE5QJGrE7mWOqv3UowjS1wgvMdMM3HZUkobK4u21paRWrT30jRJnoN22X983tyFZLQUxTFPNKaB1dem3vlPul5pUd1LdyeCLYFEWIFluOKeLaImlvNuYFASWdMOg6ZBJRMUuXil3fkoKlt53giQU3QoQA4XdsuwW6opvZ7KYAjKIDRZwW5ld5Kq0uJHODTpEHx7M7vrpaoUg9U1ndFruPzFkqLv9H4hGHoTj3XpvZSpG0NoFvy4XONzgc4xJpy9G96vGcZauzzSXm7FJfz7IOX07QmCBJdXhBOdsNleVEHwMv1GNanf6zo2IhJUmqqv5UG0sdQ3DmDxrppZ0kAMbMha0ALrVUSbCky6QE9QBK1i24Tf23H64fSvBCAC8fS4IATWBVMu3WpM7cMNPOxbYHq5z3NJbIJ7eG1cHwwdRjhEU2JZcF7wejw8GBR0yWhSgYsWxHBHq6p0OvMb7rUHH8WCIObDeviYsl7CxMuPSR3R9oG3UKzYjHCWhHgW4e2Mf1ztu",
-   "active": true,
+   "active": false,
    "auto": true,
    "added": "2026-11-25",
-   "missing": 2
+   "missing": 3,
+   "autoHidden": true
   },
   {
    "id": "1005006994683790",
@@ -2832,8 +2833,8 @@
    "desc": "מצלמה קטנה לוולוגים, טיולים וספורט — מצלמים מכל מקום. כולל: רזולוציית 4K, עמיד במים, הצמדה מגנטית.",
    "positive": 98,
    "sold": "400+ מכירות",
-   "price": 104,
-   "listPrice": 233,
+   "price": 101,
+   "listPrice": 227,
    "commission": 7,
    "freeShip": true,
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S9918e24d15e24ebb988397c2c1a279be0.png",
