@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T04:17:35.930Z",
+ "updated": "2026-12-08T10:17:28.789Z",
  "niches": [
   {
    "id": "music",
@@ -369,13 +369,13 @@
    "desc": "מיקסר שמע מקצועי עם תאורת RGB, שלושה מצבי EQ, Preamp XLR מובנה ומשנה קול דיגיטלי. Plug & Play — מושלם לגיימינג, סטרימינג ופודקאסט.",
    "rating": 4.8,
    "sold": "600+ מכירות",
-   "price": 204,
+   "price": 203,
    "freeShip": true,
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sb9c86177ffd64cd9968800192ed6299du.jpg",
    "link": "https://s.click.aliexpress.com/e/_c45rBg2t",
    "active": true,
    "added": "2026-10-06",
-   "listPrice": 348,
+   "listPrice": 347,
    "commission": 8
   },
   {
@@ -426,7 +426,7 @@
    "added": "2026-10-06",
    "listPrice": 322,
    "commission": 7,
-   "missing": 4,
+   "missing": 5,
    "autoHidden": true
   },
   {
@@ -475,7 +475,7 @@
    "added": "2026-10-06",
    "listPrice": 126,
    "commission": 7,
-   "missing": 196,
+   "missing": 197,
    "autoHidden": true
   },
   {
@@ -1053,17 +1053,15 @@
    "desc": "ציוד לעריכה ולשידור — עבודה מהירה ונוחה יותר על וידאו, סאונד ותמונות. כולל: חיבור USB-C, הצמדה מגנטית.",
    "positive": 98,
    "sold": "1,100+ מכירות",
-   "price": 94,
-   "listPrice": 188,
+   "price": 98,
+   "listPrice": 197,
    "commission": 7,
    "freeShip": true,
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S2b68f699abf74d439cb9dcfd930975292.png",
    "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3C23UgYwuTePTIAinkE6p0RGxvBiB8EBoydBeMMZEugstf66G8aqrBKL3eIlgxxRNI5emzvdTV1ycdQAbc5I8hejVO8kXJuUtsPPnqAQv7DLtYXCUIwD5ohuPobrN6BpmDokVLLkMSpLsAZ7K5hGMXUjSeaJWHsHh46a4CXusI23kqDCPzAeMGcG9mxjrtIA7pSPn7iMsJd2LGUCPG2NYW239F2C7CSmswnlHwlb5zXorClpb9zkIWizZhpRiEBDsMQqBLCsZEmt6m6Yd1q0opXYtnxGrrIY4hK2cUFvZEOxSwcBb0Xbkwc1zxU68g8kMoI4dgfLsazIgGuZotJfrxq2aFxqXfPR7CKsvkjEH2IqbZZ2MBbvF1bs8Kj7alF4xTBjg2fTFTyGFGwVKEePOJnoc3rB6hqrJsqRmx86NVEfWlxk4hbr6FOFwG74744D1IsoVJbQjX5rbnix5pysovjaE8AZXCiDUOg0Bv68FqrtemwxpAZppSkU2LbSzhxBP5ArFO13JJWtSz7cmw7kCqBDH08Vh0Fc0f2Fy4ISOM5wruSkirXUGRKe2BbDSmU4b8ywDrPlUo0nRFNPFaH8JB1drPV7Bgw5lQjthmTyYJ7lBFj0aqhvy0UTBqv6p1cVQGT6Nx5ejF6KX8tRql5xBIRg52Xzbciy7PDwgCBONn8C5IMjejTJr0SZERPrCf2ZeDdmNI5IiBoZDXG",
-   "active": false,
+   "active": true,
    "auto": true,
-   "added": "2026-11-08",
-   "missing": 15,
-   "autoHidden": true
+   "added": "2026-11-08"
   },
   {
    "id": "1005007539994621",
@@ -1376,7 +1374,7 @@
    "active": false,
    "auto": true,
    "added": "2026-11-13",
-   "missing": 44,
+   "missing": 45,
    "autoHidden": true
   },
   {
@@ -2193,7 +2191,7 @@
    "active": true,
    "auto": true,
    "added": "2026-11-24",
-   "missing": 1
+   "missing": 2
   },
   {
    "id": "1005012724267220",
@@ -2209,7 +2207,7 @@
    "desc": "אביזר לגיטריסטים — לתרגול, להופעות ולהקלטה בבית.",
    "positive": 95,
    "sold": "820+ מכירות",
-   "price": 130,
+   "price": 132,
    "listPrice": 188,
    "commission": 7,
    "freeShip": true,
@@ -2241,7 +2239,8 @@
    "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3Cnax0Z2inOKFSBI7E03XVO36s7qdd76u24Bq1dmEJBdgO1EmIajMkK0ZeglysWnGvCHiXEiJxY4HMxVrIXarewBkFtT76GRGLw5zKnOHqwvzD6Dmt4PeYAYvnM3hmOeL5cQ7Br8XZJlZpT0a9ToQmqsGsq0qU3ccIv3M7OnX5v95YPuWbZc2khfUOxUCdczO7wiQYstoZJgE5QJGrE7mWOqv3UowjS1wgvMdMM3HZUkobK4u21paRWrT30jRJnoN22X983tyFZLQUxTFPNKaB1dem3vlPul5pUd1LdyeCLYFEWIFluOKeLaImlvNuYFASWdMOg6ZBJRMUuXil3fkoKlt53giQU3QoQA4XdsuwW6opvZ7KYAjKIDRZwW5ld5Kq0uJHODTpEHx7M7vrpaoUg9U1ndFruPzFkqLv9H4hGHoTj3XpvZSpG0NoFvy4XONzgc4xJpy9G96vGcZauzzSXm7FJfz7IOX07QmCBJdXhBOdsNleVEHwMv1GNanf6zo2IhJUmqqv5UG0sdQ3DmDxrppZ0kAMbMha0ALrVUSbCky6QE9QBK1i24Tf23H64fSvBCAC8fS4IATWBVMu3WpM7cMNPOxbYHq5z3NJbIJ7eG1cHwwdRjhEU2JZcF7wejw8GBR0yWhSgYsWxHBHq6p0OvMb7rUHH8WCIObDeviYsl7CxMuPSR3R9oG3UKzYjHCWhHgW4e2Mf1ztu",
    "active": true,
    "auto": true,
-   "added": "2026-11-25"
+   "added": "2026-11-25",
+   "missing": 1
   },
   {
    "id": "1005006994683790",
@@ -2552,7 +2551,7 @@
    "active": true,
    "auto": true,
    "added": "2026-11-29",
-   "listPrice": 31
+   "listPrice": 30
   },
   {
    "id": "1005012221694884",
