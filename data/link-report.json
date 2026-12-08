@@ -1,11 +1,11 @@
 {
- "at": "2026-12-07T22:18:54.936Z",
+ "at": "2026-12-08T22:19:22.248Z",
  "summary": {
-  "total": 116,
-  "linkOk": 116,
+  "total": 118,
+  "linkOk": 118,
   "linkProblem": [],
   "noCommission": [],
-  "regularBelowShown": 19
+  "regularBelowShown": 20
  },
  "items": [
   {
@@ -619,6 +619,25 @@
   {
    "id": "1005009695617845",
    "name": "MCHOSE X9 Tri-Mode",
+   "link": {
+    "ok": true,
+    "reachesProduct": true,
+    "status": 302,
+    "hops": 1,
+    "finalHost": "www.aliexpress.com",
+    "error": null
+   },
+   "commission": {
+    "regular": 7,
+    "hot": 0,
+    "market": null
+   },
+   "shownOnSite": 7,
+   "inApi": true
+  },
+  {
+   "id": "1005009874196617",
+   "name": "Lenovo Original Stylus",
    "link": {
     "ok": true,
     "reachesProduct": true,
@@ -1491,46 +1510,8 @@
    "inApi": true
   },
   {
-   "id": "1005010155257708",
-   "name": "Hipacool Metal Car",
-   "link": {
-    "ok": true,
-    "reachesProduct": true,
-    "status": 302,
-    "hops": 1,
-    "finalHost": "www.aliexpress.com",
-    "error": null
-   },
-   "commission": {
-    "regular": 9,
-    "hot": 0,
-    "market": null
-   },
-   "shownOnSite": 9,
-   "inApi": true
-  },
-  {
    "id": "1005012724267220",
    "name": "LIVTRA NANOCORE Multi-Function",
-   "link": {
-    "ok": true,
-    "reachesProduct": true,
-    "status": 302,
-    "hops": 1,
-    "finalHost": "www.aliexpress.com",
-    "error": null
-   },
-   "commission": {
-    "regular": 7,
-    "hot": 0,
-    "market": null
-   },
-   "shownOnSite": 7,
-   "inApi": true
-  },
-  {
-   "id": "1005007805449941",
-   "name": "Acinaci Wireless Gaming",
    "link": {
     "ok": true,
     "reachesProduct": true,
@@ -2210,6 +2191,63 @@
     "market": null
    },
    "shownOnSite": 7,
+   "inApi": true
+  },
+  {
+   "id": "1005012267225424",
+   "name": "EKSA P100 Wired",
+   "link": {
+    "ok": true,
+    "reachesProduct": true,
+    "status": 302,
+    "hops": 1,
+    "finalHost": "www.aliexpress.com",
+    "error": null
+   },
+   "commission": {
+    "regular": 7,
+    "hot": 0,
+    "market": null
+   },
+   "shownOnSite": 7,
+   "inApi": true
+  },
+  {
+   "id": "1005006996686517",
+   "name": "Saxofone Wireless Microphone",
+   "link": {
+    "ok": true,
+    "reachesProduct": true,
+    "status": 302,
+    "hops": 1,
+    "finalHost": "www.aliexpress.com",
+    "error": null
+   },
+   "commission": {
+    "regular": 7,
+    "hot": 0,
+    "market": null
+   },
+   "shownOnSite": 7,
+   "inApi": true
+  },
+  {
+   "id": "1005008534907844",
+   "name": "MAONO Wave T5",
+   "link": {
+    "ok": true,
+    "reachesProduct": true,
+    "status": 302,
+    "hops": 1,
+    "finalHost": "www.aliexpress.com",
+    "error": null
+   },
+   "commission": {
+    "regular": 7,
+    "hot": 8.5,
+    "market": null
+   },
+   "shownOnSite": 8.5,
    "inApi": true
   }
  ]
