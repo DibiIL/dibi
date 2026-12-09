@@ -2055,32 +2055,32 @@
   "pending": 48
  },
  "publish": {
-  "at": "2026-12-08T03:43:58.602Z",
+  "at": "2026-12-09T03:44:04.435Z",
   "ok": true,
   "added": [
    {
-    "id": "1005012267225424",
-    "name": "EKSA P100 Wired Studio Monitor Headphones Hi-Res",
-    "niche": "podcast",
-    "cat": "headphones",
-    "price": 71,
+    "id": "1005008238888409",
+    "name": "UGREEN 2K 4K Web cam",
+    "niche": "creators",
+    "cat": "camera",
+    "price": 94,
     "commission": 7
    },
    {
-    "id": "1005006996686517",
-    "name": "Saxofone Wireless Microphone Mic Saxophone Transmitter",
+    "id": "1005010759652054",
+    "name": "Ronkoen Magnetic ND/CPL Filter Set",
     "niche": "creators",
-    "cat": "wireless-mic",
-    "price": 88,
+    "cat": "lens",
+    "price": 22,
     "commission": 7
    },
    {
-    "id": "1005008534907844",
-    "name": "MAONO Wave T5 Wireless Lavalier Lapel Microphone",
+    "id": "1005013029774341",
+    "name": "4K Handheld Pocket Action Camera",
     "niche": "creators",
-    "cat": "mic",
-    "price": 237,
-    "commission": 8.5
+    "cat": "action-cam",
+    "price": 115,
+    "commission": 7
    }
   ]
  },

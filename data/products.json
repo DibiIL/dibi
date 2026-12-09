@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T22:17:49.062Z",
+ "updated": "2026-12-09T03:44:04.430Z",
  "niches": [
   {
    "id": "music",
@@ -3153,6 +3153,77 @@
    "active": true,
    "auto": true,
    "added": "2026-12-08"
+  },
+  {
+   "id": "1005008238888409",
+   "name": "UGREEN 2K 4K Web cam",
+   "short": "UGREEN 2K 4K",
+   "cat": "camera",
+   "niches": [
+    "creators"
+   ],
+   "tag": "מצלמת רשת",
+   "icon": "📷",
+   "badge": "✨ חדש באתר",
+   "desc": "מצלמת רשת לשידורים, לשיחות וידאו ולהקלטה מול המחשב. כולל: רזולוציית 4K.",
+   "positive": 99,
+   "sold": "290+ מכירות",
+   "price": 94,
+   "listPrice": 147,
+   "commission": 7,
+   "freeShip": true,
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sa552457f9cf442e9bdebd09ae12eef456.jpg",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3C2TB8AbNkvszrPEZgTbdErGV7t7Kqj1wAmj8mdzEwR8gxIa4RjBofGGZXczbH9LbK1u3eIGV1Ik0JmxcF8PtSaYGhaJP0d7sZMmHZHf4ARonDi9Q8tH3FyqFrHR6cKHCF79RjurWmBAazU0YqFVCyX7qv8jxgjK0d4sI4GpJxZgS3gpksXC8a0WSU6xN4B33txcCESd4R3tAoGlquOQZPk5EjKwEpvakkFcHG1r8fyycjs4oyNiCX5cEkJyc2AjbG8PF8bmFBwdhEREm4hHKzcTSeG9XFRFNeOj7XUJOq1QMe8iSDSJqmXsgvlATLp0EIOptNN3mUQ095a7MP8DYNy4W4gpSskyqY01afMYoPgsIDUulZlXPYKggskJ9eYPhP1Xbb6hM6ukElvx75pKk65N1RTWxn766A7KKE6utMfe6pEp105ndMtkyNHnn9eDP4JSAXJU4s4YTlNuC4xWsJjparjLANd7nlytJmotNCA2gEdjL6A5VTrzoaeo2VHDyINoG4hdLt4Rsd2rSpn0Nd3nRHmslOe0kwLuVgDZhtsMlBGdIJcxC3d8Zobgr9ZCF7UmU3Pz9dPOk0pdJgrAP5qZihkHTwVnYGm4V1UbReEtyr2mSU9wLzjvStvvTBwZqdDyaSyJBL65gGuJ5SAJgBcIll757iqHMV3xYrULmkSUk1zBl6o1DeFseAh7ihpsIKUvGLIXSNlp4th",
+   "active": true,
+   "auto": true,
+   "added": "2026-12-09"
+  },
+  {
+   "id": "1005010759652054",
+   "name": "Ronkoen Magnetic ND/CPL Filter Set",
+   "short": "Ronkoen Magnetic ND/CPL",
+   "cat": "lens",
+   "niches": [
+    "creators"
+   ],
+   "tag": "עדשה / פילטר",
+   "icon": "🔭",
+   "badge": "✨ חדש באתר",
+   "desc": "עדשה או פילטר לטלפון ולמצלמה — זווית רחבה, מאקרו ומראה קולנועי. כולל: הצמדה מגנטית.",
+   "positive": 98,
+   "sold": "520+ מכירות",
+   "price": 22,
+   "listPrice": 43,
+   "commission": 7,
+   "freeShip": true,
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S6d05f8eabe684c2fb5e5e201f4618538y.jpg",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3CnlwheR1LEizkXX0FBt6yldYc14o3dtkxQaMacvCDWISyGN1QuwJ4fRjko2rEXPBLe4VG9WChvRpswunQJx4F6D1e8EDLAqnYEg3ribTrm5IC0NqXcYC1aFljChER030BLceHPv6QndqfruPa6y2d6z9o89bs8GHHeMyqQb2rh39RcIFGl6ZZNNnlbYJvb5oPOo5pQs1NFL6RKjjlFICqn5hWrBoWQI3clG7Z9Vqa6yxfDbNUDuyUhcWf5jpK5Lghc0OFVKeYPIJHUMoJYECLt8xcttraageqs6QxUrexIDMKJXNRyT626ob4CZmNwxLVNqpb8BEoWA7YU2wAR7EsnOVrZk3tvBLox9sZVjxMHZxa3WfYd3TLiebqZ6oQ5yKuWR47ZNTqB2hmbJY42H5FWLGB1xUswAFV7YM1a0TdZfqzZgpRe61yeOff0W7gPlFup6sQk2kRl8XYJlVweqmJ6IEmViTrwZdQqoW8SFkNYeOdcY6Rnp5KvO7KjPKB6Rt5TPIj6lTLpim1qPBUd9KYfOGgyO58LpOuWENd5rJRxDdNSUQho72sRUkuRVDeorgbr93vudvhkcsPvRZtRWPsee0LHbNHnccPXAyrEZIkafpUNYBwX5PMPCjeU0G3Fm1rpHttApEbI3JPYTCJRcbCdWN6EWHs6azMbbco6I00j9qv7ZcUwxfWuNfDaMjkSY74hry0EYx61KWYf",
+   "active": true,
+   "auto": true,
+   "added": "2026-12-09"
+  },
+  {
+   "id": "1005013029774341",
+   "name": "4K Handheld Pocket Action Camera",
+   "short": "4K Handheld Pocket",
+   "cat": "action-cam",
+   "niches": [
+    "creators"
+   ],
+   "tag": "מצלמת אקשן",
+   "icon": "🎥",
+   "badge": "✨ חדש באתר",
+   "desc": "מצלמה קטנה לוולוגים, טיולים וספורט — מצלמים מכל מקום. כולל: רזולוציית 4K, ייצוב תמונה.",
+   "positive": 97,
+   "sold": "430+ מכירות",
+   "price": 115,
+   "commission": 7,
+   "freeShip": true,
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sa1338373b4db4f94a02a584401f49447g.jpg",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3C4ORgXBo9bdeZOQilsZr9beYbtJ9D9E2HGcLL91P43U8PZWIXNaRHM8Tc6SgAiCWUFjgaq6B6m3MoQqZKQcpSEuwWTvQm3orEgvmtAatHaHFlWiLwlNB9KGrP0dy3Out1MSyP8J3ZKSHGYmoYblJkyIVSmQhA1805WZwPwkgX6k9akGTKwrBLeXpsbH7wKfiwWA5N5Dnhhx6P9I6blidOSdgFRivePlLLD76oMMpcq37szwiwn17oR2n8eyuTHoMLIurJD7q4XMPU9fWGe9Y14Kd6zHX8zwbWWIrOVvQtC3HR2XivlrQjeuAKWU11lrFD6XOKtb9ZOmfcRrDKD0FrmOa4ASoGhHteSJrpk5vgmyI6hUhSOk2UHKCHk14rJdcGXE3ICAhDZIZUnuX1GBTArVsh7Ke68bypWBcHFerghTF4twWXwhVDfClAoi1FVeKdVEuw4mbnX5iLRDpJ3WrV68oNi99ux0qIHGcpTBDOFdL6mxivpgrI3ZWPIsd6W6Ny5jgN5WfNJuwfajSTHqDQR2OcYk5fOqvnma4hPTnWPHhKQ4mWsx5S8i4IH4u8ysJfPsUr0rcW523eSZeGYqcXp29CuIBVUiJWP1Sln6AhIwcEtDYXiijhOXO2p9BrmDhkIaWNyxitAZ5WGa7qyGwe6pHl3LrocHWZOL8BZQ3cRiWiwnh7h7cmTZ8mrqf8QYvEL40edak3Arlpq",
+   "active": true,
+   "auto": true,
+   "added": "2026-12-09"
   }
  ]
 }
