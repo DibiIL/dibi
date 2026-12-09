@@ -1,13 +1,13 @@
 {
  "prices": {
-  "at": "2026-12-09T16:17:33.116Z",
+  "at": "2026-12-09T22:17:34.510Z",
   "ok": true,
   "checked": 126,
   "returned": 121,
   "changes": [
-   "FIFINE Recording XLR: ₪186 → ₪180",
-   "FIFINE RGB Gaming: ₪124 → ₪122",
-   "4K Handheld Pocket: ₪114 → ₪113"
+   "BOYA Mini 2: ₪95 → ₪92",
+   "Ourlife 4K Action: ₪217 → ₪210",
+   "HD Printing Mouse: ₪30 → ₪31"
   ],
   "items": [
    {
@@ -142,7 +142,7 @@
     "id": "1005006966378311",
     "name": "Oneodio Pro 50",
     "before": 148,
-    "missing": 10,
+    "missing": 11,
     "after": 148,
     "listPrice": 322,
     "siteImage": "https://ae-pic-a1.aliexpress-media.com/kf/Sf650824503484ea7b761be6ab3a7f244M.jpg",
@@ -168,7 +168,7 @@
     "id": "1005008719757425",
     "name": "V8S Sound Card",
     "before": 63,
-    "missing": 202,
+    "missing": 203,
     "after": 63,
     "listPrice": 126,
     "siteImage": "https://ae-pic-a1.aliexpress-media.com/kf/Sdc4f469239b84743be1cd7fa0b76a808A.jpg",
@@ -451,14 +451,14 @@
     "name": "BOYA Mini 2",
     "before": 95,
     "api": {
-     "sale": "94.69",
-     "app": "94.69",
-     "original": "205.84",
+     "sale": "91.90",
+     "app": "91.90",
+     "original": "199.78",
      "currency": "ILS"
     },
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/S05d66e7de82b491f8d9d90d5c3c4b62cl.jpg",
-    "after": 95,
-    "listPrice": 206,
+    "after": 92,
+    "listPrice": 200,
     "siteImage": "https://ae-pic-a1.aliexpress-media.com/kf/S565664042b8e4e6fab739b87509e3459s.jpg",
     "active": true
    },
@@ -770,7 +770,7 @@
     "id": "1005004110574958",
     "name": "HIFIMAN Edition XS",
     "before": 620,
-    "missing": 50,
+    "missing": 51,
     "after": 620,
     "listPrice": 2869,
     "siteImage": "https://ae-pic-a1.aliexpress-media.com/kf/S02ccee5607da49b7a983a8803398565d4.jpg",
@@ -909,14 +909,14 @@
     "name": "Ourlife 4K Action",
     "before": 217,
     "api": {
-     "sale": "216.69",
-     "app": "216.69",
-     "original": "433.38",
+     "sale": "210.39",
+     "app": "210.39",
+     "original": "420.78",
      "currency": "ILS"
     },
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/S4e4f33d5e9ed47b39e76134bd6823063U.jpg",
-    "after": 217,
-    "listPrice": 433,
+    "after": 210,
+    "listPrice": 421,
     "siteImage": "https://ae-pic-a1.aliexpress-media.com/kf/S4e4f33d5e9ed47b39e76134bd6823063U.jpg",
     "active": true
    },
@@ -1115,7 +1115,7 @@
    {
     "id": "1005007635109339",
     "name": "FIFINE Recording XLR",
-    "before": 186,
+    "before": 180,
     "api": {
      "sale": "180.39",
      "app": "180.39",
@@ -1308,7 +1308,7 @@
     "id": "1005010155257708",
     "name": "Hipacool Metal Car",
     "before": 95,
-    "missing": 7,
+    "missing": 8,
     "after": 95,
     "listPrice": 212,
     "siteImage": "https://ae-pic-a1.aliexpress-media.com/kf/S6632939a79324a8db424bdce5369a0f9U.jpg",
@@ -1334,7 +1334,7 @@
     "id": "1005007805449941",
     "name": "Acinaci Wireless Gaming",
     "before": 79,
-    "missing": 6,
+    "missing": 7,
     "after": 79,
     "listPrice": 176,
     "siteImage": "https://ae-pic-a1.aliexpress-media.com/kf/Sd12e61527d76485d8253c324fbc22f48F.jpg",
@@ -1377,14 +1377,14 @@
     "name": "HD Printing Mouse",
     "before": 30,
     "api": {
-     "sale": "29.99",
-     "app": "29.99",
-     "original": "31.69",
+     "sale": "30.79",
+     "app": "30.79",
+     "original": "31.72",
      "currency": "ILS"
     },
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sad01bd06b9764642b47d52306e79c250O.jpg",
-    "after": 30,
-    "listPrice": 32,
+    "after": 31,
+    "listPrice": null,
     "siteImage": "https://ae-pic-a1.aliexpress-media.com/kf/Sad01bd06b9764642b47d52306e79c250O.jpg",
     "active": true
    },
@@ -1487,7 +1487,7 @@
    {
     "id": "1005006860959251",
     "name": "FIFINE RGB Gaming",
-    "before": 124,
+    "before": 122,
     "api": {
      "sale": "122.39",
      "app": "122.39",
@@ -1983,7 +1983,7 @@
    {
     "id": "1005013029774341",
     "name": "4K Handheld Pocket",
-    "before": 114,
+    "before": 113,
     "api": {
      "sale": "112.62",
      "app": "112.62",

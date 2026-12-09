@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T16:17:33.110Z",
+ "updated": "2026-12-09T22:17:34.506Z",
  "niches": [
   {
    "id": "music",
@@ -426,7 +426,7 @@
    "added": "2026-10-06",
    "listPrice": 322,
    "commission": 7,
-   "missing": 10,
+   "missing": 11,
    "autoHidden": true
   },
   {
@@ -475,7 +475,7 @@
    "added": "2026-10-06",
    "listPrice": 126,
    "commission": 7,
-   "missing": 202,
+   "missing": 203,
    "autoHidden": true
   },
   {
@@ -885,8 +885,8 @@
    "desc": "מיקרופון אלחוטי לצילום בטלפון ובמצלמה — סאונד נקי לסרטונים, ראיונות ולייבים. כולל: חיבור USB-C, סינון רעשים, תואם iPhone.",
    "positive": 96,
    "sold": "2,200+ מכירות",
-   "price": 95,
-   "listPrice": 206,
+   "price": 92,
+   "listPrice": 200,
    "commission": 8,
    "freeShip": true,
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S565664042b8e4e6fab739b87509e3459s.jpg",
@@ -1374,7 +1374,7 @@
    "active": false,
    "auto": true,
    "added": "2026-11-13",
-   "missing": 50,
+   "missing": 51,
    "autoHidden": true
   },
   {
@@ -1583,8 +1583,8 @@
    "desc": "מצלמה קטנה לוולוגים, טיולים וספורט — מצלמים מכל מקום. כולל: רזולוציית 4K, מעקב אוטומטי אחרי הפנים, ייצוב תמונה, מסך מגע.",
    "positive": 98,
    "sold": "870+ מכירות",
-   "price": 217,
-   "listPrice": 433,
+   "price": 210,
+   "listPrice": 421,
    "commission": 7,
    "freeShip": true,
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S4e4f33d5e9ed47b39e76134bd6823063U.jpg",
@@ -2191,7 +2191,7 @@
    "active": false,
    "auto": true,
    "added": "2026-11-24",
-   "missing": 7,
+   "missing": 8,
    "autoHidden": true
   },
   {
@@ -2241,7 +2241,7 @@
    "active": false,
    "auto": true,
    "added": "2026-11-25",
-   "missing": 6,
+   "missing": 7,
    "autoHidden": true
   },
   {
@@ -2306,15 +2306,14 @@
    "desc": "אביזר לעמדת גיימינג ועבודה — שולחן מסודר שנראה טוב.",
    "positive": 99,
    "sold": "530+ מכירות",
-   "price": 30,
+   "price": 31,
    "commission": 8,
    "freeShip": true,
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sad01bd06b9764642b47d52306e79c250O.jpg",
    "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3C236oP3qVOPrNXV2DcIXeX6ftq0Qu29PDEZIeLlrC8jJ1KuscbUeNzXMqrQru3YIqdEw7Ce43xTLVaj5lrPxpxdyY0gYoD5iM0VQFtt8XIFBnPU75fR6Ks7bBkCJRTP0pyaMi8qTXUaMRGC6QSdFYkQmFTVfFndIx01iJYEVMK9RihYDEFxVvs8sbVDqhKs6N4xDFX8r03OGTuEhD3nuBaTKWwLU6Jfoev3R4bGFm5ynoI2D07LT9St7x8hlyKEF3woXRzIKweEBiwS6X71F8rKMhbBWzrUoD0Ctei9TJ55TkD06mgpT3OCPNnNq6JzmNaQxR5IUw2jLCrIygpkQcpmmVP1fpvNCNzz3rj0mbvcXG51dxEEaFeQQDSezY5N99gH3MvcCrYD19TFGZqsQsePFvTo8gsqiIKPVSEYS5hdIQJsbKyOZpFaE1yuoN0ZgsfXq63tyE5lQmiBS5Wg4rRfPol1Jxb6D3LnqA02u5koN07lG3SeDfFYJwrPhqL2MB6VzaGpOvvXpSMmanbuuc5YVHMIF8MuBNV8yQux9K1vrGbDwHcL61IO8ILH4PVWvKN0kizUk8P2D0ByxsmmEHhmDyuFNK76HW7cUXGlAVBz2XVFOSr3J6Dhgp8u7CPgZZUSGziixhF6EUZqLljntcJooUEaYjJLvnV1hz7y7a6tuNxNt1lnnjBg4qQf1egIKn705yY2iIryWij",
    "active": true,
    "auto": true,
-   "added": "2026-11-26",
-   "listPrice": 32
+   "added": "2026-11-26"
   },
   {
    "id": "1005012014162013",
