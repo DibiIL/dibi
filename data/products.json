@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T10:17:32.185Z",
+ "updated": "2026-12-09T16:17:33.110Z",
  "niches": [
   {
    "id": "music",
@@ -426,7 +426,7 @@
    "added": "2026-10-06",
    "listPrice": 322,
    "commission": 7,
-   "missing": 9,
+   "missing": 10,
    "autoHidden": true
   },
   {
@@ -475,7 +475,7 @@
    "added": "2026-10-06",
    "listPrice": 126,
    "commission": 7,
-   "missing": 201,
+   "missing": 202,
    "autoHidden": true
   },
   {
@@ -1374,7 +1374,7 @@
    "active": false,
    "auto": true,
    "added": "2026-11-13",
-   "missing": 49,
+   "missing": 50,
    "autoHidden": true
   },
   {
@@ -1894,8 +1894,8 @@
    "desc": "מיקרופון לפודקאסט ולסטרימינג — קול חם ונקי, בלי רעשי חדר. כולל: חיבור XLR, מיקרופון דינמי, כפתור השתקה, האזנה בזמן אמת.",
    "positive": 98,
    "sold": "10,000+ מכירות",
-   "price": 186,
-   "listPrice": 401,
+   "price": 180,
+   "listPrice": 390,
    "commission": 7,
    "freeShip": true,
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S05797e169fe34b0ca0de55fe912254c0o.jpg",
@@ -2191,7 +2191,7 @@
    "active": false,
    "auto": true,
    "added": "2026-11-24",
-   "missing": 6,
+   "missing": 7,
    "autoHidden": true
   },
   {
@@ -2241,7 +2241,7 @@
    "active": false,
    "auto": true,
    "added": "2026-11-25",
-   "missing": 5,
+   "missing": 6,
    "autoHidden": true
   },
   {
@@ -2474,8 +2474,8 @@
    "desc": "אוזניות גיימינג עם מיקרופון — שומעים כל צעד ומדברים עם הקבוצה בבירור. כולל: סראונד 7.1, תאורת RGB, תואם קונסולות.",
    "positive": 98,
    "sold": "1,700+ מכירות",
-   "price": 124,
-   "listPrice": 261,
+   "price": 122,
+   "listPrice": 256,
    "commission": 7,
    "freeShip": true,
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S02750d1845b94dc0baf63718e2270069f.jpg",
@@ -3217,7 +3217,7 @@
    "desc": "מצלמה קטנה לוולוגים, טיולים וספורט — מצלמים מכל מקום. כולל: רזולוציית 4K, ייצוב תמונה.",
    "positive": 97,
    "sold": "430+ מכירות",
-   "price": 114,
+   "price": 113,
    "commission": 7,
    "freeShip": true,
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sa1338373b4db4f94a02a584401f49447g.jpg",
