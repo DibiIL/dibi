@@ -1,8 +1,8 @@
 {
- "at": "2026-12-08T22:19:22.248Z",
+ "at": "2026-12-09T22:19:07.270Z",
  "summary": {
-  "total": 118,
-  "linkOk": 118,
+  "total": 121,
+  "linkOk": 121,
   "linkProblem": [],
   "noCommission": [],
   "regularBelowShown": 20
@@ -2248,6 +2248,63 @@
     "market": null
    },
    "shownOnSite": 8.5,
+   "inApi": true
+  },
+  {
+   "id": "1005008238888409",
+   "name": "UGREEN 2K 4K",
+   "link": {
+    "ok": true,
+    "reachesProduct": true,
+    "status": 302,
+    "hops": 1,
+    "finalHost": "www.aliexpress.com",
+    "error": null
+   },
+   "commission": {
+    "regular": 7,
+    "hot": 0,
+    "market": null
+   },
+   "shownOnSite": 7,
+   "inApi": true
+  },
+  {
+   "id": "1005010759652054",
+   "name": "Ronkoen Magnetic ND/CPL",
+   "link": {
+    "ok": true,
+    "reachesProduct": true,
+    "status": 302,
+    "hops": 1,
+    "finalHost": "www.aliexpress.com",
+    "error": null
+   },
+   "commission": {
+    "regular": 7,
+    "hot": 0,
+    "market": null
+   },
+   "shownOnSite": 7,
+   "inApi": true
+  },
+  {
+   "id": "1005013029774341",
+   "name": "4K Handheld Pocket",
+   "link": {
+    "ok": true,
+    "reachesProduct": true,
+    "status": 302,
+    "hops": 1,
+    "finalHost": "www.aliexpress.com",
+    "error": null
+   },
+   "commission": {
+    "regular": 7,
+    "hot": 0,
+    "market": null
+   },
+   "shownOnSite": 7,
    "inApi": true
   }
  ]
