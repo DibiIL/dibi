@@ -426,7 +426,7 @@
    "added": "2026-10-06",
    "listPrice": 322,
    "commission": 7,
-   "missing": 13,
+   "missing": 14,
    "autoHidden": true
   },
   {
@@ -475,7 +475,7 @@
    "added": "2026-10-06",
    "listPrice": 126,
    "commission": 7,
-   "missing": 205,
+   "missing": 206,
    "autoHidden": true
   },
   {
@@ -1374,7 +1374,7 @@
    "active": false,
    "auto": true,
    "added": "2026-11-13",
-   "missing": 53,
+   "missing": 54,
    "autoHidden": true
   },
   {
@@ -2191,7 +2191,7 @@
    "active": false,
    "auto": true,
    "added": "2026-11-24",
-   "missing": 10,
+   "missing": 11,
    "autoHidden": true
   },
   {

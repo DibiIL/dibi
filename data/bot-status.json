@@ -1,60 +1,10 @@
 {
  "prices": {
-  "at": "2026-12-10T10:17:24.865Z",
+  "at": "2026-12-10T16:17:40.289Z",
   "ok": true,
   "checked": 129,
   "returned": 125,
-  "changes": [
-   "FIFINE A2: ₪91 → ₪80",
-   "M-VAVE SMK-25: ₪172 → ₪162",
-   "Rowin Looper: ₪77 → ₪78",
-   "Wireless Guitar: ₪47 → ₪48",
-   "MCHOSE V9 Pro: ₪167 → ₪158",
-   "Art-Net DMX: ₪205 → ₪206",
-   "Haomuren Mic Kit: ₪137 → ₪130",
-   "HOMEFISH Light Bar: ₪48 → ₪46",
-   "Haomuren Pink Mic: ₪101 → ₪95",
-   "Spring-Free Microphone Arm: ₪65 → ₪61",
-   "BOYA Mini 2: ₪93 → ₪95",
-   "Gaming Laptop Cooler: ₪80 → ₪75",
-   "MCHOSE X9 Tri-Mode: ₪316 → ₪297",
-   "Ourlife Compact Digital: ₪119 → ₪120",
-   "Ambitful Phone and: ₪153 → ₪154",
-   "F16 Selfie Stick: ₪44 → ₪41",
-   "SMAILWOLF L80 Bluetooth: ₪88 → ₪83",
-   "APEXEL 10-20X Zoom: ₪125 → ₪118",
-   "AMX 103 XLR: ₪204 → ₪206",
-   "Foldable Magnetic Laptop: ₪42 → ₪37",
-   "Ourlife 4K Action: ₪212 → ₪199",
-   "10Pcs/lot 1M Length: ₪122 → ₪123",
-   "3 Rod Tablet: ₪105 → ₪107",
-   "Wireless Gaming Headset: ₪95 → ₪96",
-   "Wireless Microphone Lavalier: ₪42 → ₪40",
-   "Gaming Laptop Cooling: ₪64 → ₪60",
-   "FIFINE Recording XLR: ₪185 → ₪175",
-   "Zealsound RGB Recording: ₪148 → ₪140",
-   "Extendable Recording Microphone: ₪57 → ₪58",
-   "♻️ חזר למלאי: Acinaci Wireless Gaming",
-   "Acinaci Wireless Gaming: ₪79 → ₪77",
-   "Haomuren USB Microphone: ₪100 → ₪94",
-   "MAONO MH700 Studio: ₪129 → ₪130",
-   "Oatsbasf Laptop Stand: ₪215 → ₪193",
-   "Huion Tablet Kamvas: ₪791 → ₪752",
-   "Baseus EH10 NC: ₪157 → ₪156",
-   "FIFINE RGB Gaming: ₪124 → ₪118",
-   "Cardioid Dynamic Microphone: ₪241 → ₪228",
-   "60 Inch/152cm Camera: ₪91 → ₪80",
-   "Rowin LT-910 Guitar: ₪57 → ₪54",
-   "Long Arm Stand: ₪124 → ₪125",
-   "Portable Phonograph 33/45RPM: ₪174 → ₪176",
-   "Ourlife 4K30FPS Action: ₪105 → ₪99",
-   "JAMJUM JP-1 Wireless: ₪130 → ₪131",
-   "HGFRTEE 16inch Touch: ₪298 → ₪300",
-   "Freewell 3 Pack: ₪95 → ₪92",
-   "Saxofone Wireless Microphone: ₪93 → ₪88",
-   "4K Handheld Pocket: ₪114 → ₪103",
-   "30-120mm Macro Lens: ₪52 → ₪53"
-  ],
+  "changes": [],
   "items": [
    {
     "id": "1005012329009344",
@@ -75,7 +25,7 @@
    {
     "id": "1005006930797952",
     "name": "FIFINE A2",
-    "before": 91,
+    "before": 80,
     "api": {
      "sale": "80.48",
      "app": "80.48",
@@ -107,7 +57,7 @@
    {
     "id": "1005008077659125",
     "name": "M-VAVE SMK-25",
-    "before": 172,
+    "before": 162,
     "api": {
      "sale": "162.44",
      "app": "162.44",
@@ -188,7 +138,7 @@
     "id": "1005006966378311",
     "name": "Oneodio Pro 50",
     "before": 148,
-    "missing": 13,
+    "missing": 14,
     "after": 148,
     "listPrice": 322,
     "siteImage": "https://ae-pic-a1.aliexpress-media.com/kf/Sf650824503484ea7b761be6ab3a7f244M.jpg",
@@ -197,7 +147,7 @@
    {
     "id": "1005007938035539",
     "name": "Rowin Looper",
-    "before": 77,
+    "before": 78,
     "api": {
      "sale": "77.69",
      "app": "77.69",
@@ -214,7 +164,7 @@
     "id": "1005008719757425",
     "name": "V8S Sound Card",
     "before": 63,
-    "missing": 205,
+    "missing": 206,
     "after": 63,
     "listPrice": 126,
     "siteImage": "https://ae-pic-a1.aliexpress-media.com/kf/Sdc4f469239b84743be1cd7fa0b76a808A.jpg",
@@ -223,7 +173,7 @@
    {
     "id": "1005011653829651",
     "name": "Wireless Guitar",
-    "before": 47,
+    "before": 48,
     "api": {
      "sale": "47.59",
      "app": "47.59",
@@ -271,7 +221,7 @@
    {
     "id": "1005009508910625",
     "name": "MCHOSE V9 Pro",
-    "before": 167,
+    "before": 158,
     "api": {
      "sale": "157.66",
      "app": "157.66",
@@ -303,7 +253,7 @@
    {
     "id": "1005009116309896",
     "name": "Art-Net DMX",
-    "before": 205,
+    "before": 206,
     "api": {
      "sale": "205.99",
      "app": "205.99",
@@ -319,7 +269,7 @@
    {
     "id": "1005006994824375",
     "name": "Haomuren Mic Kit",
-    "before": 137,
+    "before": 130,
     "api": {
      "sale": "130.24",
      "app": "130.24",
@@ -351,7 +301,7 @@
    {
     "id": "1005007805766024",
     "name": "HOMEFISH Light Bar",
-    "before": 48,
+    "before": 46,
     "api": {
      "sale": "45.67",
      "app": "45.67",
@@ -367,7 +317,7 @@
    {
     "id": "1005006782794822",
     "name": "Haomuren Pink Mic",
-    "before": 101,
+    "before": 95,
     "api": {
      "sale": "94.98",
      "app": "94.98",
@@ -479,7 +429,7 @@
    {
     "id": "1005009184927989",
     "name": "Spring-Free Microphone Arm",
-    "before": 65,
+    "before": 61,
     "api": {
      "sale": "61.13",
      "app": "61.13",
@@ -495,7 +445,7 @@
    {
     "id": "1005010241212987",
     "name": "BOYA Mini 2",
-    "before": 93,
+    "before": 95,
     "api": {
      "sale": "95.39",
      "app": "95.39",
@@ -511,7 +461,7 @@
    {
     "id": "1005006861793306",
     "name": "Gaming Laptop Cooler",
-    "before": 80,
+    "before": 75,
     "api": {
      "sale": "75.47",
      "app": "75.47",
@@ -591,7 +541,7 @@
    {
     "id": "1005009695617845",
     "name": "MCHOSE X9 Tri-Mode",
-    "before": 316,
+    "before": 297,
     "api": {
      "sale": "296.51",
      "app": "296.51",
@@ -671,7 +621,7 @@
    {
     "id": "1005009960273547",
     "name": "Ourlife Compact Digital",
-    "before": 119,
+    "before": 120,
     "api": {
      "sale": "119.90",
      "app": "119.90",
@@ -735,7 +685,7 @@
    {
     "id": "1005006966166974",
     "name": "Ambitful Phone and",
-    "before": 153,
+    "before": 154,
     "api": {
      "sale": "154.39",
      "app": "154.39",
@@ -783,7 +733,7 @@
    {
     "id": "1005013266020643",
     "name": "F16 Selfie Stick",
-    "before": 44,
+    "before": 41,
     "api": {
      "sale": "41.43",
      "app": "41.43",
@@ -799,7 +749,7 @@
    {
     "id": "1005009120888793",
     "name": "SMAILWOLF L80 Bluetooth",
-    "before": 88,
+    "before": 83,
     "api": {
      "sale": "83.18",
      "app": "83.18",
@@ -816,7 +766,7 @@
     "id": "1005004110574958",
     "name": "HIFIMAN Edition XS",
     "before": 620,
-    "missing": 53,
+    "missing": 54,
     "after": 620,
     "listPrice": 2869,
     "siteImage": "https://ae-pic-a1.aliexpress-media.com/kf/S02ccee5607da49b7a983a8803398565d4.jpg",
@@ -857,7 +807,7 @@
    {
     "id": "1005008932500509",
     "name": "APEXEL 10-20X Zoom",
-    "before": 125,
+    "before": 118,
     "api": {
      "sale": "118.36",
      "app": "118.36",
@@ -889,7 +839,7 @@
    {
     "id": "1005012218261540",
     "name": "AMX 103 XLR",
-    "before": 204,
+    "before": 206,
     "api": {
      "sale": "205.99",
      "app": "205.99",
@@ -937,7 +887,7 @@
    {
     "id": "1005010457504861",
     "name": "Foldable Magnetic Laptop",
-    "before": 42,
+    "before": 37,
     "api": {
      "sale": "37.36",
      "app": "37.36",
@@ -953,7 +903,7 @@
    {
     "id": "1005012177106297",
     "name": "Ourlife 4K Action",
-    "before": 212,
+    "before": 199,
     "api": {
      "sale": "199.17",
      "app": "199.17",
@@ -985,7 +935,7 @@
    {
     "id": "1005010439207982",
     "name": "10Pcs/lot 1M Length",
-    "before": 122,
+    "before": 123,
     "api": {
      "sale": "122.90",
      "app": "122.90",
@@ -1017,7 +967,7 @@
    {
     "id": "1005007477012085",
     "name": "3 Rod Tablet",
-    "before": 105,
+    "before": 107,
     "api": {
      "sale": "106.69",
      "app": "106.69",
@@ -1033,7 +983,7 @@
    {
     "id": "1005008908865943",
     "name": "Wireless Gaming Headset",
-    "before": 95,
+    "before": 96,
     "api": {
      "sale": "95.69",
      "app": "95.69",
@@ -1049,7 +999,7 @@
    {
     "id": "1005009278189244",
     "name": "Wireless Microphone Lavalier",
-    "before": 42,
+    "before": 40,
     "api": {
      "sale": "39.73",
      "app": "39.73",
@@ -1129,7 +1079,7 @@
    {
     "id": "1005007344994416",
     "name": "Gaming Laptop Cooling",
-    "before": 64,
+    "before": 60,
     "api": {
      "sale": "60.10",
      "app": "60.10",
@@ -1161,7 +1111,7 @@
    {
     "id": "1005007635109339",
     "name": "FIFINE Recording XLR",
-    "before": 185,
+    "before": 175,
     "api": {
      "sale": "174.85",
      "app": "174.85",
@@ -1177,7 +1127,7 @@
    {
     "id": "1005007096854664",
     "name": "Zealsound RGB Recording",
-    "before": 148,
+    "before": 140,
     "api": {
      "sale": "139.67",
      "app": "139.67",
@@ -1273,7 +1223,7 @@
    {
     "id": "1005010332459192",
     "name": "Extendable Recording Microphone",
-    "before": 57,
+    "before": 58,
     "api": {
      "sale": "57.59",
      "app": "57.59",
@@ -1354,7 +1304,7 @@
     "id": "1005010155257708",
     "name": "Hipacool Metal Car",
     "before": 95,
-    "missing": 10,
+    "missing": 11,
     "after": 95,
     "listPrice": 212,
     "siteImage": "https://ae-pic-a1.aliexpress-media.com/kf/S6632939a79324a8db424bdce5369a0f9U.jpg",
@@ -1379,7 +1329,7 @@
    {
     "id": "1005007805449941",
     "name": "Acinaci Wireless Gaming",
-    "before": 79,
+    "before": 77,
     "api": {
      "sale": "76.69",
      "app": "76.69",
@@ -1395,7 +1345,7 @@
    {
     "id": "1005006994683790",
     "name": "Haomuren USB Microphone",
-    "before": 100,
+    "before": 94,
     "api": {
      "sale": "94.04",
      "app": "94.04",
@@ -1411,7 +1361,7 @@
    {
     "id": "1005012650225043",
     "name": "MAONO MH700 Studio",
-    "before": 129,
+    "before": 130,
     "api": {
      "sale": "129.99",
      "app": "129.99",
@@ -1459,7 +1409,7 @@
    {
     "id": "1005005503855948",
     "name": "Oatsbasf Laptop Stand",
-    "before": 215,
+    "before": 193,
     "api": {
      "sale": "192.65",
      "app": "192.65",
@@ -1475,7 +1425,7 @@
    {
     "id": "1005007707973510",
     "name": "Huion Tablet Kamvas",
-    "before": 791,
+    "before": 752,
     "api": {
      "sale": "751.63",
      "app": "751.63",
@@ -1507,7 +1457,7 @@
    {
     "id": "1005009463011323",
     "name": "Baseus EH10 NC",
-    "before": 157,
+    "before": 156,
     "api": {
      "sale": "155.91",
      "app": "155.91",
@@ -1539,7 +1489,7 @@
    {
     "id": "1005006860959251",
     "name": "FIFINE RGB Gaming",
-    "before": 124,
+    "before": 118,
     "api": {
      "sale": "117.72",
      "app": "117.72",
@@ -1603,7 +1553,7 @@
    {
     "id": "1005012221694884",
     "name": "Cardioid Dynamic Microphone",
-    "before": 241,
+    "before": 228,
     "api": {
      "sale": "227.91",
      "app": "227.91",
@@ -1619,7 +1569,7 @@
    {
     "id": "1005010271862772",
     "name": "60 Inch/152cm Camera",
-    "before": 91,
+    "before": 80,
     "api": {
      "sale": "80.02",
      "app": "80.02",
@@ -1651,7 +1601,7 @@
    {
     "id": "1005007170671964",
     "name": "Rowin LT-910 Guitar",
-    "before": 57,
+    "before": 54,
     "api": {
      "sale": "53.51",
      "app": "53.51",
@@ -1683,7 +1633,7 @@
    {
     "id": "1005008144765816",
     "name": "Long Arm Stand",
-    "before": 124,
+    "before": 125,
     "api": {
      "sale": "125.39",
      "app": "125.39",
@@ -1715,7 +1665,7 @@
    {
     "id": "1005007636243499",
     "name": "Portable Phonograph 33/45RPM",
-    "before": 174,
+    "before": 176,
     "api": {
      "sale": "175.69",
      "app": "175.69",
@@ -1747,7 +1697,7 @@
    {
     "id": "1005010266089511",
     "name": "Ourlife 4K30FPS Action",
-    "before": 105,
+    "before": 99,
     "api": {
      "sale": "98.95",
      "app": "98.95",
@@ -1811,7 +1761,7 @@
    {
     "id": "1005013195009804",
     "name": "JAMJUM JP-1 Wireless",
-    "before": 130,
+    "before": 131,
     "api": {
      "sale": "130.69",
      "app": "130.69",
@@ -1875,7 +1825,7 @@
    {
     "id": "1005010332256909",
     "name": "HGFRTEE 16inch Touch",
-    "before": 298,
+    "before": 300,
     "api": {
      "sale": "299.90",
      "app": "299.90",
@@ -1923,7 +1873,7 @@
    {
     "id": "1005010302846967",
     "name": "Freewell 3 Pack",
-    "before": 95,
+    "before": 92,
     "api": {
      "sale": "91.62",
      "app": "91.62",
@@ -1971,7 +1921,7 @@
    {
     "id": "1005006996686517",
     "name": "Saxofone Wireless Microphone",
-    "before": 93,
+    "before": 88,
     "api": {
      "sale": "88.21",
      "app": "88.21",
@@ -2035,7 +1985,7 @@
    {
     "id": "1005013029774341",
     "name": "4K Handheld Pocket",
-    "before": 114,
+    "before": 103,
     "api": {
      "sale": "103.18",
      "app": "103.18",
@@ -2083,7 +2033,7 @@
    {
     "id": "1005007476929258",
     "name": "30-120mm Macro Lens",
-    "before": 52,
+    "before": 53,
     "api": {
      "sale": "52.59",
      "app": "52.59",
