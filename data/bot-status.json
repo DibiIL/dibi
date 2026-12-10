@@ -1,10 +1,13 @@
 {
  "prices": {
-  "at": "2026-12-10T16:17:40.289Z",
+  "at": "2026-12-10T22:17:54.448Z",
   "ok": true,
   "checked": 129,
   "returned": 125,
-  "changes": [],
+  "changes": [
+   "Gaming Laptop Cooler: ₪75 → ₪76",
+   "FIFINE Recording XLR: ₪175 → ₪174"
+  ],
   "items": [
    {
     "id": "1005012329009344",
@@ -138,7 +141,7 @@
     "id": "1005006966378311",
     "name": "Oneodio Pro 50",
     "before": 148,
-    "missing": 14,
+    "missing": 15,
     "after": 148,
     "listPrice": 322,
     "siteImage": "https://ae-pic-a1.aliexpress-media.com/kf/Sf650824503484ea7b761be6ab3a7f244M.jpg",
@@ -164,7 +167,7 @@
     "id": "1005008719757425",
     "name": "V8S Sound Card",
     "before": 63,
-    "missing": 206,
+    "missing": 207,
     "after": 63,
     "listPrice": 126,
     "siteImage": "https://ae-pic-a1.aliexpress-media.com/kf/Sdc4f469239b84743be1cd7fa0b76a808A.jpg",
@@ -463,13 +466,13 @@
     "name": "Gaming Laptop Cooler",
     "before": 75,
     "api": {
-     "sale": "75.47",
-     "app": "75.47",
+     "sale": "75.50",
+     "app": "75.50",
      "original": "160.46",
      "currency": "ILS"
     },
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/H8da0a6d1f90f4d28a8fd1a9efbeda9ddC.jpg",
-    "after": 75,
+    "after": 76,
     "listPrice": 160,
     "siteImage": "https://ae-pic-a1.aliexpress-media.com/kf/H8da0a6d1f90f4d28a8fd1a9efbeda9ddC.jpg",
     "active": true
@@ -766,7 +769,7 @@
     "id": "1005004110574958",
     "name": "HIFIMAN Edition XS",
     "before": 620,
-    "missing": 54,
+    "missing": 55,
     "after": 620,
     "listPrice": 2869,
     "siteImage": "https://ae-pic-a1.aliexpress-media.com/kf/S02ccee5607da49b7a983a8803398565d4.jpg",
@@ -905,9 +908,9 @@
     "name": "Ourlife 4K Action",
     "before": 199,
     "api": {
-     "sale": "199.17",
-     "app": "199.17",
-     "original": "423.76",
+     "sale": "199.40",
+     "app": "199.40",
+     "original": "424.25",
      "currency": "ILS"
     },
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/S4e4f33d5e9ed47b39e76134bd6823063U.jpg",
@@ -1113,13 +1116,13 @@
     "name": "FIFINE Recording XLR",
     "before": 175,
     "api": {
-     "sale": "174.85",
-     "app": "174.85",
+     "sale": "174.35",
+     "app": "174.35",
      "original": "392.56",
      "currency": "ILS"
     },
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/S5e25ee02fe78484d8571da8a3333d554S.jpg",
-    "after": 175,
+    "after": 174,
     "listPrice": 393,
     "siteImage": "https://ae-pic-a1.aliexpress-media.com/kf/S05797e169fe34b0ca0de55fe912254c0o.jpg",
     "active": true
@@ -1304,7 +1307,7 @@
     "id": "1005010155257708",
     "name": "Hipacool Metal Car",
     "before": 95,
-    "missing": 11,
+    "missing": 12,
     "after": 95,
     "listPrice": 212,
     "siteImage": "https://ae-pic-a1.aliexpress-media.com/kf/S6632939a79324a8db424bdce5369a0f9U.jpg",
@@ -1875,8 +1878,8 @@
     "name": "Freewell 3 Pack",
     "before": 92,
     "api": {
-     "sale": "91.62",
-     "app": "91.62",
+     "sale": "92.03",
+     "app": "92.03",
      "original": "172.68",
      "currency": "ILS"
     },

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T10:17:24.859Z",
+ "updated": "2026-12-10T22:17:54.445Z",
  "niches": [
   {
    "id": "music",
@@ -426,7 +426,7 @@
    "added": "2026-10-06",
    "listPrice": 322,
    "commission": 7,
-   "missing": 14,
+   "missing": 15,
    "autoHidden": true
   },
   {
@@ -475,7 +475,7 @@
    "added": "2026-10-06",
    "listPrice": 126,
    "commission": 7,
-   "missing": 206,
+   "missing": 207,
    "autoHidden": true
   },
   {
@@ -909,7 +909,7 @@
    "desc": "אביזר למסך ולמקרן — העמדה נוחה, מסודרת ובגובה הנכון. כולל: 16 אינץ'.",
    "positive": 98,
    "sold": "1,100+ מכירות",
-   "price": 75,
+   "price": 76,
    "listPrice": 160,
    "commission": 7,
    "freeShip": true,
@@ -1374,7 +1374,7 @@
    "active": false,
    "auto": true,
    "added": "2026-11-13",
-   "missing": 54,
+   "missing": 55,
    "autoHidden": true
   },
   {
@@ -1894,7 +1894,7 @@
    "desc": "מיקרופון לפודקאסט ולסטרימינג — קול חם ונקי, בלי רעשי חדר. כולל: חיבור XLR, מיקרופון דינמי, כפתור השתקה, האזנה בזמן אמת.",
    "positive": 98,
    "sold": "10,000+ מכירות",
-   "price": 175,
+   "price": 174,
    "listPrice": 393,
    "commission": 7,
    "freeShip": true,
@@ -2191,7 +2191,7 @@
    "active": false,
    "auto": true,
    "added": "2026-11-24",
-   "missing": 11,
+   "missing": 12,
    "autoHidden": true
   },
   {
