@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T22:17:34.506Z",
+ "updated": "2026-12-10T03:43:59.548Z",
  "niches": [
   {
    "id": "music",
@@ -3224,6 +3224,78 @@
    "active": true,
    "auto": true,
    "added": "2026-12-09"
+  },
+  {
+   "id": "1005008660160704",
+   "name": "Portable LED Video Light 40W Pocket-Sized Mini",
+   "short": "Portable LED Video",
+   "cat": "lighting",
+   "niches": [
+    "creators"
+   ],
+   "tag": "תאורת צילום",
+   "icon": "💡",
+   "badge": "✨ חדש באתר",
+   "desc": "תאורה לצילום ולוידאו — תמונה מוארת ונקייה גם בבית. כולל: סוללה נטענת.",
+   "positive": 98,
+   "sold": "300+ מכירות",
+   "price": 106,
+   "listPrice": 225,
+   "commission": 7,
+   "freeShip": true,
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S89e4dda024fa404aa912f95ccdd85ac6s.jpg",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3CozV7Xm8RcHHkCqMRP0hwTIdaoYuo8yyds4ozLRfRgDQ1PCvhATrNxj98GVFoADckjvgskYOMFw7vInQoZtX0XjtA0mZ5BYzbwZuV2HQ11cr9PwmAd6FpdrCR19cUpZMvQGKKWrZtiHpT9Ks22IFjIiXIxyS3OIyPgnEuAt7o6dD2SmiQqhMd2S5xJ5rsqGXzBtzVziDRJkruXJGDfu4LNFNel6ODnYzX2HmkiYqiLFDBTTBFgzWvQ5BUtyTzIQ0nHAtI6OkVpuwfZFIWG5bbqja3zxUOTYWdoudnN7BodMY7Yru9AlMkapobjeWgyiwYJjulbJwd0ijkfMe5PpjiS8qGfpFzp9FSohNFOrFoZ2vWww7xlV5dSyFFdCu0wc7pmf3bSZrj8ZGmEl68K51frnNtA86wVZK4IRg5wWR1SQN08aXQcFREJMJCqXgXUDmrh3xhkofzQRXrgolQAuOvRIzI2RGXAVY72DvuHGHehFllLer6XAOULsKAOYHFkqNDcnWmkz2qykJ6jGRkbFr8KRmx5Jqz1iFkNCaIadSaTA6VNfyEBa6QsHFhNyyugYXwdUjv8iNrDOA6Gb1AUmpG8cAXENQOTz2FzJrIDLuSVier8TFh8a5bTkpBdsiaX1F1JfbHaD7t7aXYP0hIITCvSNP6oHRbLd7UiTlv8y7Xbpg9PDaJH9AnVRDpZoTKfLRHWPVqhH9HxQTFK",
+   "active": true,
+   "auto": true,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1005007575050737",
+   "name": "4K Webcam UHD Web Camera HDR Streaming Video",
+   "short": "4K Webcam UHD",
+   "cat": "camera",
+   "niches": [
+    "creators"
+   ],
+   "tag": "מצלמת רשת",
+   "icon": "📷",
+   "badge": "✨ חדש באתר",
+   "desc": "מצלמת רשת לשידורים, לשיחות וידאו ולהקלטה מול המחשב. כולל: רזולוציית 4K, סינון רעשים, HDR.",
+   "positive": 96,
+   "sold": "230+ מכירות",
+   "price": 332,
+   "listPrice": 978,
+   "commission": 8,
+   "freeShip": true,
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sd49f9cef0d3a419a8c9bd3fa396b54d9R.jpg",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3C2ZaOWT4tm5KYC7D1ehA9ezvUzYA88qPOw2oismw7F5vNMHncpbXmOUh3vXCCfkP33YioDJqM9MBjtjJW7Zf1pdCzFKi4hnlUNIh9RqQLqFeBhgn6pZCS7iyZOvjo15u9UUGCAvasEpqSsbiA8YySLOVgdJqprclH8hOF0ENhEcaBQt0SxHZQQrOD1m0DulEdlWDdd1wsNVOizDjBz8w4SaLvnjTSJXgoRz6GE0urPl2IZsrkvQEYsrWdYbEcuIbqgXLJX2bYwEaLbIKtszGr1eJAhbQRARuqv7mqR0PifUAjcn54nIzOlUFKgXP2bYlxbdzRxP7o0kXKGQBAOspdQHHRYHrQxZLBtNzpWUIgTfteMkHDeBspWDjlxiZvjqNCEFPqEqdINbt1mIeOmkKRvCkoDQDxp21njItzk5FB5gBUJEMQNq2FEhwQIZX8a2Iu1HPIMMAMOoVnT0D0Rb50mxmyvzbIAZp7xuv1tTTaDBuOEzzFD0riZ8M2vs1LHH6Maj8pnKa8h9M2zLdoz1rQbCnVNyrwAXc9O8j237eYxatf77zxX5c5x5RDhH9UGH01MibsOuhPt8oJ3PH2QQQaScajIHfqKJN3ubAmXWGsL8GdODUcTliPJmWlzBOkjW3VhnVpFqIK4BoQjH9llO9jBtZUiqR1r0Jfbz2wdu5y9v6WmVzGwW5mhcTS4b9eik36FGcJnfvSiCTpx",
+   "active": true,
+   "auto": true,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1005007476929258",
+   "name": "30-120mm Macro Lens Long Distance Professional",
+   "short": "30-120mm Macro Lens",
+   "cat": "lens",
+   "niches": [
+    "creators"
+   ],
+   "tag": "עדשה / פילטר",
+   "icon": "🔭",
+   "badge": "✨ חדש באתר",
+   "desc": "עדשה או פילטר לטלפון ולמצלמה — זווית רחבה, מאקרו ומראה קולנועי. כולל: תואם iPhone.",
+   "positive": 98,
+   "sold": "480+ מכירות",
+   "price": 52,
+   "listPrice": 111,
+   "commission": 7,
+   "freeShip": true,
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Saf534b8e01fc4b668bc60b8a84722f39u.jpg",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3CoUs5ey4jwqEwJL8CPQdMg904zzFH0Xm46hdzk8AWRq7tjfY9byubPdI0vLzYizCBIIPcqW73oARvRKKq06gArSTh9Pqt7T7FAyitZBtEFUaR3UJH28x8KdXVcKUSGbwifCGoarGvflWPeoHSUJZg1rOurAyo9wiCdIBYMuJqxJ3v3WUUEzdqRuXeUPnhFoSAhKNPZFEs8Yyve7QAeaDiuggRvAzXCHMOsgIgDgw2geA2SHQnIkEj0eS04mhtczhzqcqnjgIBrSs2t7nlmwvvlVjPBfMYRZAwLqPkBgrkQwpYXp5e4zq6QwxBgxrmicWMqqEOuPGEnCFj2bBRC54meaYzqBf1NzgM9VBNkbzLQeuMlbY0oymhnFDxSMlRwyZAqwM35jUkBbL7oAqUHC9mL6f8ZYxoqADNyZ2RUprOKO6rrwsntur9bXkm8msG5qtpSFC6vM6jc95VvQIJdu4ohvJIw26lAzzcL6PvtjBmJMbO9RY2NzVk2xy8WMobkDp80ZHxQS4B7mnjuIKmSC2NRAc0ByFrevAu8XNR1Bix9omwtl272buD7M6fW3AaAqQrE7iDRWJJx8LBvQUayKs9G5QyFNJVIliJQy1S8qi9boGFF2zz6VmWVZOwAuLqbkZExhDlzw8d0mTkPAN5lGBbuvyllp9zcHIq2f1v1qPmXuykOuRrCJYDS8gzarLGhwnajfyX40YTZtc3o",
+   "active": true,
+   "auto": true,
+   "added": "2026-12-10"
   }
  ]
 }
