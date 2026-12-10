@@ -1,11 +1,11 @@
 {
- "at": "2026-12-09T22:19:07.270Z",
+ "at": "2026-12-10T22:19:33.055Z",
  "summary": {
-  "total": 121,
-  "linkOk": 121,
+  "total": 125,
+  "linkOk": 125,
   "linkProblem": [],
   "noCommission": [],
-  "regularBelowShown": 20
+  "regularBelowShown": 21
  },
  "items": [
   {
@@ -1529,6 +1529,25 @@
    "inApi": true
   },
   {
+   "id": "1005007805449941",
+   "name": "Acinaci Wireless Gaming",
+   "link": {
+    "ok": true,
+    "reachesProduct": true,
+    "status": 302,
+    "hops": 1,
+    "finalHost": "www.aliexpress.com",
+    "error": null
+   },
+   "commission": {
+    "regular": 7,
+    "hot": 0,
+    "market": null
+   },
+   "shownOnSite": 7,
+   "inApi": true
+  },
+  {
    "id": "1005006994683790",
    "name": "Haomuren USB Microphone",
    "link": {
@@ -2291,6 +2310,63 @@
   {
    "id": "1005013029774341",
    "name": "4K Handheld Pocket",
+   "link": {
+    "ok": true,
+    "reachesProduct": true,
+    "status": 302,
+    "hops": 1,
+    "finalHost": "www.aliexpress.com",
+    "error": null
+   },
+   "commission": {
+    "regular": 7,
+    "hot": 0,
+    "market": null
+   },
+   "shownOnSite": 7,
+   "inApi": true
+  },
+  {
+   "id": "1005008660160704",
+   "name": "Portable LED Video",
+   "link": {
+    "ok": true,
+    "reachesProduct": true,
+    "status": 302,
+    "hops": 1,
+    "finalHost": "www.aliexpress.com",
+    "error": null
+   },
+   "commission": {
+    "regular": 7,
+    "hot": 0,
+    "market": null
+   },
+   "shownOnSite": 7,
+   "inApi": true
+  },
+  {
+   "id": "1005007575050737",
+   "name": "4K Webcam UHD",
+   "link": {
+    "ok": true,
+    "reachesProduct": true,
+    "status": 302,
+    "hops": 1,
+    "finalHost": "www.aliexpress.com",
+    "error": null
+   },
+   "commission": {
+    "regular": 3,
+    "hot": 8,
+    "market": null
+   },
+   "shownOnSite": 8,
+   "inApi": true
+  },
+  {
+   "id": "1005007476929258",
+   "name": "30-120mm Macro Lens",
    "link": {
     "ok": true,
     "reachesProduct": true,
