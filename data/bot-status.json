@@ -2150,28 +2150,12 @@
   "pending": 42
  },
  "publish": {
-  "at": "2026-12-10T03:43:59.552Z",
+  "at": "2026-12-11T03:44:05.132Z",
   "ok": true,
   "added": [
    {
-    "id": "1005008660160704",
-    "name": "Portable LED Video Light 40W Pocket-Sized Mini",
-    "niche": "creators",
-    "cat": "lighting",
-    "price": 106,
-    "commission": 7
-   },
-   {
-    "id": "1005007575050737",
-    "name": "4K Webcam UHD Web Camera HDR Streaming Video",
-    "niche": "creators",
-    "cat": "camera",
-    "price": 332,
-    "commission": 8
-   },
-   {
-    "id": "1005007476929258",
-    "name": "30-120mm Macro Lens Long Distance Professional",
+    "id": "1005007015968904",
+    "name": "APEXEL Phone Lens Kit Universal 10 in 1 Fisheye",
     "niche": "creators",
     "cat": "lens",
     "price": 52,

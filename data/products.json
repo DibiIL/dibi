@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T22:17:54.445Z",
+ "updated": "2026-12-11T03:44:05.128Z",
  "niches": [
   {
    "id": "music",
@@ -3295,6 +3295,30 @@
    "active": true,
    "auto": true,
    "added": "2026-12-10"
+  },
+  {
+   "id": "1005007015968904",
+   "name": "APEXEL Phone Lens Kit Universal 10 in 1 Fisheye",
+   "short": "APEXEL Phone Lens",
+   "cat": "lens",
+   "niches": [
+    "creators"
+   ],
+   "tag": "עדשה / פילטר",
+   "icon": "🔭",
+   "badge": "✨ חדש באתר",
+   "desc": "עדשה או פילטר לטלפון ולמצלמה — זווית רחבה, מאקרו ומראה קולנועי.",
+   "positive": 98,
+   "sold": "460+ מכירות",
+   "price": 52,
+   "listPrice": 109,
+   "commission": 7,
+   "freeShip": true,
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/HTB1rRgXgMfH8KJjy1zcq6ATzpXa8.jpg",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3C2o2a7Luqp7YMjCpDPrWoNqFEXcHU6JFXmRUzoIClYpXTw5BVavYOeWE11es1hYDM0KGt8Q5UiSRrxrhCcPpK1zUbPF9trVnvYnTGUAJa6IxPIqyIgGbQQ2GeF3Q4mAWeJN14EkF5qARsyZpoFMnZKI8jsNGA91PfM4O6msjo6uj7ldpD2DazQeNWXXMjpfHE5KC2wfHmsgIqwXqMRNehsU5QJN3KcJ1rNsdr66EmbXbLS8npF5QGzpbOydg29YwteBsk9Mx6AZ1vq0iGDvzzKYHWq35M0AZLHNBfKht9LCqNeGi8XSgYBBC9bm7IDBiTxx6vpYr5D4ZeFU0VAbClE0rhnD0t8iXOV2vaMg2q00WLkGlwdQaxMXxuIUZURnOJKorLXLpZt1Vf32f0YvFId6QPt4Dsjp1wbYphYQJ2Zi3TDyXVlEw3iAlDvR0rHfBpPgrLnh0R4FSoyY91W0jSnRiYepAbkVyxRVlxvmINPMabtqk7fIeaq1Nj622KTNwP7DicSlqPXWeYcfXTnPKDx99GOMXegDueyKGukudQ7B7ASdsQyf4XIGD8JgmNtA0GB8h0Y5hJuAX47LnJbXKNyJJgJ47Xr3yX5OWiHfMIfSzr38Tq5NOa6I0HuB5oUDtdYFCw1pgkvYluLm1DJt7LYmKnXroDL0OiRmRCTpbRTvz7y8kjG9sAhHt4VkfMjgIhELeW3fpGSs4Dc",
+   "active": true,
+   "auto": true,
+   "added": "2026-12-11"
   }
  ]
 }
