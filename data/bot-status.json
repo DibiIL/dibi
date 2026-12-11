@@ -2052,39 +2052,52 @@
   ]
  },
  "find": {
-  "at": "2026-12-10T03:43:46.429Z",
+  "at": "2026-12-11T03:43:48.577Z",
   "ok": true,
   "keywords": [
+   "portable dj controller",
    "dj controller serato rekordbox",
    "dj controller",
-   "dj controller 2 channel",
+   "vinyl record player turntable",
+   "video capture card usb 3.0",
+   "pa speaker portable dj",
    "turntable bluetooth belt drive",
    "capture card 4k60 passthrough",
    "desktop studio monitors bluetooth",
-   "powered speakers bluetooth dj",
-   "hdmi capture card 4k",
-   "dj turntable",
    "monitoring headphones podcast",
    "closed back headphones recording",
    "open back studio headphones",
    "dj mixer 2 channel",
    "dj mixer crossfader",
    "studio monitor headphones closed back",
+   "audio interface 48v phantom power",
+   "audio mixer 4 channel usb",
    "usb audio interface xlr",
    "studio condenser microphone kit",
-   "audio interface 2 channel recording",
-   "analog mixer 6 channel",
-   "large diaphragm condenser microphone xlr"
+   "analog mixer 6 channel"
   ],
   "reasons": {
+   "portable dj controller": {
+    "orders": 37,
+    "rating": 1
+   },
    "dj controller serato rekordbox": {
     "orders": 8
    },
    "dj controller": {
     "rating": 6
    },
-   "dj controller 2 channel": {
-    "orders": 6
+   "vinyl record player turntable": {
+    "orders": 40,
+    "rating": 3
+   },
+   "video capture card usb 3.0": {
+    "orders": 26,
+    "commission": 16
+   },
+   "pa speaker portable dj": {
+    "orders": 21,
+    "commission": 1
    },
    "turntable bluetooth belt drive": {
     "orders": 25
@@ -2093,31 +2106,20 @@
     "orders": 3
    },
    "desktop studio monitors bluetooth": {
-    "orders": 13
-   },
-   "powered speakers bluetooth dj": {
-    "orders": 30,
-    "commission": 1
-   },
-   "hdmi capture card 4k": {
-    "orders": 11,
-    "commission": 17,
-    "rating": 1
-   },
-   "dj turntable": {
-    "orders": 49
+    "orders": 14
    },
    "monitoring headphones podcast": {
-    "orders": 31
+    "orders": 30
    },
    "closed back headphones recording": {
-    "orders": 11
+    "orders": 10
    },
    "open back studio headphones": {
     "orders": 17
    },
    "dj mixer 2 channel": {
-    "orders": 10
+    "orders": 49,
+    "commission": 1
    },
    "dj mixer crossfader": {
     "orders": 7
@@ -2125,25 +2127,27 @@
    "studio monitor headphones closed back": {
     "orders": 20
    },
+   "audio interface 48v phantom power": {
+    "orders": 44,
+    "rating": 1
+   },
+   "audio mixer 4 channel usb": {
+    "orders": 50
+   },
    "usb audio interface xlr": {
-    "orders": 49
+    "orders": 46,
+    "rating": 1
    },
    "studio condenser microphone kit": {
     "orders": 50
    },
-   "audio interface 2 channel recording": {
-    "commission": 1
-   },
    "analog mixer 6 channel": {
     "orders": 4
-   },
-   "large diaphragm condenser microphone xlr": {
-    "orders": 35
    }
   },
-  "rawMatches": 16,
+  "rawMatches": 25,
   "added": [],
-  "pending": 45
+  "pending": 42
  },
  "publish": {
   "at": "2026-12-10T03:43:59.552Z",
