@@ -1,8 +1,8 @@
 {
- "at": "2026-12-11T22:19:17.575Z",
+ "at": "2026-12-12T22:19:36.475Z",
  "summary": {
-  "total": 126,
-  "linkOk": 126,
+  "total": 125,
+  "linkOk": 125,
   "linkProblem": [],
   "noCommission": [],
   "regularBelowShown": 21
@@ -330,21 +330,6 @@
    },
    "shownOnSite": 10,
    "inApi": true
-  },
-  {
-   "id": "1005007805766024",
-   "name": "HOMEFISH Light Bar",
-   "link": {
-    "ok": true,
-    "reachesProduct": true,
-    "status": 302,
-    "hops": 1,
-    "finalHost": "www.aliexpress.com",
-    "error": null
-   },
-   "commission": null,
-   "shownOnSite": 7,
-   "inApi": false
   },
   {
    "id": "1005006782794822",
@@ -1250,13 +1235,9 @@
     "finalHost": "www.aliexpress.com",
     "error": null
    },
-   "commission": {
-    "regular": 7,
-    "hot": 0,
-    "market": null
-   },
+   "commission": null,
    "shownOnSite": 7,
-   "inApi": true
+   "inApi": false
   },
   {
    "id": "1005007475545125",
@@ -1535,9 +1516,13 @@
     "finalHost": "www.aliexpress.com",
     "error": null
    },
-   "commission": null,
+   "commission": {
+    "regular": 7,
+    "hot": 0,
+    "market": null
+   },
    "shownOnSite": 7,
-   "inApi": false
+   "inApi": true
   },
   {
    "id": "1005006994683790",
