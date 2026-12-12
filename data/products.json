@@ -426,7 +426,7 @@
    "added": "2026-10-06",
    "listPrice": 322,
    "commission": 7,
-   "missing": 21,
+   "missing": 22,
    "autoHidden": true
   },
   {
@@ -475,7 +475,7 @@
    "added": "2026-10-06",
    "listPrice": 126,
    "commission": 7,
-   "missing": 213,
+   "missing": 214,
    "autoHidden": true
   },
   {
@@ -684,7 +684,7 @@
    "active": false,
    "added": "2026-11-04",
    "listPrice": 103,
-   "missing": 4,
+   "missing": 5,
    "autoHidden": true
   },
   {
@@ -1377,7 +1377,7 @@
    "active": false,
    "auto": true,
    "added": "2026-11-13",
-   "missing": 61,
+   "missing": 62,
    "autoHidden": true
   },
   {
@@ -1857,7 +1857,8 @@
    "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3CouSZetcu0YEfUML3HIbhCNhONka5DxSUOfGqYybtXIgWzE7Lf9QKOJooJslxadEfeKWmS5gsqH9rpWYRdCdT8gEUc5oiUj9kKhPz6HkysfYdjbDvIFEE5QnoLoc9g5ksN21HQzz1NRSELL70Qmu2d5xIXPLkctDROIcpfA59kD01NzsSKZMpHOIHj76jMfsuSw405TU3Mo7ToedqzZaKlF9EthrpbAPAI6duiDyGuUbcDUxx9EXm6Oucn9RYeZ7vbrZUkwl0MPstna7IaHPuuMLto0C9Jwzoyd7GSzO1Vs4HNMlM7qs624gTuzn79zAWdVkWzcqFrvDYbMakPf5AB9lFnmNBjZMkou48lJGXNeYU9hYgJaQSeIg0QOIzE6IeTuTe1MxwJg5zwQWxPyGg8nez7EmHXhbdp7ymCZxc1Jgd5xqZeg6uhfq2HLuczeuOq7DfGfs4XkFuwMR3u0RyTu8uqTCaGP0v947uykxQecUxq5g4KSec2EIpTd3NkOe0WjrsLTWE1E6B2OI9NRq4EjrYH9RQu9kTUDV9ccsq1dXbVEePENQvp4fz0nXr0oyLcYq6O0i5DuyPHhiFZlfM7oDJ1s8BpxJUXfKLYfPNACOyxz5NpjIYHvgNZArTePkl6VufaCU4SCRyD9cofgCC9vONkqfOj6eSZmiuJy7KmC6gzvNIH1m9fRIJ8t0kH0UAVu3FtVZ5g5slU",
    "active": true,
    "auto": true,
-   "added": "2026-11-19"
+   "added": "2026-11-19",
+   "missing": 1
   },
   {
    "id": "1005007475545125",
@@ -2194,7 +2195,7 @@
    "active": false,
    "auto": true,
    "added": "2026-11-24",
-   "missing": 18,
+   "missing": 19,
    "autoHidden": true
   },
   {
