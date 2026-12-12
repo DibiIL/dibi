@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T22:17:39.784Z",
+ "updated": "2026-12-12T04:17:24.098Z",
  "niches": [
   {
    "id": "music",
@@ -369,13 +369,13 @@
    "desc": "מיקסר שמע מקצועי עם תאורת RGB, שלושה מצבי EQ, Preamp XLR מובנה ומשנה קול דיגיטלי. Plug & Play — מושלם לגיימינג, סטרימינג ופודקאסט.",
    "rating": 4.8,
    "sold": "600+ מכירות",
-   "price": 205,
+   "price": 206,
    "freeShip": true,
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sb9c86177ffd64cd9968800192ed6299du.jpg",
    "link": "https://s.click.aliexpress.com/e/_c45rBg2t",
    "active": true,
    "added": "2026-10-06",
-   "listPrice": 349,
+   "listPrice": 351,
    "commission": 8
   },
   {
@@ -426,7 +426,7 @@
    "added": "2026-10-06",
    "listPrice": 322,
    "commission": 7,
-   "missing": 19,
+   "missing": 20,
    "autoHidden": true
   },
   {
@@ -475,7 +475,7 @@
    "added": "2026-10-06",
    "listPrice": 126,
    "commission": 7,
-   "missing": 211,
+   "missing": 212,
    "autoHidden": true
   },
   {
@@ -681,10 +681,11 @@
    "freeShip": true,
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S5f07b510728442a48ce25a6e280b7effo.png",
    "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4m1Qhg6kiUy6olGHsRrVanz6OTLGW0sMEj7SaxZBT3a8lq9O0LynadP8iIkyYJRhpzz6V6bgM7DPvkub5uIQcEtmk5qzoiCAEIN2Q4gWsFqXqXGVjir02sWTygpEx7P8IqZFtN1ysoxQOJN9iwEG1dE1pzjdQJqvJj7WeA8Kba7jyIABLmVeuyHKUVAhFcJLX6moZ2Up8TRT5yonwFhFL6kIs8iGWqiEKuzNR9GnmaYwhLsPv6ELk4LdZK63ZOvYDZ4V27Tm8T5nxiSdZU7zjQmgVQO7QHo0zr0PngYAGuAc7U25F4ugrZq2YV7UEKjYxLHJQWE6TpKTlQLdFbLAxKMvEVTIUbKSFTVXePBmtiTcMIrYcRAV8N02sbKtI28loGd91vEgo11nDGKQTSPmIGJIEY85IFIpWv27hqPVQ6cnMmObQPt7UDomusXVW4thGNBYNLX9xJKBrSmAlGcyjCn5jBOGMYZBThskaIKndlS74XPa03iBf6oaeOAD2a0fIU0pccRja4WflEJDrrzWHZa12fM7W7E7rBUgCNMJO7n8e9Hmxm2qGYmIlhVwBDw0SAil6Tvph9jz2VkKCh8fpi5XZKTYBObMHuvZbGYohH7KCJYMTI2NXbrI2YSdGIO7JRabp36lIcidCxJPRhr2C2PuqmHaWp0DTn4Fvyuy6Er88XfhDHnRzuZbZOvopbrBDHRpAD2vrPWM3l",
-   "active": true,
+   "active": false,
    "added": "2026-11-04",
    "listPrice": 103,
-   "missing": 2
+   "missing": 3,
+   "autoHidden": true
   },
   {
    "id": "1005006782794822",
@@ -1127,8 +1128,8 @@
    "desc": "עמדת שידור לפודקאסט ולסטרימינג — כמה מיקרופונים, אפקטים ושליטה מלאה בקול. כולל: חיבור XLR, 4 ערוצים, תאורת RGB.",
    "positive": 97,
    "sold": "800+ מכירות",
-   "price": 136,
-   "listPrice": 260,
+   "price": 135,
+   "listPrice": 258,
    "commission": 8,
    "freeShip": true,
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S1ff6438218e64e95981eceec6f8fb927O.jpg",
@@ -1175,7 +1176,7 @@
    "desc": "זרוע למיקרופון — מחזיקה אותו בדיוק מול הפה ומשאירה את השולחן פנוי.",
    "positive": 98,
    "sold": "630+ מכירות",
-   "price": 185,
+   "price": 186,
    "listPrice": 387,
    "commission": 7,
    "freeShip": true,
@@ -1376,7 +1377,7 @@
    "active": false,
    "auto": true,
    "added": "2026-11-13",
-   "missing": 59,
+   "missing": 60,
    "autoHidden": true
   },
   {
@@ -1609,8 +1610,8 @@
    "desc": "ציוד לעריכה ולשידור — עבודה מהירה ונוחה יותר על וידאו, סאונד ותמונות.",
    "positive": 99,
    "sold": "210+ מכירות",
-   "price": 308,
-   "listPrice": 772,
+   "price": 325,
+   "listPrice": 774,
    "commission": 7,
    "freeShip": true,
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sc55bde5a392f4521b12ff4ff9dbda559L.jpg",
@@ -1848,8 +1849,8 @@
    "desc": "אביזר למסך ולמקרן — העמדה נוחה, מסודרת ובגובה הנכון. כולל: תאורת RGB.",
    "positive": 98,
    "sold": "950+ מכירות",
-   "price": 56,
-   "listPrice": 118,
+   "price": 55,
+   "listPrice": 114,
    "commission": 7,
    "freeShip": true,
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S57b263c2f2244dc9b975f5f25b6ef61fo.jpg",
@@ -2193,7 +2194,7 @@
    "active": false,
    "auto": true,
    "added": "2026-11-24",
-   "missing": 16,
+   "missing": 17,
    "autoHidden": true
   },
   {
@@ -2234,16 +2235,15 @@
    "desc": "אוזניות גיימינג עם מיקרופון — שומעים כל צעד ומדברים עם הקבוצה בבירור. כולל: חיבור אלחוטי 2.4GHz, Bluetooth, תואם קונסולות.",
    "positive": 98,
    "sold": "2,300+ מכירות",
-   "price": 80,
-   "listPrice": 179,
+   "price": 84,
+   "listPrice": 175,
    "commission": 7,
    "freeShip": true,
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sd12e61527d76485d8253c324fbc22f48F.jpg",
    "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3Cnax0Z2inOKFSBI7E03XVO36s7qdd76u24Bq1dmEJBdgO1EmIajMkK0ZeglysWnGvCHiXEiJxY4HMxVrIXarewBkFtT76GRGLw5zKnOHqwvzD6Dmt4PeYAYvnM3hmOeL5cQ7Br8XZJlZpT0a9ToQmqsGsq0qU3ccIv3M7OnX5v95YPuWbZc2khfUOxUCdczO7wiQYstoZJgE5QJGrE7mWOqv3UowjS1wgvMdMM3HZUkobK4u21paRWrT30jRJnoN22X983tyFZLQUxTFPNKaB1dem3vlPul5pUd1LdyeCLYFEWIFluOKeLaImlvNuYFASWdMOg6ZBJRMUuXil3fkoKlt53giQU3QoQA4XdsuwW6opvZ7KYAjKIDRZwW5ld5Kq0uJHODTpEHx7M7vrpaoUg9U1ndFruPzFkqLv9H4hGHoTj3XpvZSpG0NoFvy4XONzgc4xJpy9G96vGcZauzzSXm7FJfz7IOX07QmCBJdXhBOdsNleVEHwMv1GNanf6zo2IhJUmqqv5UG0sdQ3DmDxrppZ0kAMbMha0ALrVUSbCky6QE9QBK1i24Tf23H64fSvBCAC8fS4IATWBVMu3WpM7cMNPOxbYHq5z3NJbIJ7eG1cHwwdRjhEU2JZcF7wejw8GBR0yWhSgYsWxHBHq6p0OvMb7rUHH8WCIObDeviYsl7CxMuPSR3R9oG3UKzYjHCWhHgW4e2Mf1ztu",
    "active": true,
    "auto": true,
-   "added": "2026-11-25",
-   "missing": 2
+   "added": "2026-11-25"
   },
   {
    "id": "1005006994683790",

@@ -1,36 +1,17 @@
 {
  "prices": {
-  "at": "2026-12-11T22:17:39.788Z",
+  "at": "2026-12-12T04:17:24.102Z",
   "ok": true,
   "checked": 130,
-  "returned": 124,
+  "returned": 125,
   "changes": [
-   "FIFINE A2: ₪82 → ₪93",
-   "M-VAVE SMK-25: ₪165 → ₪176",
-   "MCHOSE V9 Pro: ₪161 → ₪171",
-   "Haomuren Mic Kit: ₪135 → ₪144",
-   "Haomuren Pink Mic: ₪97 → ₪103",
-   "Spring-Free Microphone Arm: ₪62 → ₪66",
-   "Gaming Laptop Cooler: ₪77 → ₪81",
-   "K&F CONCEPT ND100000: ₪82 → ₪86",
-   "MCHOSE X9 Tri-Mode: ₪301 → ₪320",
-   "F16 Selfie Stick: ₪42 → ₪45",
-   "SMAILWOLF L80 Bluetooth: ₪85 → ₪91",
-   "APEXEL 10-20X Zoom: ₪121 → ₪129",
-   "Foldable Magnetic Laptop: ₪38 → ₪43",
-   "Ourlife 4K Action: ₪202 → ₪215",
-   "Wireless Microphone Lavalier: ₪41 → ₪43",
-   "Gaming Laptop Cooling: ₪53 → ₪56",
-   "FIFINE Recording XLR: ₪184 → ₪196",
-   "Zealsound RGB Recording: ₪142 → ₪151",
-   "Haomuren USB Microphone: ₪95 → ₪101",
-   "Oatsbasf Laptop Stand: ₪196 → ₪218",
-   "FIFINE RGB Gaming: ₪122 → ₪130",
-   "Cardioid Dynamic Microphone: ₪234 → ₪249",
-   "60 Inch/152cm Camera: ₪81 → ₪92",
-   "Rowin LT-910 Guitar: ₪54 → ₪58",
-   "Ourlife 4K30FPS Action: ₪101 → ₪107",
-   "Saxofone Wireless Microphone: ₪91 → ₪96"
+   "FIFINE SC8: ₪205 → ₪206",
+   "🚫 הוסתר (לא זמין): HOMEFISH Light Bar",
+   "FIFINE Gaming USB: ₪136 → ₪135",
+   "Professional Studio Low: ₪185 → ₪186",
+   "Ulanzi D200X 8: ₪308 → ₪325",
+   "Gaming Laptop Cooling: ₪56 → ₪55",
+   "Acinaci Wireless Gaming: ₪80 → ₪84"
   ],
   "items": [
    {
@@ -38,8 +19,8 @@
     "name": "MAONO PS22",
     "before": 208,
     "api": {
-     "sale": "207.67",
-     "app": "207.67",
+     "sale": "208.06",
+     "app": "208.06",
      "original": "472.57",
      "currency": "ILS"
     },
@@ -52,7 +33,7 @@
    {
     "id": "1005006930797952",
     "name": "FIFINE A2",
-    "before": 82,
+    "before": 93,
     "api": {
      "sale": "92.69",
      "app": "92.69",
@@ -84,7 +65,7 @@
    {
     "id": "1005008077659125",
     "name": "M-VAVE SMK-25",
-    "before": 165,
+    "before": 176,
     "api": {
      "sale": "175.69",
      "app": "175.69",
@@ -134,14 +115,14 @@
     "name": "FIFINE SC8",
     "before": 205,
     "api": {
-     "sale": "204.91",
-     "app": "204.91",
-     "original": "349.31",
+     "sale": "205.99",
+     "app": "205.99",
+     "original": "351.01",
      "currency": "ILS"
     },
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sb9c86177ffd64cd9968800192ed6299du.jpg",
-    "after": 205,
-    "listPrice": 349,
+    "after": 206,
+    "listPrice": 351,
     "siteImage": "https://ae-pic-a1.aliexpress-media.com/kf/Sb9c86177ffd64cd9968800192ed6299du.jpg",
     "active": true
    },
@@ -165,7 +146,7 @@
     "id": "1005006966378311",
     "name": "Oneodio Pro 50",
     "before": 148,
-    "missing": 19,
+    "missing": 20,
     "after": 148,
     "listPrice": 322,
     "siteImage": "https://ae-pic-a1.aliexpress-media.com/kf/Sf650824503484ea7b761be6ab3a7f244M.jpg",
@@ -191,7 +172,7 @@
     "id": "1005008719757425",
     "name": "V8S Sound Card",
     "before": 63,
-    "missing": 211,
+    "missing": 212,
     "after": 63,
     "listPrice": 126,
     "siteImage": "https://ae-pic-a1.aliexpress-media.com/kf/Sdc4f469239b84743be1cd7fa0b76a808A.jpg",
@@ -248,7 +229,7 @@
    {
     "id": "1005009508910625",
     "name": "MCHOSE V9 Pro",
-    "before": 161,
+    "before": 171,
     "api": {
      "sale": "171.39",
      "app": "171.39",
@@ -296,7 +277,7 @@
    {
     "id": "1005006994824375",
     "name": "Haomuren Mic Kit",
-    "before": 135,
+    "before": 144,
     "api": {
      "sale": "143.99",
      "app": "143.99",
@@ -329,16 +310,16 @@
     "id": "1005007805766024",
     "name": "HOMEFISH Light Bar",
     "before": 47,
-    "missing": 2,
+    "missing": 3,
     "after": 47,
     "listPrice": 103,
     "siteImage": "https://ae-pic-a1.aliexpress-media.com/kf/S5f07b510728442a48ce25a6e280b7effo.png",
-    "active": true
+    "active": false
    },
    {
     "id": "1005006782794822",
     "name": "Haomuren Pink Mic",
-    "before": 97,
+    "before": 103,
     "api": {
      "sale": "102.99",
      "app": "102.99",
@@ -450,7 +431,7 @@
    {
     "id": "1005009184927989",
     "name": "Spring-Free Microphone Arm",
-    "before": 62,
+    "before": 66,
     "api": {
      "sale": "65.99",
      "app": "65.99",
@@ -482,7 +463,7 @@
    {
     "id": "1005006861793306",
     "name": "Gaming Laptop Cooler",
-    "before": 77,
+    "before": 81,
     "api": {
      "sale": "81.39",
      "app": "81.39",
@@ -546,7 +527,7 @@
    {
     "id": "1005010449127740",
     "name": "K&F CONCEPT ND100000",
-    "before": 82,
+    "before": 86,
     "api": {
      "sale": "86.30",
      "app": "86.30",
@@ -562,7 +543,7 @@
    {
     "id": "1005009695617845",
     "name": "MCHOSE X9 Tri-Mode",
-    "before": 301,
+    "before": 320,
     "api": {
      "sale": "319.90",
      "app": "319.90",
@@ -628,14 +609,14 @@
     "name": "FIFINE Gaming USB",
     "before": 136,
     "api": {
-     "sale": "136.02",
-     "app": "136.02",
-     "original": "259.74",
+     "sale": "135.31",
+     "app": "135.31",
+     "original": "258.48",
      "currency": "ILS"
     },
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/S1ff6438218e64e95981eceec6f8fb927O.jpg",
-    "after": 136,
-    "listPrice": 260,
+    "after": 135,
+    "listPrice": 258,
     "siteImage": "https://ae-pic-a1.aliexpress-media.com/kf/S1ff6438218e64e95981eceec6f8fb927O.jpg",
     "active": true
    },
@@ -660,13 +641,13 @@
     "name": "Professional Studio Low",
     "before": 185,
     "api": {
-     "sale": "184.69",
-     "app": "184.69",
-     "original": "386.71",
+     "sale": "185.69",
+     "app": "185.69",
+     "original": "386.85",
      "currency": "ILS"
     },
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/S44cb8ab6b9de48a9afaa5853fa461a53C.jpg",
-    "after": 185,
+    "after": 186,
     "listPrice": 387,
     "siteImage": "https://ae-pic-a1.aliexpress-media.com/kf/S44cb8ab6b9de48a9afaa5853fa461a53C.jpg",
     "active": true
@@ -754,7 +735,7 @@
    {
     "id": "1005013266020643",
     "name": "F16 Selfie Stick",
-    "before": 42,
+    "before": 45,
     "api": {
      "sale": "44.79",
      "app": "44.79",
@@ -770,7 +751,7 @@
    {
     "id": "1005009120888793",
     "name": "SMAILWOLF L80 Bluetooth",
-    "before": 85,
+    "before": 91,
     "api": {
      "sale": "90.69",
      "app": "90.69",
@@ -787,7 +768,7 @@
     "id": "1005004110574958",
     "name": "HIFIMAN Edition XS",
     "before": 620,
-    "missing": 59,
+    "missing": 60,
     "after": 620,
     "listPrice": 2869,
     "siteImage": "https://ae-pic-a1.aliexpress-media.com/kf/S02ccee5607da49b7a983a8803398565d4.jpg",
@@ -828,7 +809,7 @@
    {
     "id": "1005008932500509",
     "name": "APEXEL 10-20X Zoom",
-    "before": 121,
+    "before": 129,
     "api": {
      "sale": "128.99",
      "app": "128.99",
@@ -908,7 +889,7 @@
    {
     "id": "1005010457504861",
     "name": "Foldable Magnetic Laptop",
-    "before": 38,
+    "before": 43,
     "api": {
      "sale": "43.19",
      "app": "43.19",
@@ -924,7 +905,7 @@
    {
     "id": "1005012177106297",
     "name": "Ourlife 4K Action",
-    "before": 202,
+    "before": 215,
     "api": {
      "sale": "214.99",
      "app": "214.99",
@@ -942,14 +923,14 @@
     "name": "Ulanzi D200X 8",
     "before": 308,
     "api": {
-     "sale": "308.40",
-     "app": "308.40",
-     "original": "772.23",
+     "sale": "324.90",
+     "app": "324.90",
+     "original": "773.57",
      "currency": "ILS"
     },
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sc55bde5a392f4521b12ff4ff9dbda559L.jpg",
-    "after": 308,
-    "listPrice": 772,
+    "after": 325,
+    "listPrice": 774,
     "siteImage": "https://ae-pic-a1.aliexpress-media.com/kf/Sc55bde5a392f4521b12ff4ff9dbda559L.jpg",
     "active": true
    },
@@ -1020,7 +1001,7 @@
    {
     "id": "1005009278189244",
     "name": "Wireless Microphone Lavalier",
-    "before": 41,
+    "before": 43,
     "api": {
      "sale": "43.19",
      "app": "43.19",
@@ -1100,16 +1081,16 @@
    {
     "id": "1005007344994416",
     "name": "Gaming Laptop Cooling",
-    "before": 53,
+    "before": 56,
     "api": {
-     "sale": "56.19",
-     "app": "56.19",
-     "original": "117.68",
+     "sale": "54.59",
+     "app": "54.59",
+     "original": "114.32",
      "currency": "ILS"
     },
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/S76554bf5a05842bca1e985a01697148dG.jpg",
-    "after": 56,
-    "listPrice": 118,
+    "after": 55,
+    "listPrice": 114,
     "siteImage": "https://ae-pic-a1.aliexpress-media.com/kf/S57b263c2f2244dc9b975f5f25b6ef61fo.jpg",
     "active": true
    },
@@ -1132,7 +1113,7 @@
    {
     "id": "1005007635109339",
     "name": "FIFINE Recording XLR",
-    "before": 184,
+    "before": 196,
     "api": {
      "sale": "195.90",
      "app": "195.90",
@@ -1148,7 +1129,7 @@
    {
     "id": "1005007096854664",
     "name": "Zealsound RGB Recording",
-    "before": 142,
+    "before": 151,
     "api": {
      "sale": "150.69",
      "app": "150.69",
@@ -1325,7 +1306,7 @@
     "id": "1005010155257708",
     "name": "Hipacool Metal Car",
     "before": 95,
-    "missing": 16,
+    "missing": 17,
     "after": 95,
     "listPrice": 212,
     "siteImage": "https://ae-pic-a1.aliexpress-media.com/kf/S6632939a79324a8db424bdce5369a0f9U.jpg",
@@ -1351,16 +1332,22 @@
     "id": "1005007805449941",
     "name": "Acinaci Wireless Gaming",
     "before": 80,
-    "missing": 2,
-    "after": 80,
-    "listPrice": 179,
+    "api": {
+     "sale": "83.69",
+     "app": "83.69",
+     "original": "175.26",
+     "currency": "ILS"
+    },
+    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S5d29dd9eabdf4f13b101e0992ccc5b1cI.jpg",
+    "after": 84,
+    "listPrice": 175,
     "siteImage": "https://ae-pic-a1.aliexpress-media.com/kf/Sd12e61527d76485d8253c324fbc22f48F.jpg",
     "active": true
    },
    {
     "id": "1005006994683790",
     "name": "Haomuren USB Microphone",
-    "before": 95,
+    "before": 101,
     "api": {
      "sale": "101.39",
      "app": "101.39",
@@ -1424,7 +1411,7 @@
    {
     "id": "1005005503855948",
     "name": "Oatsbasf Laptop Stand",
-    "before": 196,
+    "before": 218,
     "api": {
      "sale": "218.39",
      "app": "218.39",
@@ -1504,7 +1491,7 @@
    {
     "id": "1005006860959251",
     "name": "FIFINE RGB Gaming",
-    "before": 122,
+    "before": 130,
     "api": {
      "sale": "129.69",
      "app": "129.69",
@@ -1554,9 +1541,9 @@
     "name": "Cute Anime Girl",
     "before": 27,
     "api": {
-     "sale": "26.54",
-     "app": "26.54",
-     "original": "30.61",
+     "sale": "26.70",
+     "app": "26.70",
+     "original": "30.79",
      "currency": "ILS"
     },
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sbc3d1596ec7d4f9e9e19ac898216270bC.jpg",
@@ -1568,7 +1555,7 @@
    {
     "id": "1005012221694884",
     "name": "Cardioid Dynamic Microphone",
-    "before": 234,
+    "before": 249,
     "api": {
      "sale": "248.69",
      "app": "248.69",
@@ -1584,7 +1571,7 @@
    {
     "id": "1005010271862772",
     "name": "60 Inch/152cm Camera",
-    "before": 81,
+    "before": 92,
     "api": {
      "sale": "91.99",
      "app": "91.99",
@@ -1616,7 +1603,7 @@
    {
     "id": "1005007170671964",
     "name": "Rowin LT-910 Guitar",
-    "before": 54,
+    "before": 58,
     "api": {
      "sale": "57.79",
      "app": "57.79",
@@ -1712,7 +1699,7 @@
    {
     "id": "1005010266089511",
     "name": "Ourlife 4K30FPS Action",
-    "before": 101,
+    "before": 107,
     "api": {
      "sale": "107.39",
      "app": "107.39",
@@ -1890,8 +1877,8 @@
     "name": "Freewell 3 Pack",
     "before": 94,
     "api": {
-     "sale": "93.53",
-     "app": "93.53",
+     "sale": "93.69",
+     "app": "93.69",
      "original": "175.49",
      "currency": "ILS"
     },
@@ -1936,7 +1923,7 @@
    {
     "id": "1005006996686517",
     "name": "Saxofone Wireless Microphone",
-    "before": 91,
+    "before": 96,
     "api": {
      "sale": "96.39",
      "app": "96.39",
