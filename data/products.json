@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T10:17:25.910Z",
+ "updated": "2026-12-13T16:17:38.527Z",
  "niches": [
   {
    "id": "music",
@@ -222,13 +222,13 @@
    "desc": "ממשק אודיו USB נייד עם כניסת XLR להקלטה, סטרימינג ומוזיקה. Plug & Play, תואם לכל DAW — Focusrite Scarlett ישראלי במחיר קטן.",
    "rating": 4.9,
    "sold": "420 מכירות",
-   "price": 208,
+   "price": 219,
    "freeShip": true,
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S8e2fdc774edf4fea871ad34eb22eadacN.jpg",
    "link": "https://s.click.aliexpress.com/e/_c3Lvs4dJ",
    "active": true,
    "added": "2026-10-06",
-   "listPrice": 473,
+   "listPrice": 472,
    "commission": 7
   },
   {
@@ -426,7 +426,7 @@
    "added": "2026-10-06",
    "listPrice": 322,
    "commission": 7,
-   "missing": 24,
+   "missing": 25,
    "autoHidden": true
   },
   {
@@ -475,7 +475,7 @@
    "added": "2026-10-06",
    "listPrice": 126,
    "commission": 7,
-   "missing": 216,
+   "missing": 217,
    "autoHidden": true
   },
   {
@@ -653,14 +653,14 @@
    "desc": "מיקרופון דינמי בגוף מתכת עם חיבור USB וגם XLR. השתקה במגע, יציאת אוזניות ושליטה בעוצמה — לפודקאסט רציני ולסטרימינג.",
    "positive": 96,
    "sold": "410+ מכירות",
-   "price": 450,
+   "price": 499,
    "commission": 10,
    "freeShip": true,
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S938f462bd58144dc9775c590eb603532z.jpg",
    "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4m6hYXxOCBd9TBuRnQBdZU6Yb4pQIPXHnNmMEfTIGwUOyw7vfi4NX5SjSFHm5BHz2BNTs8KJR7Mc70zDRTi0CFuDrZ2Hs78bl2j9HXMjQ170Ao9HmSBKseEBE1HCIFhWmrMBRI4V4QgxmIzOmUucdfY9Xw8RDBO00I0Q2dCfqGGv2TtBsOwRIkpj9VDFRn8XnoLmkrUS9Y8WNEQosFCEN3OYuyzOygA7Kb9mo7TTrrWgFRRKEJiqjpugJMDKI2UVF3fLXoZqvWr3rnO1PRpDJhBxwohVpph3XRvsnX3bMmF9AdsGwqKmHQFBxdbvlxj7wcZLQsnl5gQRiOZq4aLIPCijJEYgPIcQkVJCX9uZSU7mCnLEdJaChWEbCTPSB84IaMmhizDJWyXxDM4b77vAnwH1iSuV8FVPgxPIawkaVOmmHF0fdc44pcWJksakG9pZ1IjeG0RP3tSKqDP9uQHpUgPOCM4bFh92Z9cW0DKtgrqjQHCnXGDkBSefO2XkXc6NquS9r86ya9kgYwQePgUhFk2uIZnpDwDDXwNW0GT8h9NzLHVU94BihANY7J62kPfaHjo9SaWLlPCsp6NFhXvTBBbIpaLL5ihVW8HmhHw2pfDnh09h7zyVIi8bvAfZ97X3yA2yrFUsHCHJhiwe8UJ8GIbeXSRH7uw1U4qReY1cpjXO166Gl7WDnYIPIOzm3KAQVU3yGEdCSU11pC",
    "active": true,
    "added": "2026-11-04",
-   "listPrice": 1158
+   "listPrice": 1160
   },
   {
    "id": "1005007805766024",
@@ -676,16 +676,14 @@
    "desc": "מנורת מסך באורך 50 ס\"מ שנתלית על המסך ומאירה את השולחן בלי לסנוור. חיבור USB ועוצמה מתכווננת — לעבודה, ללימודים ולגיימינג בלילה.",
    "positive": 98,
    "sold": "2,000+ מכירות",
-   "price": 47,
+   "price": 52,
    "commission": 7,
    "freeShip": true,
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S5f07b510728442a48ce25a6e280b7effo.png",
    "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4m1Qhg6kiUy6olGHsRrVanz6OTLGW0sMEj7SaxZBT3a8lq9O0LynadP8iIkyYJRhpzz6V6bgM7DPvkub5uIQcEtmk5qzoiCAEIN2Q4gWsFqXqXGVjir02sWTygpEx7P8IqZFtN1ysoxQOJN9iwEG1dE1pzjdQJqvJj7WeA8Kba7jyIABLmVeuyHKUVAhFcJLX6moZ2Up8TRT5yonwFhFL6kIs8iGWqiEKuzNR9GnmaYwhLsPv6ELk4LdZK63ZOvYDZ4V27Tm8T5nxiSdZU7zjQmgVQO7QHo0zr0PngYAGuAc7U25F4ugrZq2YV7UEKjYxLHJQWE6TpKTlQLdFbLAxKMvEVTIUbKSFTVXePBmtiTcMIrYcRAV8N02sbKtI28loGd91vEgo11nDGKQTSPmIGJIEY85IFIpWv27hqPVQ6cnMmObQPt7UDomusXVW4thGNBYNLX9xJKBrSmAlGcyjCn5jBOGMYZBThskaIKndlS74XPa03iBf6oaeOAD2a0fIU0pccRja4WflEJDrrzWHZa12fM7W7E7rBUgCNMJO7n8e9Hmxm2qGYmIlhVwBDw0SAil6Tvph9jz2VkKCh8fpi5XZKTYBObMHuvZbGYohH7KCJYMTI2NXbrI2YSdGIO7JRabp36lIcidCxJPRhr2C2PuqmHaWp0DTn4Fvyuy6Er88XfhDHnRzuZbZOvopbrBDHRpAD2vrPWM3l",
-   "active": false,
+   "active": true,
    "added": "2026-11-04",
-   "listPrice": 103,
-   "missing": 7,
-   "autoHidden": true
+   "listPrice": 107
   },
   {
    "id": "1005006782794822",
@@ -1377,7 +1375,7 @@
    "active": false,
    "auto": true,
    "added": "2026-11-13",
-   "missing": 64,
+   "missing": 65,
    "autoHidden": true
   },
   {
@@ -1466,7 +1464,7 @@
    "desc": "אוזניות לדיג'יי — סגורות, עם בס חזק ומבנה שמחזיק גם בסטים ארוכים. כולל: חיבור אלחוטי 2.4GHz, Bluetooth, תאורת RGB.",
    "positive": 95,
    "sold": "2,500+ מכירות",
-   "price": 175,
+   "price": 177,
    "listPrice": 555,
    "commission": 7,
    "freeShip": true,
@@ -1514,7 +1512,7 @@
    "desc": "מצלמת רשת לשידורים, לשיחות וידאו ולהקלטה מול המחשב. כולל: רזולוציית 4K, פוקוס אוטומטי.",
    "positive": 98,
    "sold": "370+ מכירות",
-   "price": 164,
+   "price": 166,
    "listPrice": 631,
    "commission": 8,
    "freeShip": true,
@@ -1858,7 +1856,7 @@
    "active": false,
    "auto": true,
    "added": "2026-11-19",
-   "missing": 3,
+   "missing": 4,
    "autoHidden": true
   },
   {
@@ -2196,7 +2194,7 @@
    "active": false,
    "auto": true,
    "added": "2026-11-24",
-   "missing": 21,
+   "missing": 22,
    "autoHidden": true
   },
   {
@@ -3100,7 +3098,7 @@
    "desc": "אוזניות לפודקאסט ולעריכת סאונד — שומעים בדיוק מה מוקלט.",
    "positive": 99,
    "sold": "130+ מכירות",
-   "price": 71,
+   "price": 75,
    "listPrice": 175,
    "commission": 7,
    "freeShip": true,
