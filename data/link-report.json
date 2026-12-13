@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12T22:19:36.475Z",
+ "at": "2026-12-13T22:19:06.870Z",
  "summary": {
   "total": 125,
   "linkOk": 125,
@@ -329,6 +329,25 @@
     "market": null
    },
    "shownOnSite": 10,
+   "inApi": true
+  },
+  {
+   "id": "1005007805766024",
+   "name": "HOMEFISH Light Bar",
+   "link": {
+    "ok": true,
+    "reachesProduct": true,
+    "status": 302,
+    "hops": 1,
+    "finalHost": "www.aliexpress.com",
+    "error": null
+   },
+   "commission": {
+    "regular": 7,
+    "hot": 0,
+    "market": null
+   },
+   "shownOnSite": 7,
    "inApi": true
   },
   {
@@ -1223,21 +1242,6 @@
    },
    "shownOnSite": 7,
    "inApi": true
-  },
-  {
-   "id": "1005007344994416",
-   "name": "Gaming Laptop Cooling",
-   "link": {
-    "ok": true,
-    "reachesProduct": true,
-    "status": 302,
-    "hops": 1,
-    "finalHost": "www.aliexpress.com",
-    "error": null
-   },
-   "commission": null,
-   "shownOnSite": 7,
-   "inApi": false
   },
   {
    "id": "1005007475545125",
