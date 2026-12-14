@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T10:17:22.862Z",
+ "updated": "2026-12-14T16:17:49.621Z",
  "niches": [
   {
    "id": "music",
@@ -426,7 +426,7 @@
    "added": "2026-10-06",
    "listPrice": 322,
    "commission": 7,
-   "missing": 28,
+   "missing": 29,
    "autoHidden": true
   },
   {
@@ -475,7 +475,7 @@
    "added": "2026-10-06",
    "listPrice": 126,
    "commission": 7,
-   "missing": 220,
+   "missing": 221,
    "autoHidden": true
   },
   {
@@ -813,7 +813,7 @@
    "desc": "חצובה או מייצב לצילום יציב — סרטונים חלקים ותמונות חדות.",
    "positive": 97,
    "sold": "2,300+ מכירות",
-   "price": 28,
+   "price": 29,
    "commission": 7,
    "freeShip": true,
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sb40b38f4b8a645eeb587be0851e8ccd2R.jpg",
@@ -1374,7 +1374,7 @@
    "active": false,
    "auto": true,
    "added": "2026-11-13",
-   "missing": 68,
+   "missing": 69,
    "autoHidden": true
   },
   {
@@ -1854,7 +1854,7 @@
    "active": false,
    "auto": true,
    "added": "2026-11-19",
-   "missing": 7,
+   "missing": 8,
    "autoHidden": true
   },
   {
@@ -2087,7 +2087,7 @@
    "desc": "מקרן לסרטים, גיימינג ומצגות — מסך ענק על כל קיר. כולל: תומך בתוכן 4K, בהירות 50000 לומן.",
    "positive": 97,
    "sold": "220+ מכירות",
-   "price": 973,
+   "price": 944,
    "listPrice": 2388,
    "commission": 8,
    "freeShip": true,
@@ -2240,7 +2240,7 @@
    "active": true,
    "auto": true,
    "added": "2026-11-25",
-   "missing": 1
+   "missing": 2
   },
   {
    "id": "1005006994683790",
@@ -2304,7 +2304,7 @@
    "desc": "אביזר לעמדת גיימינג ועבודה — שולחן מסודר שנראה טוב.",
    "positive": 99,
    "sold": "530+ מכירות",
-   "price": 29,
+   "price": 30,
    "commission": 8,
    "freeShip": true,
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sad01bd06b9764642b47d52306e79c250O.jpg",
@@ -2448,7 +2448,7 @@
    "desc": "אביזר למסך ולמקרן — העמדה נוחה, מסודרת ובגובה הנכון. כולל: Bluetooth, תואם iPhone.",
    "positive": 98,
    "sold": "470+ מכירות",
-   "price": 120,
+   "price": 123,
    "commission": 7,
    "freeShip": true,
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sdec9cc9b216f4daba520c5b42d457d03w.jpg",
@@ -2664,7 +2664,7 @@
    "desc": "אביזר לעמדת גיימינג ועבודה — שולחן מסודר שנראה טוב.",
    "positive": 97,
    "sold": "290+ מכירות",
-   "price": 26,
+   "price": 27,
    "commission": 8,
    "freeShip": true,
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S95875c11db6e4020857bfdb947aa5c93t.jpg",
@@ -3213,7 +3213,7 @@
    "desc": "מצלמה קטנה לוולוגים, טיולים וספורט — מצלמים מכל מקום. כולל: רזולוציית 4K, ייצוב תמונה.",
    "positive": 97,
    "sold": "430+ מכירות",
-   "price": 108,
+   "price": 110,
    "commission": 7,
    "freeShip": true,
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sa1338373b4db4f94a02a584401f49447g.jpg",
