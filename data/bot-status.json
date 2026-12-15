@@ -1,22 +1,10 @@
 {
  "prices": {
-  "at": "2026-12-15T10:17:25.496Z",
+  "at": "2026-12-15T16:17:34.930Z",
   "ok": true,
   "checked": 130,
   "returned": 125,
-  "changes": [
-   "M-VAVE SMK-25: ₪157 → ₪161",
-   "Depusheng Mixer: ₪78 → ₪80",
-   "BINNUNE BW06: ₪88 → ₪87",
-   "Foldable Magnetic Laptop: ₪38 → ₪37",
-   "Wireless Gaming Headset: ₪93 → ₪94",
-   "HD Printing Mouse: ₪28 → ₪27",
-   "DMX512 Wireless Controller: ₪50 → ₪51",
-   "COMAN MT61 1.96M: ₪115 → ₪114",
-   "FIFINE RGB Gaming: ₪122 → ₪126",
-   "MAONO PD200W Hybrid: ₪372 → ₪368",
-   "MAONO Wave T5: ₪290 → ₪287"
-  ],
+  "changes": [],
   "items": [
    {
     "id": "1005012329009344",
@@ -69,7 +57,7 @@
    {
     "id": "1005008077659125",
     "name": "M-VAVE SMK-25",
-    "before": 157,
+    "before": 161,
     "api": {
      "sale": "160.99",
      "app": "160.99",
@@ -133,7 +121,7 @@
    {
     "id": "1005008248050829",
     "name": "Depusheng Mixer",
-    "before": 78,
+    "before": 80,
     "api": {
      "sale": "80.39",
      "app": "80.39",
@@ -150,7 +138,7 @@
     "id": "1005006966378311",
     "name": "Oneodio Pro 50",
     "before": 148,
-    "missing": 31,
+    "missing": 32,
     "after": 148,
     "listPrice": 322,
     "siteImage": "https://ae-pic-a1.aliexpress-media.com/kf/Sf650824503484ea7b761be6ab3a7f244M.jpg",
@@ -176,7 +164,7 @@
     "id": "1005008719757425",
     "name": "V8S Sound Card",
     "before": 63,
-    "missing": 223,
+    "missing": 224,
     "after": 63,
     "listPrice": 126,
     "siteImage": "https://ae-pic-a1.aliexpress-media.com/kf/Sdc4f469239b84743be1cd7fa0b76a808A.jpg",
@@ -249,7 +237,7 @@
    {
     "id": "1005009719114453",
     "name": "BINNUNE BW06",
-    "before": 88,
+    "before": 87,
     "api": {
      "sale": "86.69",
      "app": "86.69",
@@ -778,7 +766,7 @@
     "id": "1005004110574958",
     "name": "HIFIMAN Edition XS",
     "before": 620,
-    "missing": 71,
+    "missing": 72,
     "after": 620,
     "listPrice": 2869,
     "siteImage": "https://ae-pic-a1.aliexpress-media.com/kf/S02ccee5607da49b7a983a8803398565d4.jpg",
@@ -899,7 +887,7 @@
    {
     "id": "1005010457504861",
     "name": "Foldable Magnetic Laptop",
-    "before": 38,
+    "before": 37,
     "api": {
      "sale": "36.76",
      "app": "36.76",
@@ -995,7 +983,7 @@
    {
     "id": "1005008908865943",
     "name": "Wireless Gaming Headset",
-    "before": 93,
+    "before": 94,
     "api": {
      "sale": "93.69",
      "app": "93.69",
@@ -1092,7 +1080,7 @@
     "id": "1005007344994416",
     "name": "Gaming Laptop Cooling",
     "before": 55,
-    "missing": 10,
+    "missing": 11,
     "after": 55,
     "listPrice": 114,
     "siteImage": "https://ae-pic-a1.aliexpress-media.com/kf/S57b263c2f2244dc9b975f5f25b6ef61fo.jpg",
@@ -1342,7 +1330,7 @@
     "id": "1005007805449941",
     "name": "Acinaci Wireless Gaming",
     "before": 79,
-    "missing": 4,
+    "missing": 5,
     "after": 79,
     "listPrice": 176,
     "siteImage": "https://ae-pic-a1.aliexpress-media.com/kf/Sd12e61527d76485d8253c324fbc22f48F.jpg",
@@ -1383,7 +1371,7 @@
    {
     "id": "1005011634121465",
     "name": "HD Printing Mouse",
-    "before": 28,
+    "before": 27,
     "api": {
      "sale": "27.49",
      "app": "27.49",
@@ -1447,7 +1435,7 @@
    {
     "id": "1005011718070603",
     "name": "DMX512 Wireless Controller",
-    "before": 50,
+    "before": 51,
     "api": {
      "sale": "50.59",
      "app": "50.59",
@@ -1479,7 +1467,7 @@
    {
     "id": "1005010804345103",
     "name": "COMAN MT61 1.96M",
-    "before": 115,
+    "before": 114,
     "api": {
      "sale": "113.62",
      "app": "113.62",
@@ -1495,7 +1483,7 @@
    {
     "id": "1005006860959251",
     "name": "FIFINE RGB Gaming",
-    "before": 122,
+    "before": 126,
     "api": {
      "sale": "125.69",
      "app": "125.69",
@@ -1655,7 +1643,7 @@
    {
     "id": "1005010248459259",
     "name": "MAONO PD200W Hybrid",
-    "before": 372,
+    "before": 368,
     "api": {
      "sale": "367.90",
      "app": "367.90",
@@ -1943,7 +1931,7 @@
    {
     "id": "1005008534907844",
     "name": "MAONO Wave T5",
-    "before": 290,
+    "before": 287,
     "api": {
      "sale": "286.90",
      "app": "286.90",
