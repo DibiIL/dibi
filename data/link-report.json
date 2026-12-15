@@ -1,5 +1,5 @@
 {
- "at": "2026-12-13T22:19:06.870Z",
+ "at": "2026-12-15T04:18:58.905Z",
  "summary": {
   "total": 125,
   "linkOk": 125,
@@ -1491,8 +1491,8 @@
    "inApi": true
   },
   {
-   "id": "1005012724267220",
-   "name": "LIVTRA NANOCORE Multi-Function",
+   "id": "1005010155257708",
+   "name": "Hipacool Metal Car",
    "link": {
     "ok": true,
     "reachesProduct": true,
@@ -1502,16 +1502,16 @@
     "error": null
    },
    "commission": {
-    "regular": 7,
+    "regular": 9,
     "hot": 0,
     "market": null
    },
-   "shownOnSite": 7,
+   "shownOnSite": 9,
    "inApi": true
   },
   {
-   "id": "1005007805449941",
-   "name": "Acinaci Wireless Gaming",
+   "id": "1005012724267220",
+   "name": "LIVTRA NANOCORE Multi-Function",
    "link": {
     "ok": true,
     "reachesProduct": true,
