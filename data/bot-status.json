@@ -1,6 +1,6 @@
 {
  "prices": {
-  "at": "2026-12-17T10:18:11.645Z",
+  "at": "2026-12-17T16:17:42.853Z",
   "ok": false,
   "error": "ApiCallLimit Api access frequency exceeds the limit. this ban will last 1 seconds"
  },
