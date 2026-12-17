@@ -1,8 +1,8 @@
 {
- "at": "2026-12-17T04:19:07.796Z",
+ "at": "2026-12-17T22:19:05.769Z",
  "summary": {
-  "total": 126,
-  "linkOk": 126,
+  "total": 127,
+  "linkOk": 127,
   "linkProblem": [],
   "noCommission": [],
   "regularBelowShown": 21
@@ -1227,6 +1227,25 @@
   {
    "id": "1005007938007660",
    "name": "MAONO G1 NEO",
+   "link": {
+    "ok": true,
+    "reachesProduct": true,
+    "status": 302,
+    "hops": 1,
+    "finalHost": "www.aliexpress.com",
+    "error": null
+   },
+   "commission": {
+    "regular": 7,
+    "hot": 0,
+    "market": null
+   },
+   "shownOnSite": 7,
+   "inApi": true
+  },
+  {
+   "id": "1005007344994416",
+   "name": "Gaming Laptop Cooling",
    "link": {
     "ok": true,
     "reachesProduct": true,
