@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T10:17:25.420Z",
+ "updated": "2026-12-18T16:17:28.848Z",
  "niches": [
   {
    "id": "music",
@@ -426,7 +426,7 @@
    "added": "2026-10-06",
    "listPrice": 322,
    "commission": 7,
-   "missing": 38,
+   "missing": 39,
    "autoHidden": true
   },
   {
@@ -475,7 +475,7 @@
    "added": "2026-10-06",
    "listPrice": 126,
    "commission": 7,
-   "missing": 230,
+   "missing": 231,
    "autoHidden": true
   },
   {
@@ -1174,7 +1174,7 @@
    "desc": "זרוע למיקרופון — מחזיקה אותו בדיוק מול הפה ומשאירה את השולחן פנוי.",
    "positive": 98,
    "sold": "630+ מכירות",
-   "price": 165,
+   "price": 184,
    "listPrice": 383,
    "commission": 7,
    "freeShip": true,
@@ -1375,7 +1375,7 @@
    "active": false,
    "auto": true,
    "added": "2026-11-13",
-   "missing": 78,
+   "missing": 79,
    "autoHidden": true
   },
   {
@@ -2303,7 +2303,7 @@
    "desc": "אביזר לעמדת גיימינג ועבודה — שולחן מסודר שנראה טוב.",
    "positive": 99,
    "sold": "530+ מכירות",
-   "price": 28,
+   "price": 30,
    "commission": 8,
    "freeShip": true,
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sad01bd06b9764642b47d52306e79c250O.jpg",
@@ -2351,7 +2351,7 @@
    "desc": "אביזר לדיג'יי — לנשיאה, לסידור העמדה ולהופעות.",
    "positive": 96,
    "sold": "420+ מכירות",
-   "price": 206,
+   "price": 231,
    "listPrice": 503,
    "commission": 7,
    "freeShip": true,
@@ -2447,7 +2447,7 @@
    "desc": "אביזר למסך ולמקרן — העמדה נוחה, מסודרת ובגובה הנכון. כולל: Bluetooth, תואם iPhone.",
    "positive": 98,
    "sold": "470+ מכירות",
-   "price": 117,
+   "price": 124,
    "commission": 7,
    "freeShip": true,
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sdec9cc9b216f4daba520c5b42d457d03w.jpg",
@@ -2591,7 +2591,7 @@
    "desc": "אביזר למסך ולמקרן — העמדה נוחה, מסודרת ובגובה הנכון. כולל: 60 אינץ', שלט רחוק, גוף מתכת.",
    "positive": 95,
    "sold": "490+ מכירות",
-   "price": 81,
+   "price": 92,
    "listPrice": 187,
    "commission": 7,
    "freeShip": true,
@@ -2711,7 +2711,7 @@
    "desc": "מיקרופון לפודקאסט ולסטרימינג — קול חם ונקי, בלי רעשי חדר. כולל: חיבור XLR, מיקרופון דינמי.",
    "positive": 99,
    "sold": "220+ מכירות",
-   "price": 329,
+   "price": 346,
    "commission": 10,
    "freeShip": true,
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/A645744db7c6741adac9e6113d15864a0y.jpg",
@@ -2719,7 +2719,7 @@
    "active": true,
    "auto": true,
    "added": "2026-12-01",
-   "listPrice": 385
+   "listPrice": 384
   },
   {
    "id": "1005007636243499",
@@ -3142,7 +3142,7 @@
    "desc": "מיקרופון שמתחבר למצלמה או לטלפון — קול ברור יותר בכל צילום. כולל: סינון רעשים.",
    "positive": 97,
    "sold": "310+ מכירות",
-   "price": 254,
+   "price": 268,
    "listPrice": 400,
    "commission": 8.5,
    "freeShip": true,

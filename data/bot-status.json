@@ -1,43 +1,23 @@
 {
  "prices": {
-  "at": "2026-12-18T10:17:25.423Z",
+  "at": "2026-12-18T16:17:28.852Z",
   "ok": true,
   "checked": 130,
   "returned": 127,
   "changes": [
-   "MAONO PS22: ₪205 → ₪209",
-   "M-VAVE SMK-25: ₪169 → ₪174",
-   "Depusheng Mixer: ₪82 → ₪84",
-   "Softbox Kit: ₪133 → ₪136",
-   "BINNUNE BW06: ₪91 → ₪92",
-   "Maono DGM20S: ₪206 → ₪219",
-   "TELESIN Mini Quick: ₪29 → ₪30",
-   "DJ Controller Case: ₪156 → ₪160",
-   "Spring-Free Microphone Arm: ₪65 → ₪66",
-   "DT-02B Foldable Adjustable: ₪91 → ₪92",
-   "APEXEL 10-20X Zoom: ₪120 → ₪121",
-   "Foldable Magnetic Laptop: ₪43 → ₪44",
-   "BRDRC Pocket 4: ₪69 → ₪73",
-   "MAONO G1 NEO: ₪158 → ₪161",
-   "FIFINE Recording XLR: ₪158 → ₪159",
-   "Zealsound RGB Recording: ₪149 → ₪153",
-   "DMX512 Wireless Controller: ₪52 → ₪53",
-   "COMAN MT61 1.96M: ₪115 → ₪117",
-   "Cute Anime Girl: ₪26 → ₪28",
-   "Carrying Case Backpack: ₪114 → ₪116",
-   "Red and Black: ₪25 → ₪27",
-   "Ourlife 4K30FPS Action: ₪108 → ₪111",
-   "SmallRig Universal Phone: ₪170 → ₪165",
-   "JAMJUM JP-1 Wireless: ₪145 → ₪146",
-   "Handheld Gimbal Sports: ₪108 → ₪113",
-   "QCY H3 ANC: ₪121 → ₪122",
-   "4K Handheld Pocket: ₪108 → ₪114"
+   "Professional Studio Low: ₪165 → ₪184",
+   "HD Printing Mouse: ₪28 → ₪30",
+   "Oatsbasf Laptop Stand: ₪206 → ₪231",
+   "COMAN MT61 1.96M: ₪117 → ₪124",
+   "60 Inch/152cm Camera: ₪81 → ₪92",
+   "MAONO PD200W Hybrid: ₪329 → ₪346",
+   "MAONO Wave T5: ₪254 → ₪268"
   ],
   "items": [
    {
     "id": "1005012329009344",
     "name": "MAONO PS22",
-    "before": 205,
+    "before": 209,
     "api": {
      "sale": "209.35",
      "app": "209.35",
@@ -85,7 +65,7 @@
    {
     "id": "1005008077659125",
     "name": "M-VAVE SMK-25",
-    "before": 169,
+    "before": 174,
     "api": {
      "sale": "173.69",
      "app": "173.69",
@@ -149,7 +129,7 @@
    {
     "id": "1005008248050829",
     "name": "Depusheng Mixer",
-    "before": 82,
+    "before": 84,
     "api": {
      "sale": "83.69",
      "app": "83.69",
@@ -166,7 +146,7 @@
     "id": "1005006966378311",
     "name": "Oneodio Pro 50",
     "before": 148,
-    "missing": 38,
+    "missing": 39,
     "after": 148,
     "listPrice": 322,
     "siteImage": "https://ae-pic-a1.aliexpress-media.com/kf/Sf650824503484ea7b761be6ab3a7f244M.jpg",
@@ -192,7 +172,7 @@
     "id": "1005008719757425",
     "name": "V8S Sound Card",
     "before": 63,
-    "missing": 230,
+    "missing": 231,
     "after": 63,
     "listPrice": 126,
     "siteImage": "https://ae-pic-a1.aliexpress-media.com/kf/Sdc4f469239b84743be1cd7fa0b76a808A.jpg",
@@ -233,7 +213,7 @@
    {
     "id": "1005006861879179",
     "name": "Softbox Kit",
-    "before": 133,
+    "before": 136,
     "api": {
      "sale": "135.69",
      "app": "135.69",
@@ -265,7 +245,7 @@
    {
     "id": "1005009719114453",
     "name": "BINNUNE BW06",
-    "before": 91,
+    "before": 92,
     "api": {
      "sale": "91.90",
      "app": "91.90",
@@ -393,7 +373,7 @@
    {
     "id": "1005005709908265",
     "name": "Maono DGM20S",
-    "before": 206,
+    "before": 219,
     "api": {
      "sale": "219.06",
      "app": "219.06",
@@ -425,7 +405,7 @@
    {
     "id": "1005010708281380",
     "name": "TELESIN Mini Quick",
-    "before": 29,
+    "before": 30,
     "api": {
      "sale": "30.07",
      "app": "30.07",
@@ -441,7 +421,7 @@
    {
     "id": "1005010653444372",
     "name": "DJ Controller Case",
-    "before": 156,
+    "before": 160,
     "api": {
      "sale": "159.69",
      "app": "159.69",
@@ -457,7 +437,7 @@
    {
     "id": "1005009184927989",
     "name": "Spring-Free Microphone Arm",
-    "before": 65,
+    "before": 66,
     "api": {
      "sale": "66.39",
      "app": "66.39",
@@ -617,7 +597,7 @@
    {
     "id": "1005010155315423",
     "name": "DT-02B Foldable Adjustable",
-    "before": 91,
+    "before": 92,
     "api": {
      "sale": "92.39",
      "app": "92.39",
@@ -667,13 +647,13 @@
     "name": "Professional Studio Low",
     "before": 165,
     "api": {
-     "sale": "164.52",
-     "app": "164.52",
+     "sale": "183.73",
+     "app": "183.73",
      "original": "383.13",
      "currency": "ILS"
     },
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/S44cb8ab6b9de48a9afaa5853fa461a53C.jpg",
-    "after": 165,
+    "after": 184,
     "listPrice": 383,
     "siteImage": "https://ae-pic-a1.aliexpress-media.com/kf/S44cb8ab6b9de48a9afaa5853fa461a53C.jpg",
     "active": true
@@ -794,7 +774,7 @@
     "id": "1005004110574958",
     "name": "HIFIMAN Edition XS",
     "before": 620,
-    "missing": 78,
+    "missing": 79,
     "after": 620,
     "listPrice": 2869,
     "siteImage": "https://ae-pic-a1.aliexpress-media.com/kf/S02ccee5607da49b7a983a8803398565d4.jpg",
@@ -835,7 +815,7 @@
    {
     "id": "1005008932500509",
     "name": "APEXEL 10-20X Zoom",
-    "before": 120,
+    "before": 121,
     "api": {
      "sale": "120.69",
      "app": "120.69",
@@ -915,7 +895,7 @@
    {
     "id": "1005010457504861",
     "name": "Foldable Magnetic Laptop",
-    "before": 43,
+    "before": 44,
     "api": {
      "sale": "43.59",
      "app": "43.59",
@@ -979,7 +959,7 @@
    {
     "id": "1005011656171989",
     "name": "BRDRC Pocket 4",
-    "before": 69,
+    "before": 73,
     "api": {
      "sale": "73.31",
      "app": "73.31",
@@ -1091,7 +1071,7 @@
    {
     "id": "1005007938007660",
     "name": "MAONO G1 NEO",
-    "before": 158,
+    "before": 161,
     "api": {
      "sale": "161.39",
      "app": "161.39",
@@ -1139,7 +1119,7 @@
    {
     "id": "1005007635109339",
     "name": "FIFINE Recording XLR",
-    "before": 158,
+    "before": 159,
     "api": {
      "sale": "158.90",
      "app": "158.90",
@@ -1155,7 +1135,7 @@
    {
     "id": "1005007096854664",
     "name": "Zealsound RGB Recording",
-    "before": 149,
+    "before": 153,
     "api": {
      "sale": "153.39",
      "app": "153.39",
@@ -1413,13 +1393,13 @@
     "name": "HD Printing Mouse",
     "before": 28,
     "api": {
-     "sale": "28.42",
-     "app": "28.42",
+     "sale": "29.91",
+     "app": "29.91",
      "original": "32.10",
      "currency": "ILS"
     },
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sad01bd06b9764642b47d52306e79c250O.jpg",
-    "after": 28,
+    "after": 30,
     "listPrice": 32,
     "siteImage": "https://ae-pic-a1.aliexpress-media.com/kf/Sad01bd06b9764642b47d52306e79c250O.jpg",
     "active": true
@@ -1445,13 +1425,13 @@
     "name": "Oatsbasf Laptop Stand",
     "before": 206,
     "api": {
-     "sale": "206.01",
-     "app": "206.01",
+     "sale": "231.40",
+     "app": "231.40",
      "original": "503.48",
      "currency": "ILS"
     },
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/S05913674d61243b893cd4eca3716953bc.jpg",
-    "after": 206,
+    "after": 231,
     "listPrice": 503,
     "siteImage": "https://ae-pic-a1.aliexpress-media.com/kf/S05913674d61243b893cd4eca3716953bc.jpg",
     "active": true
@@ -1475,7 +1455,7 @@
    {
     "id": "1005011718070603",
     "name": "DMX512 Wireless Controller",
-    "before": 52,
+    "before": 53,
     "api": {
      "sale": "53.39",
      "app": "53.39",
@@ -1507,15 +1487,15 @@
    {
     "id": "1005010804345103",
     "name": "COMAN MT61 1.96M",
-    "before": 115,
+    "before": 117,
     "api": {
-     "sale": "117.49",
-     "app": "117.49",
+     "sale": "123.68",
+     "app": "123.68",
      "original": "134.03",
      "currency": "ILS"
     },
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sdec9cc9b216f4daba520c5b42d457d03w.jpg",
-    "after": 117,
+    "after": 124,
     "listPrice": 134,
     "siteImage": "https://ae-pic-a1.aliexpress-media.com/kf/Sdec9cc9b216f4daba520c5b42d457d03w.jpg",
     "active": true
@@ -1571,7 +1551,7 @@
    {
     "id": "1005010418148332",
     "name": "Cute Anime Girl",
-    "before": 26,
+    "before": 28,
     "api": {
      "sale": "28.08",
      "app": "28.08",
@@ -1605,13 +1585,13 @@
     "name": "60 Inch/152cm Camera",
     "before": 81,
     "api": {
-     "sale": "80.94",
-     "app": "80.94",
+     "sale": "91.57",
+     "app": "91.57",
      "original": "187.06",
      "currency": "ILS"
     },
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sbc6f800520c5447b9641fbcd8ffccd2br.jpg",
-    "after": 81,
+    "after": 92,
     "listPrice": 187,
     "siteImage": "https://ae-pic-a1.aliexpress-media.com/kf/Sbc6f800520c5447b9641fbcd8ffccd2br.jpg",
     "active": true
@@ -1619,7 +1599,7 @@
    {
     "id": "1005013423838504",
     "name": "Carrying Case Backpack",
-    "before": 114,
+    "before": 116,
     "api": {
      "sale": "116.39",
      "app": "116.39",
@@ -1651,7 +1631,7 @@
    {
     "id": "1005009243074430",
     "name": "Red and Black",
-    "before": 25,
+    "before": 27,
     "api": {
      "sale": "26.85",
      "app": "26.85",
@@ -1685,14 +1665,14 @@
     "name": "MAONO PD200W Hybrid",
     "before": 329,
     "api": {
-     "sale": "328.90",
-     "app": "328.90",
-     "original": "384.67",
+     "sale": "345.99",
+     "app": "345.99",
+     "original": "384.43",
      "currency": "ILS"
     },
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/A645744db7c6741adac9e6113d15864a0y.jpg",
-    "after": 329,
-    "listPrice": 385,
+    "after": 346,
+    "listPrice": 384,
     "siteImage": "https://ae-pic-a1.aliexpress-media.com/kf/A645744db7c6741adac9e6113d15864a0y.jpg",
     "active": true
    },
@@ -1731,7 +1711,7 @@
    {
     "id": "1005010266089511",
     "name": "Ourlife 4K30FPS Action",
-    "before": 108,
+    "before": 111,
     "api": {
      "sale": "110.69",
      "app": "110.69",
@@ -1779,7 +1759,7 @@
    {
     "id": "1005009994652450",
     "name": "SmallRig Universal Phone",
-    "before": 170,
+    "before": 165,
     "api": {
      "sale": "164.93",
      "app": "164.93",
@@ -1795,7 +1775,7 @@
    {
     "id": "1005013195009804",
     "name": "JAMJUM JP-1 Wireless",
-    "before": 145,
+    "before": 146,
     "api": {
      "sale": "145.69",
      "app": "145.69",
@@ -1827,7 +1807,7 @@
    {
     "id": "1005012906343714",
     "name": "Handheld Gimbal Sports",
-    "before": 108,
+    "before": 113,
     "api": {
      "sale": "112.99",
      "app": null,
@@ -1891,7 +1871,7 @@
    {
     "id": "1005012203417964",
     "name": "QCY H3 ANC",
-    "before": 121,
+    "before": 122,
     "api": {
      "sale": "121.69",
      "app": "121.69",
@@ -1973,13 +1953,13 @@
     "name": "MAONO Wave T5",
     "before": 254,
     "api": {
-     "sale": "254.39",
-     "app": "254.39",
-     "original": "399.66",
+     "sale": "267.69",
+     "app": "267.69",
+     "original": "399.54",
      "currency": "ILS"
     },
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/Se26796e6285549caa4da4e0103fe5defH.jpg",
-    "after": 254,
+    "after": 268,
     "listPrice": 400,
     "siteImage": "https://ae-pic-a1.aliexpress-media.com/kf/Se26796e6285549caa4da4e0103fe5defH.jpg",
     "active": true
@@ -2019,7 +1999,7 @@
    {
     "id": "1005013029774341",
     "name": "4K Handheld Pocket",
-    "before": 108,
+    "before": 114,
     "api": {
      "sale": "114.38",
      "app": "114.38",
