@@ -1,11 +1,11 @@
 {
- "at": "2026-12-17T22:19:05.769Z",
+ "at": "2026-12-18T22:19:12.563Z",
  "summary": {
   "total": 127,
   "linkOk": 127,
   "linkProblem": [],
   "noCommission": [],
-  "regularBelowShown": 21
+  "regularBelowShown": 20
  },
  "items": [
   {
@@ -1446,10 +1446,10 @@
    },
    "commission": {
     "regular": 3,
-    "hot": 8,
+    "hot": 0,
     "market": null
    },
-   "shownOnSite": 8,
+   "shownOnSite": 3,
    "inApi": true
   },
   {
